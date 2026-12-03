@@ -1,10 +1,13 @@
-# Republica o site todo dia às 06:00 (Brasília) para os artigos agendados entrarem no ar.
+# Republica o site duas vezes por dia para os artigos agendados entrarem no ar:
+# 00:17 (logo após a virada do dia em Brasília) e 08:47 (reforço, caso o GitHub atrase ou pule a primeira).
+# Minutos "quebrados" de propósito: o GitHub atrasa mais os agendamentos em hora cheia.
 # Requer o segredo VERCEL_DEPLOY_HOOK (Settings > Secrets and variables > Actions) com a URL do Deploy Hook da Vercel.
 name: Rebuild diário do blog
 
 on:
   schedule:
-    - cron: "0 9 * * *" # 09:00 UTC = 06:00 em Brasília
+    - cron: "17 3 * * *" # 03:17 UTC = 00:17 em Brasília
+    - cron: "47 11 * * *" # 11:47 UTC = 08:47 em Brasília
   workflow_dispatch: {}
 
 jobs:
