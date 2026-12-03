@@ -33,6 +33,8 @@ Corpo em Markdown, com subtítulos ## e ###.
 
 A caixa do autor, as "Perguntas frequentes", o aviso "Conteúdo informativo…", o botão "Agendar consulta" e os dados estruturados (JSON-LD) entram automaticamente.
 
+**Calcule agora:** no fim de cada artigo aparece um quadro com até 2 calculadoras do site, escolhidas automaticamente pelo assunto (título, descrição, tags e texto). Para escolher à mão, acrescente ao frontmatter `calculadoras: ["ldl", "risco-cardiovascular"]`; para não mostrar o quadro, `calculadoras: []`. Valores aceitos: `ldl`, `risco-cardiovascular`, `imc`, `tmb`, `zonas-fc`, `semaglutida`.
+
 ## O que o build gera
 
 `npm run build` roda o `vite build` e depois o `scripts/build-blog.mjs`, que escreve em `dist/`:

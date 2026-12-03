@@ -127,6 +127,7 @@ function loadPosts() {
       draft: d.draft === true || d.draft === 'true',
       faq: Array.isArray(d.faq) ? d.faq.filter((f) => f && f.q && f.a).map((f) => ({ q: String(f.q), a: String(f.a) })) : [],
       body: parsed.content,
+      calcsOverride: Array.isArray(d.calculadoras) ? d.calculadoras.map((c) => String(c).trim()) : null,
     }
 
     const where = `content/blog/${file}`
@@ -142,6 +143,8 @@ function loadPosts() {
     if (post.title.length > 70) warnings.push(`${where}: title com ${post.title.length} caracteres (ideal até ~60)`)
     if (post.description && (post.description.length < 120 || post.description.length > 170))
       warnings.push(`${where}: description com ${post.description.length} caracteres (ideal 140–160)`)
+    for (const c of post.calcsOverride || [])
+      if (!CALCS[c]) errors.push(`${where}: calculadora "${c}" não existe (use: ${Object.keys(CALCS).join(', ')})`)
     if (/^#\s/m.test(post.body)) warnings.push(`${where}: o corpo tem "# " (H1); foi convertido em H2`)
 
     post.published = !post.draft && post.date && post.date <= today
@@ -168,6 +171,83 @@ function loadPosts() {
   }
   return { published, all, today }
 }
+
+// ---------------------------------------------------------------- calculadoras relacionadas
+// Cada artigo ganha, no fim, link para até 2 calculadoras do site. A escolha é automática pelas
+// palavras do título, descrição, tags e texto; o campo opcional "calculadoras" no frontmatter
+// força a escolha (ex.: calculadoras: ["ldl"]) ou desliga o quadro (calculadoras: []).
+
+const CALCS = {
+  ldl: {
+    name: 'Calculadora de LDL-colesterol',
+    desc: 'Calcule seu LDL pela equação de Martin/Hopkins e compare com a meta da sua categoria de risco.',
+    kw: ['ldl', 'colesterol', 'estatina', 'dislipidemia', 'triglicer', 'hipercolesterol'],
+  },
+  'risco-cardiovascular': {
+    name: 'Calculadora de risco cardiovascular',
+    desc: 'Estime seu risco de infarto e AVC em 10 anos pelo escore PREVENT, recomendado pela diretriz brasileira.',
+    kw: ['risco cardiovascular', 'cardiovascular', 'infarto', 'avc', 'aterosclerose', 'colesterol', 'estatina', 'longevidade', 'check-up', 'mortalidade', 'viver mais'],
+  },
+  imc: {
+    name: 'Calculadora de IMC',
+    desc: 'Descubra seu índice de massa corporal e em qual faixa você está pela classificação da OMS.',
+    kw: ['imc', 'obesidade', 'sobrepeso', 'emagrec', 'perder peso', 'perda de peso', 'composicao corporal', 'avaliacao corporal', 'gordura corporal'],
+  },
+  tmb: {
+    name: 'Calculadora de gasto calórico (TMB)',
+    desc: 'Estime sua taxa metabólica basal e quantas calorias você gasta por dia.',
+    kw: ['dieta', 'caloria', 'calorico', 'metabolismo', 'emagrec', 'deficit', 'massa magra', 'composicao corporal', 'alimentacao'],
+  },
+  'zonas-fc': {
+    name: 'Zonas de treino por frequência cardíaca',
+    desc: 'Descubra suas zonas Z1 a Z5 para treinar na intensidade certa.',
+    kw: ['frequencia cardiaca', 'zona 2', 'zonas de treino', 'aerobico', 'corrida', 'corredor', 'cardio', 'vo2', 'endurance', 'exercicio'],
+  },
+  semaglutida: {
+    name: 'Calculadora de semaglutida',
+    desc: 'Calcule doses e fracionamento das canetas, em mL e em cliques.',
+    kw: ['semaglutida', 'glp-1', 'tirzepatida', 'agonista de glp'],
+  },
+}
+
+const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+const countKw = (text, kw) => (text.match(new RegExp(`\\b${kw.replace(/[-]/g, '\\-')}`, 'g')) || []).length
+
+function pickCalcs(p) {
+  if (p.calcsOverride) return p.calcsOverride
+  const head = norm(`${p.title} ${p.description}`)
+  const tags = norm(p.tags.join(' '))
+  const body = norm(p.body)
+  const scored = Object.entries(CALCS).map(([slug, c]) => {
+    // o 1º termo da lista é o "assunto principal" da calculadora: no título/descrição, ela vem primeiro
+    let score = countKw(head, c.kw[0]) ? 5 : 0
+    for (const kw of c.kw) {
+      if (countKw(head, kw)) score += 3
+      if (countKw(tags, kw)) score += 2
+      score += Math.min(countKw(body, kw), 4) / 2
+    }
+    return { slug, score }
+  })
+  return scored
+    .filter((s) => s.score >= 3)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 2)
+    .map((s) => s.slug)
+}
+
+const calcBox = (slugs) =>
+  slugs.length
+    ? `<aside class="bcalcs" aria-labelledby="calcule-agora">
+      <h2 id="calcule-agora" class="bcalcs__title">Calcule agora</h2>
+      <div class="bcalcs__grid">
+        ${slugs
+          .map(
+            (s) => `<a class="bcalc" href="/calculadoras/${s}"><strong>${esc(CALCS[s].name)}</strong><span>${esc(CALCS[s].desc)}</span><em>Abrir calculadora →</em></a>`,
+          )
+          .join('\n        ')}
+      </div>
+    </aside>`
+    : ''
 
 // ---------------------------------------------------------------- JSON-LD
 
@@ -419,6 +499,7 @@ function articlePage(p, related) {
 ${p.html}
   </div>
   <div class="bcontainer bcontainer--narrow">
+    ${calcBox(pickCalcs(p))}
     <aside class="bcta">
       <p class="bcta__title">Quer uma avaliação individualizada?</p>
       <p>Atendimento presencial em Florianópolis e região e online para todo o Brasil.</p>
