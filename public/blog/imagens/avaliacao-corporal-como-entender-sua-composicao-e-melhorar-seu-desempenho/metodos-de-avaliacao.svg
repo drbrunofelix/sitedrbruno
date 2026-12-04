@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quatro métodos: antropometria (peso, perímetros e dobras; acessível, mas depende da técnica), bioimpedância (corrente elétrica de baixa intensidade; prática, mas sofre influência de hidratação, comida e treino), pesagem hidrostática (densidade do corpo na água; mais precisa, mas exige estrutura) e exames de imagem (detalhados, mas com custo e, na tomografia, radiação).">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Os principais métodos de avaliação corporal</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Cada um entrega uma estimativa diferente, com vantagens e limites</text>
+<rect x="36" y="110" width="318" height="152" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<rect x="36" y="110" width="6" height="152" rx="3" fill="#157875"/>
+<text x="60.0" y="144.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="start">Antropometria</text>
+<text x="60.0" y="168.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">Peso, perímetros e dobras cutâneas</text>
+<circle cx="69" cy="200" r="10" fill="#E3F1F0"/>
+<text x="69.0" y="205.0" font-size="15" font-weight="800" fill="#157875" text-anchor="middle">+</text>
+<text x="88.0" y="205.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Acessível e boa para acompanhar</text>
+<circle cx="69" cy="234" r="10" fill="#FCF1DA"/>
+<text x="69.0" y="239.0" font-size="14" font-weight="800" fill="#B7791F" text-anchor="middle">!</text>
+<text x="88.0" y="239.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Depende da técnica e de fórmulas</text>
+<rect x="366" y="110" width="318" height="152" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<rect x="366" y="110" width="6" height="152" rx="3" fill="#157875"/>
+<text x="390.0" y="144.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="start">Bioimpedância</text>
+<text x="390.0" y="168.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">Corrente elétrica de baixa intensidade</text>
+<circle cx="399" cy="200" r="10" fill="#E3F1F0"/>
+<text x="399.0" y="205.0" font-size="15" font-weight="800" fill="#157875" text-anchor="middle">+</text>
+<text x="418.0" y="205.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Prática, rápida e não invasiva</text>
+<circle cx="399" cy="234" r="10" fill="#FCF1DA"/>
+<text x="399.0" y="239.0" font-size="14" font-weight="800" fill="#B7791F" text-anchor="middle">!</text>
+<text x="418.0" y="239.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Hidratação, comida e treino alteram</text>
+<rect x="36" y="276" width="318" height="152" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<rect x="36" y="276" width="6" height="152" rx="3" fill="#157875"/>
+<text x="60.0" y="310.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="start">Pesagem hidrostática</text>
+<text x="60.0" y="334.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">Densidade do corpo medida na água</text>
+<circle cx="69" cy="366" r="10" fill="#E3F1F0"/>
+<text x="69.0" y="371.0" font-size="15" font-weight="800" fill="#157875" text-anchor="middle">+</text>
+<text x="88.0" y="371.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Estimativa mais precisa, em contexto</text>
+<circle cx="69" cy="400" r="10" fill="#FCF1DA"/>
+<text x="69.0" y="405.0" font-size="14" font-weight="800" fill="#B7791F" text-anchor="middle">!</text>
+<text x="88.0" y="405.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Exige estrutura e colaboração</text>
+<rect x="366" y="276" width="318" height="152" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<rect x="366" y="276" width="6" height="152" rx="3" fill="#157875"/>
+<text x="390.0" y="310.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="start">Exames de imagem</text>
+<text x="390.0" y="334.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">DXA, ultrassom, tomografia, ressonância</text>
+<circle cx="399" cy="366" r="10" fill="#E3F1F0"/>
+<text x="399.0" y="371.0" font-size="15" font-weight="800" fill="#157875" text-anchor="middle">+</text>
+<text x="418.0" y="371.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Estimativas detalhadas</text>
+<circle cx="399" cy="400" r="10" fill="#FCF1DA"/>
+<text x="399.0" y="405.0" font-size="14" font-weight="800" fill="#B7791F" text-anchor="middle">!</text>
+<text x="418.0" y="405.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Custo; tomografia tem radiação</text>
+<text x="360.0" y="462.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">O melhor método é o que responde à sua pergunta e pode ser repetido igual.</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

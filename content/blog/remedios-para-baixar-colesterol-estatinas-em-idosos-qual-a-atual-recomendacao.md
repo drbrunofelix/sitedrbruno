@@ -41,8 +41,6 @@ A relação entre correr, ganhar massa muscular e cuidar do colesterol exige sep
 - Correr favorece o condicionamento, mas o ganho de massa muscular depende principalmente de treino de força, alimentação suficiente, sono e progressão adequada.
 - A melhor decisão combina risco cardiovascular, objetivos esportivos, histórico de saúde e acompanhamento médico individualizado.
 
-![Mulher idosa sorrindo enquanto segura um haltere em uma sala clara com luz natural.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-1.webp)
-
 ## O que são estatinas e como funcionam?
 
 Estatinas são medicamentos que bloqueiam uma etapa importante da produção de colesterol no fígado. Com isso, reduzem principalmente o colesterol associado à formação de placas nas artérias e ajudam a diminuir o risco de infarto e AVC em pessoas cujo risco cardiovascular justifica o tratamento.
@@ -51,13 +49,13 @@ O colesterol é uma substância necessária ao organismo, mas seu excesso na cir
 
 As estatinas atuam no fígado, onde reduzem a atividade de uma enzima envolvida na fabricação do colesterol. Como resposta, o fígado aumenta a retirada de partículas de colesterol da circulação. O efeito final é uma redução do colesterol de baixa densidade, embora a intensidade varie conforme o medicamento, a resposta individual e a regularidade do uso.
 
+![Esquema: a estatina bloqueia uma enzima que fabrica colesterol no fígado, o fígado retira mais LDL do sangue e o LDL cai](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/como-a-estatina-age.svg "A estatina age no fígado; o efeito protetor aparece ao longo do tempo.")
+
 O objetivo clínico não é produzir uma sensação imediata. A prevenção cardiovascular acontece ao longo do tempo, ao reduzir a probabilidade de que uma placa se rompa e provoque obstrução de uma artéria. Por isso, uma pessoa pode se sentir exatamente igual antes e depois de iniciar a medicação, mesmo quando o tratamento está cumprindo sua função.
 
 É importante separar esse mecanismo dos objetivos esportivos. Estatina não é suplemento, não aumenta força e não substitui treino de corrida ou treino de força. Quem procura correr e ganhar massa muscular precisa organizar carga, recuperação, alimentação e sono. A indicação de uma estatina, quando existe, trata do risco cardiovascular e não de desempenho.
 
 Também não se deve interpretar o colesterol como uma variável que precisa ser corrigida de maneira automática em todas as pessoas. A decisão médica começa pela estimativa de risco e pela conversa sobre benefícios, possíveis efeitos adversos, preferências e expectativa de vida funcional. Em algumas situações, a prevenção é claramente indicada. Em outras, especialmente na velhice sem doença cardiovascular conhecida, a conversa precisa ser mais cuidadosa.
-
-![Homem de meia-idade em consultório médico moderno, conversando com profissional de saúde fora de foco.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-2.webp)
 
 ## Quais são os benefícios das estatinas para idosos?
 
@@ -67,6 +65,8 @@ A idade aumenta o risco de eventos cardiovasculares, mas idade isolada não resp
 
 A evidência mais recente em idosos sem doença cardiovascular conhecida trouxe uma mensagem equilibrada. O tratamento reduziu eventos cardiovasculares importantes, mas não demonstrou aumento geral do tempo vivido sem demência ou incapacidade física persistente. Isso não significa que a estatina cause demência ou incapacidade. Significa que prevenir eventos cardíacos não necessariamente muda todos os aspectos do envelhecimento saudável.
 
+![Em idosos sem doença cardiovascular, a evidência mostrou menos infarto, AVC e procedimentos cardíacos, mas não ganho geral de vida sem demência ou incapacidade](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/evidencia-em-idosos.svg "Benefício cardiovascular real, que precisa ser pesado junto com as prioridades de cada pessoa.")
+
 Esse ponto é decisivo para uma conversa madura. Para quem valoriza continuar caminhando, correndo, viajando e mantendo independência, evitar um evento cardiovascular pode ser um benefício muito relevante. Ao mesmo tempo, a pessoa precisa entender que o medicamento não funciona como uma garantia de preservar força, memória ou autonomia. Essas metas também dependem de atividade física, sono, alimentação, controle da pressão e cuidado com doenças crônicas.
 
 A prevenção pode ter peso diferente quando o risco cardiovascular é elevado. Histórico de doença arterial, diabetes, pressão alta persistente, tabagismo e alterações importantes em exames mudam a análise. Já uma pessoa robusta, sem eventos prévios e com baixa carga de doenças pode preferir uma decisão mais conservadora, desde que essa escolha seja feita com informação e acompanhamento.
@@ -74,8 +74,6 @@ A prevenção pode ter peso diferente quando o risco cardiovascular é elevado. 
 Para atletas e praticantes de esporte, o benefício cardiovascular deve ser integrado ao plano de treinamento. Correr pode melhorar condicionamento e saúde vascular, mas não elimina fatores de risco nem transforma automaticamente um colesterol elevado em uma condição sem importância. O exercício é parte do tratamento global, não uma justificativa para ignorar uma indicação clínica.
 
 A avaliação deve incluir o que a pessoa considera um bom resultado. Alguns priorizam reduzir o risco de um evento cardíaco; outros dão maior peso à possibilidade de sintomas musculares ou à simplificação da rotina de medicamentos. A decisão compartilhada evita tanto o uso automático quanto a recusa baseada apenas em medo.
-
-![Cientista em laboratório analisando dados em tela, com equipamentos ao fundo.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-3.webp)
 
 ## Quais são os riscos e efeitos colaterais das estatinas?
 
@@ -89,11 +87,11 @@ Alterações hepáticas podem aparecer em exames, por isso a história clínica 
 
 O maior erro é transformar uma suspeita em decisão definitiva. Interromper, reiniciar ou trocar o medicamento por conta própria pode deixar o risco cardiovascular sem proteção ou dificultar a identificação da causa real do sintoma. O caminho mais seguro é registrar quando a queixa começou, quais músculos estão envolvidos, como ela interfere no treino e quais outros produtos ou medicamentos estão sendo usados.
 
+![Fluxo para dor ou fraqueza muscular nova em quem usa estatina: não suspender sozinho, registrar os sintomas e fazer avaliação médica; sinais para falar com o médico logo](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/dor-muscular-e-estatina.svg "Registrar os sintomas ajuda o médico a separar efeito do remédio, carga de treino e lesão.")
+
 A pessoa que corre pode precisar ajustar temporariamente a carga enquanto investiga uma dor. Isso não significa abandonar o exercício. Em muitos casos, é possível manter movimento leve, trabalho de mobilidade ou atividades que não agravem o quadro, com retorno progressivo ao treinamento após esclarecer o problema.
 
 Uma conversa cuidadosa também combate o efeito nocebo, quando a expectativa de dano aumenta a percepção de sintomas. Isso não torna a queixa imaginária. O sintoma é real e precisa ser acolhido, mas sua causa deve ser avaliada com método.
-
-![Médico explicando algo para paciente idoso em consultório claro.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-4.webp)
 
 ## Como as estatinas se comparam a outras opções de tratamento?
 
@@ -110,8 +108,6 @@ Existem situações em que o médico considera outra estratégia farmacológica,
 Na prática esportiva, a comparação deve incluir o impacto sobre a rotina. Um plano possível é aquele que a pessoa consegue manter sem sacrificar o sono, a recuperação e a regularidade do treino. A consulta de Medicina Esportiva pode organizar essa análise quando o objetivo é cuidar do coração sem perder de vista desempenho, força e autonomia.
 
 O tratamento mais eficaz no papel pode falhar se não for compreendido ou aceito. Explicar o motivo da prescrição, o que observar e quando retornar melhora a segurança. O acompanhamento também permite rever a decisão quando o contexto clínico muda.
-
-![Pessoa preparando salada colorida em cozinha clara e moderna.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-5.webp)
 
 ## Qual a recomendação atual para o uso de estatinas em idosos?
 
@@ -131,8 +127,6 @@ O Dr. Bruno Felix recomenda que decisões sobre prevenção cardiovascular sejam
 
 O próximo passo é reunir exames recentes, lista completa de medicamentos e suplementos, histórico familiar e descrição dos sintomas ou objetivos esportivos. Com essas informações, a conversa deixa de ser uma disputa entre opiniões e passa a ser uma decisão clínica fundamentada.
 
-![Homem praticando levantamento de peso em academia com fundo desfocado.](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/correr-ganhar-massa-muscular-6.webp)
-
 ## Como a alimentação e o exercício influenciam o colesterol?
 
 Alimentação e exercício influenciam o colesterol e o risco cardiovascular, mas exercem funções diferentes. A corrida melhora o condicionamento e a saúde metabólica, enquanto o treino de força é o estímulo central para ganhar massa muscular; ambos funcionam melhor quando acompanhados de alimentação adequada, sono e progressão planejada.
@@ -146,6 +140,8 @@ O treino de força deve progredir de acordo com a capacidade da pessoa, respeita
 O exercício aeróbico pode ser moderado ou vigoroso conforme a condição clínica e a experiência esportiva. Quem está parado deve começar de modo sustentável, com sessões que consiga repetir. A consistência é mais importante do que iniciar com intensidade incompatível com a recuperação. Para quem já treina, a organização semanal precisa evitar que a corrida prejudique as sessões de força ou o sono.
 
 A alimentação não deve ser usada para justificar a suspensão de uma estatina indicada. Da mesma forma, a prescrição do medicamento não substitui hábitos que protegem a capacidade funcional. Controle da pressão, sono reparador, manejo do estresse, treino de força e condicionamento cardiorrespiratório formam uma rede de proteção mais ampla.
+
+![Diagrama com o coração no centro e sete fatores de proteção: estatina quando indicada, alimentação, aeróbico, treino de força, sono, pressão e glicose controladas e não fumar](/blog/imagens/remedios-para-baixar-colesterol-estatinas-em-idosos-qual-a-atual-recomendacao/rede-de-protecao.svg "Proteger o coração é somar peças: remédio, quando indicado, e hábitos.")
 
 A composição corporal também merece uma leitura cuidadosa. O objetivo não é perseguir apenas um número na balança, e sim reduzir gordura quando necessário, preservar músculo e melhorar função. Essa perspectiva é particularmente importante no envelhecimento, quando força e independência dizem mais sobre saúde do que o peso isolado.
 

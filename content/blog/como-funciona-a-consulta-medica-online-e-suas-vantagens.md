@@ -46,8 +46,6 @@ A consulta médica online aproxima o cuidado esportivo da rotina de quem treina,
 - Escolha um ambiente reservado, tenha seus documentos e exames disponíveis e descreva com precisão o que mudou no seu desempenho ou bem-estar.
     
 
-![](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/05663324-0039-409e-a503-edfbe03194b9.webp)
-
 ## Como funciona a consulta médica online
 
 A consulta médica online acontece por atendimento remoto entre médico e paciente, geralmente com conversa por vídeo ou outro canal seguro. Na Medicina Esportiva, ela começa pela definição da prioridade do praticante, passa pela análise da rotina de treino e termina com um plano de cuidado, que pode incluir exames, ajustes, encaminhamentos e acompanhamento presencial quando necessário.
@@ -66,7 +64,7 @@ A consulta também precisa começar com boas condições técnicas. Use um local
 
 No Brasil, a telemedicina ganhou espaço como forma de conectar pacientes e médicos depois da pandemia de COVID-19, segundo a Pristyn Care. O crescimento, porém, não elimina a responsabilidade de definir limites. Um atendimento remoto bem feito não promete resolver tudo pela tela. Ele identifica o que pode avançar com segurança e o que precisa de outra forma de avaliação.
 
-![Uma balança com um estetoscópio de um lado e um ícone de calendário do outro.](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/consulta-medica-online-2.webp)
+![Quatro etapas da consulta online: prioridade, conversa, decisão sobre o que dá para conduzir à distância e plano de cuidado](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/como-funciona.svg "Do motivo da consulta ao plano: o formato muda, o raciocínio clínico não.")
 
 ## Quais são as vantagens da consulta médica online?
 
@@ -112,8 +110,6 @@ Receitas e atestados emitidos em teleconsulta precisam de assinatura digital do 
 
 Na prática esportiva, privacidade também protege a autonomia. O atleta deve poder falar sobre dor, cansaço, sono, alimentação, medo de lesão e pressão por resultado sem receio de exposição. Para o Dr. Bruno Felix, a consulta deve transformar essas informações em decisões individualizadas de saúde e performance, sempre com base clínica e atenção aos limites do atendimento remoto.
 
-![Uma lista de verificação com um ícone de estetoscópio e um calendário.](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/consulta-medica-online-3.webp)
-
 ## Quando a consulta online é adequada e quando não é
 
 A consulta médica online é especialmente útil quando a pergunta pode ser respondida com história clínica, análise de documentos e acompanhamento da evolução. Isso inclui discutir uma dor que já foi avaliada, revisar exames solicitados por motivo definido, reorganizar a progressão do treino, avaliar recuperação e planejar uma consulta presencial. Também pode ajudar a pessoa que deseja começar a atividade física a entender quais informações levar para uma avaliação pré-participação.
@@ -128,7 +124,7 @@ Para quem vive com doença crônica, o acompanhamento combina continuidade e rev
 
 Esse critério preserva o que há de mais importante na consulta: uma decisão feita para aquela pessoa, naquele momento e naquela modalidade. O treino é um estímulo; sono, alimentação, estresse, histórico de saúde e recuperação interferem na resposta. Por isso, a qualidade do atendimento depende de integrar essas variáveis, e não de escolher a tela como fim em si mesma.
 
-![Como se preparar para a consulta médica online](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/consulta-medica-online-4.webp)
+![Quando a consulta online funciona bem e quando é preciso atendimento presencial ou de urgência](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/online-ou-presencial.svg "O atendimento remoto é ótimo para muitas etapas, mas não substitui o exame físico nem a urgência.")
 
 ## Como se preparar para a consulta médica online
 
@@ -139,6 +135,8 @@ Separe exames, laudos e relatórios já realizados. Não é necessário reunir d
 No atendimento, responda com honestidade, inclusive quando a rotina não saiu como planejado. O médico precisa conhecer o treino real, não a versão ideal. Isso inclui pausas, noites mal dormidas, dificuldade de manter alimentação, aumento repentino de carga e receio de reduzir a atividade. Quanto mais fiel o contexto, mais seguro será o plano.
 
 Ao final, confirme o que foi decidido. Pergunte quais sinais exigem nova avaliação, se a atividade deve ser adaptada, quais exames têm finalidade definida e quando será o retorno. Se houver encaminhamento presencial, entenda o motivo e a prioridade. Um plano claro evita interpretações improvisadas e ajuda o atleta a participar do próprio cuidado.
+
+![Checklist da consulta online, com o que preparar antes e o que fazer na hora](/blog/imagens/como-funciona-a-consulta-medica-online-e-suas-vantagens/checklist-consulta-online.svg "Salve este checklist para a sua próxima consulta.")
 
 O próximo passo é escolher o formato conforme a necessidade. Para uma conversa inicial, acompanhamento, revisão de exames ou planejamento esportivo, a consulta online pode organizar o caminho. Para urgência, instabilidade ou necessidade de exame físico, procure atendimento presencial. O Dr. Bruno Felix atende atletas profissionais, amadores e pessoas que praticam atividades físicas, presencialmente em Florianópolis e região e online para todo o Brasil, com atuação em Medicina Esportiva voltada à saúde e à performance.
 

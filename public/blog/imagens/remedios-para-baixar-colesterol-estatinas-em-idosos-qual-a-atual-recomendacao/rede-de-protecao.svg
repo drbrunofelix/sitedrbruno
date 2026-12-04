@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Diagrama com o coração no centro, ligado a sete fatores de proteção: estatina quando indicada, alimentação de qualidade, aeróbico, treino de força, sono reparador, pressão e glicose controladas e não fumar.">
+<rect width="720" height="520" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Uma rede de proteção, não uma peça só</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Remédio não substitui hábito, e hábito não substitui remédio indicado</text>
+<line x1="360" y1="286" x2="360.0" y2="129.2" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="525.1" y2="188.2" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="565.9" y2="320.9" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="451.6" y2="427.3" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="268.4" y2="427.3" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="154.1" y2="320.9" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<line x1="360" y1="286" x2="194.9" y2="188.2" stroke="#157875" stroke-width="2" stroke-opacity=".45"/>
+<rect x="252.0" y="111.2" width="216" height="36" rx="18" fill="#FCF1DA" stroke="#B7791F" stroke-width="1.5"/>
+<text x="360.0" y="134.2" font-size="14" font-weight="700" fill="#B7791F" text-anchor="middle">Estatina, quando indicada</text>
+<rect x="420.9" y="170.2" width="208" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="525.1" y="193.2" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Alimentação de qualidade</text>
+<rect x="461.7" y="302.9" width="208" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="565.9" y="325.9" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Aeróbico (corrida, bike)</text>
+<rect x="381.6" y="409.3" width="140" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="451.6" y="432.3" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Treino de força</text>
+<rect x="202.2" y="409.3" width="132" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="268.4" y="432.3" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Sono reparador</text>
+<rect x="30.9" y="302.9" width="246" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="154.1" y="325.9" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Pressão e glicose controladas</text>
+<rect x="147.7" y="170.2" width="94" height="36" rx="18" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="194.9" y="193.2" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Não fumar</text>
+<circle cx="360" cy="286" r="62" fill="#157875"/>
+<path d="M360 308 C320 280 330 248 360 266 C390 248 400 280 360 308 Z" fill="#fff"/>
+<text x="684.0" y="500.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

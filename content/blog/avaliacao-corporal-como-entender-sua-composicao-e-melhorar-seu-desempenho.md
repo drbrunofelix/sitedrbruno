@@ -41,8 +41,6 @@ A avaliação corporal ajuda atletas e praticantes de esportes a entender se as 
 - A interpretação deve cruzar laudo, cintura, força, medidas, recuperação e desempenho, sem transformar um número em diagnóstico isolado.
 - Depois da avaliação, o passo mais útil é transformar os achados em ajustes acompanháveis de treino, rotina e cuidado médico.
 
-![Pessoa em pé em balança digital com fundo branco, vista de cima](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-1.webp)
-
 ## O que é avaliação corporal?
 
 Avaliação corporal é o processo de medir e interpretar características do corpo, com atenção ao peso, às medidas e à composição corporal. Na prática esportiva, ela procura entender a relação entre gordura, massa magra, água, função e desempenho, e não apenas registrar quanto a pessoa pesa.
@@ -55,7 +53,7 @@ O IMC pode contribuir para uma triagem, porém não diferencia gordura de múscu
 
 O objetivo não é perseguir um número isolado. É construir uma fotografia suficientemente confiável para orientar uma decisão e, depois, comparar fotografias feitas em condições semelhantes. No entendimento do Dr. Bruno Felix, a avaliação ganha valor quando responde a uma pergunta concreta do praticante: a estratégia está preservando função, apoiando o desempenho e favorecendo saúde?
 
-![Gráfico de barras mostrando composição corporal com diferentes cores em fundo claro](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-2.webp)
+![Esquema: o peso da balança se divide em gordura e massa livre de gordura, que inclui músculo, água, ossos, órgãos e glicogênio; o IMC não diferencia gordura de músculo](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/o-que-o-peso-esconde.svg "A balança mostra um número só; a composição corporal mostra do que ele é feito.")
 
 ## Por que a avaliação da composição corporal é importante?
 
@@ -65,17 +63,19 @@ O LANUTRI, ligado ao Instituto de Nutrição Josué de Castro da UFRJ, descreve 
 
 Uma mudança de peso pode esconder caminhos diferentes. A pessoa pode perder gordura e preservar músculo, perder água e manter gordura, ou ganhar massa corporal sem que isso signifique piora. Por isso, a pergunta mais útil não é simplesmente se o peso subiu ou desceu. É perguntar de onde veio a mudança e se ela está acompanhada de melhora, estabilidade ou queda na força, nas medidas, na disposição e no desempenho.
 
+![Três situações com barras de antes e depois: perder gordura e preservar músculo, perder água e manter a gordura, ganhar massa sem ganhar gordura](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/mesma-balanca-caminhos-diferentes.svg "Duas pessoas podem perder o mesmo peso por caminhos bem diferentes.")
+
 A avaliação também pode revelar que a meta escolhida está mal formulada. Em vez de perseguir redução indiscriminada de peso, pode ser mais coerente preservar função, controlar a gordura visceral quando houver indicação clínica, melhorar a relação entre força e massa corporal ou sustentar a recuperação. Para isso, o profissional relaciona o laudo ao treino, ao sono, à alimentação, à hidratação e ao ciclo de competições.
 
 O acompanhamento seriado é mais informativo que uma consulta pontual. O ideal é repetir o mesmo método, com o mesmo preparo e, quando possível, com o mesmo avaliador. Essa padronização reduz mudanças artificiais e permite enxergar tendência. Mesmo assim, a tendência precisa ser confrontada com sinais do cotidiano: como a pessoa treina, recupera, compete e se sente.
 
 Uma avaliação corporal não substitui a avaliação médica quando há sintomas, histórico relevante ou queda inexplicada de desempenho. Dor no peito durante o esforço, desmaio, cansaço fora do esperado e histórico familiar de morte súbita em idade jovem exigem investigação própria antes de interpretar a composição como prioridade. O corpo do atleta deve ser analisado sob o estresse do exercício, não apenas em repouso.
 
-![Pessoa sendo medida com fita métrica por profissional de saúde em consultório médico](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-3.webp)
-
 ## Quais são os principais métodos de avaliação corporal?
 
 Os principais métodos incluem antropometria, bioimpedância, pesagem hidrostática e exames de imagem. Eles não entregam exatamente a mesma informação: alguns são mais acessíveis e úteis para acompanhamento, enquanto outros oferecem estimativas mais detalhadas ou precisas em situações específicas.
+
+![Quatro métodos de avaliação corporal com vantagens e limites: antropometria, bioimpedância, pesagem hidrostática e exames de imagem](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/metodos-de-avaliacao.svg "Cada método tem seu papel; o importante é escolher pela pergunta e repetir do mesmo jeito.")
 
 ### Antropometria
 
@@ -111,8 +111,6 @@ A tomografia computadorizada aparece entre os métodos indiretos capazes de ofer
 
 O LANUTRI também cita ressonância magnética, absorciometria de raio X de dupla energia e pletismografia como métodos indiretos. O ponto mais importante não é decorar a lista, mas entender que precisão, custo, disponibilidade, exposição e objetivo precisam ser ponderados. Nenhum método elimina a necessidade de uma boa história, exame físico e interpretação contextualizada.
 
-![Ambiente de consultório médico com equipamentos de avaliação física](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-4.webp)
-
 ## Como é uma avaliação corporal?
 
 A avaliação começa com uma conversa sobre objetivo, saúde e treinamento. Depois, o profissional escolhe medidas e método, realiza o exame com preparo padronizado e interpreta o resultado junto com dados de desempenho, recuperação e rotina.
@@ -127,8 +125,6 @@ A etapa de coleta deve ser tranquila e respeitosa. O avaliador registra o métod
 
 No fim, o laudo não deve ser entregue sem explicação. O profissional apresenta o que foi medido, o que foi estimado, quais são as limitações e como o resultado se relaciona com o objetivo esportivo. Uma consulta de retorno pode ser necessária para observar a resposta às mudanças e decidir se o método escolhido continua adequado.
 
-![Profissional de saúde analisando dados em prancheta em consultório médico](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-5.webp)
-
 ## Qual profissional faz avaliação corporal?
 
 A avaliação pode ser feita por médico do esporte, nutricionista ou profissional de educação física habilitado para realizar as medidas específicas, conforme sua formação e as regras profissionais aplicáveis. Quando há sintomas, condições clínicas, uso de medicamentos ou decisões que envolvem diagnóstico e tratamento, a avaliação médica é especialmente importante.
@@ -140,8 +136,6 @@ Na medicina do esporte, a análise não fica restrita ao corpo parado. O médico
 O Dr. Bruno Felix oferece consultas de Medicina Esportiva para atletas profissionais, amadores e pessoas que buscam melhorar saúde e performance. Atua em Florianópolis e região, com atendimento presencial e online para todo o Brasil. Sua avaliação da composição corporal faz parte de uma abordagem individualizada, na qual o número do laudo é interpretado junto da modalidade, do treino e dos objetivos da pessoa.
 
 Em situações com dor no peito ao esforço, desmaio, cansaço desproporcional ou histórico familiar relevante, a prioridade é investigar segurança para o exercício. A avaliação corporal pode ser útil, mas não deve atrasar uma análise pré participação quando há sinais que pedem atenção.
-
-![Gráfico de pizza mostrando percentual de gordura corporal em fundo claro](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-6.webp)
 
 ## Como interpretar os resultados da avaliação corporal?
 
@@ -155,11 +149,11 @@ Também é importante conhecer a qualidade da evidência para cada equipamento e
 
 A melhor comparação é, em geral, da pessoa consigo mesma. Repetir método, preparo, horário aproximado, posição e avaliador ajuda a reduzir ruído. O acompanhamento sugerido para um exame de composição corporal na Universidade Nova de Lisboa é de regularidade trimestral, mas o intervalo apropriado depende do objetivo, do ritmo das mudanças e da decisão clínica. Não faz sentido medir com frequência e alterar a estratégia a cada oscilação pequena.
 
+![Checklist para tornar um exame comparável ao outro e indicadores para ler junto: cintura, força, desempenho, recuperação, sono e disposição](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/como-comparar-exames.svg "Protocolo igual reduz o ruído; a tendência vale mais que um número isolado.")
+
 O resultado precisa conversar com a função. Se a gordura diminui, mas a força, o humor, o sono e a performance pioram, a estratégia merece revisão. Se o peso não muda, mas a cintura reduz e a força se mantém, pode haver uma adaptação favorável que a balança não captura. O laudo é uma peça do raciocínio, não o veredito.
 
 Por fim, percentuais não devem ser usados para comparar atletas de modalidades diferentes nem para impor um padrão corporal. O significado de uma composição depende da saúde, da capacidade de sustentar o treinamento, da recuperação e das exigências reais da modalidade. A interpretação profissional protege o praticante de conclusões apressadas e de metas que sacrificam função.
-
-![Pessoa fazendo anotações em caderno com caneta em mesa de madeira](/blog/imagens/avaliacao-corporal-como-entender-sua-composicao-e-melhorar-seu-desempenho/avaliacao-corporal-7.webp)
 
 ## Quais são os próximos passos após a avaliação?
 

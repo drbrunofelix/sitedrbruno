@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Esquema: a estatina bloqueia uma enzima que fabrica colesterol no fígado; o fígado passa a retirar mais LDL do sangue; o LDL cai e, com o tempo, o risco de infarto e AVC diminui.">
+<rect width="720" height="480" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como a estatina age</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Menos colesterol fabricado no fígado, menos LDL circulando (esquema)</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#157875"/></marker></defs>
+<path d="M60 170 C60 128 130 112 210 116 C290 120 330 132 330 154 C330 176 290 196 250 214 C210 232 170 262 130 262 C86 262 60 222 60 170 Z" fill="#C98B7A" stroke="#9E6352" stroke-width="3"/>
+<text x="84.0" y="152.0" font-size="17" font-weight="700" fill="#fff" text-anchor="start">Fígado</text>
+<circle cx="200" cy="180" r="26" fill="#fff" fill-opacity=".9"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(0 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(45 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(90 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(135 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(180 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(225 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(270 200 180)"/>
+<rect x="195" y="150" width="10" height="10" fill="#4a6267" transform="rotate(315 200 180)"/>
+<circle cx="200" cy="180" r="18" fill="#4a6267"/><circle cx="200" cy="180" r="7" fill="#fff"/>
+<line x1="170" y1="210" x2="230" y2="150" stroke="#C2410C" stroke-width="7" stroke-linecap="round"/>
+<text x="84.0" y="198.0" font-size="13.5" font-weight="700" fill="#fff" text-anchor="start">enzima</text>
+<text x="84.0" y="216.0" font-size="13.5" font-weight="700" fill="#fff" text-anchor="start">bloqueada →</text>
+<rect x="420" y="140" width="264" height="70" rx="35" fill="#FDF0EE" stroke="#E2A89C" stroke-width="3"/>
+<circle cx="456" cy="162" r="12" fill="#F2B33D" stroke="#B7801A" stroke-width="2" opacity="0.35"/>
+<circle cx="500" cy="188" r="12" fill="#F2B33D" stroke="#B7801A" stroke-width="2" opacity="0.35"/>
+<circle cx="548" cy="160" r="12" fill="#F2B33D" stroke="#B7801A" stroke-width="2" opacity="1"/>
+<circle cx="596" cy="186" r="12" fill="#F2B33D" stroke="#B7801A" stroke-width="2" opacity="1"/>
+<circle cx="644" cy="164" r="12" fill="#F2B33D" stroke="#B7801A" stroke-width="2" opacity="1"/>
+<text x="552.0" y="128.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="middle">Sangue</text>
+<path d="M430 220 C400 250 370 240 340 220" fill="none" stroke="#157875" stroke-width="3" marker-end="url(#a)"/>
+<text x="392.0" y="268.0" font-size="13.5" font-weight="700" fill="#157875" text-anchor="middle">o fígado capta</text>
+<text x="392.0" y="286.0" font-size="13.5" font-weight="700" fill="#157875" text-anchor="middle">mais LDL</text>
+<rect x="36" y="318" width="208" height="110" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="62" cy="346" r="14" fill="#157875"/>
+<text x="62.0" y="351.0" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="52.0" y="382.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">Bloqueia uma enzima que</text>
+<text x="52.0" y="400.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">fabrica colesterol no fígado</text>
+<rect x="256" y="318" width="208" height="110" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="282" cy="346" r="14" fill="#157875"/>
+<text x="282.0" y="351.0" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="272.0" y="382.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">O fígado passa a retirar</text>
+<text x="272.0" y="400.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">mais LDL do sangue</text>
+<rect x="476" y="318" width="208" height="110" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="502" cy="346" r="14" fill="#157875"/>
+<text x="502.0" y="351.0" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="492.0" y="382.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">O LDL cai e, com o tempo,</text>
+<text x="492.0" y="400.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">o risco de infarto</text>
+<text x="492.0" y="418.0" font-size="13.5" font-weight="600" fill="#0d1a18" text-anchor="start">e AVC diminui</text>
+<text x="684.0" y="460.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

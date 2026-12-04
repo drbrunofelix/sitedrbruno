@@ -41,8 +41,6 @@ Lesões no esporte podem interromper treinos, competições e até atividades do
 - Sinais como deformidade, perda de força, incapacidade de apoiar o membro ou sintomas neurológicos exigem avaliação.
 - A retomada deve respeitar sintomas, função, modalidade praticada e evolução clínica.
 
-![Pé com faixa elástica para reabilitação de lesão.](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/lesoes-no-esporte-1.webp)
-
 ## O que são lesões no esporte?
 
 Lesões no esporte são danos ou alterações de funcionamento que surgem durante a prática esportiva ou como consequência da carga acumulada de treino. Podem envolver músculos, tendões, ligamentos, ossos, articulações, nervos e outras estruturas. Algumas aparecem de forma imediata, como uma torção depois de uma mudança brusca de direção; outras começam com desconforto discreto e evoluem quando a pessoa mantém a mesma carga sem recuperação suficiente.
@@ -53,7 +51,7 @@ O risco depende da interação entre a pessoa, a modalidade e o contexto. Aument
 
 Na Medicina Esportiva, a avaliação não deve olhar apenas para o local dolorido. É importante entender o treino, a progressão, a recuperação, o sono, a alimentação, a hidratação, o histórico de lesões e a meta do praticante. A consulta do Dr. Bruno Felix parte dessa visão integrada, avaliando a pessoa sob o estresse do exercício, e não somente em repouso.
 
-![Joelho com bolsa de gelo para alívio da dor.](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/lesoes-no-esporte-2.webp)
+![Gráfico esquemático: a capacidade do corpo sobe devagar; a progressão gradual da carga fica abaixo dela e um aumento brusco entra na zona de sobrecarga](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/carga-x-capacidade.svg "A lesão por sobrecarga aparece quando a carga sobe mais rápido que a capacidade de adaptação.")
 
 ## Quais são os tipos de lesões no esporte?
 
@@ -68,6 +66,8 @@ O esforço excessivo é uma das causas mais comuns. Ele aparece quando tecidos s
 O trauma por impacto ocorre quando uma força externa atinge o corpo, como em uma colisão, queda ou contato esportivo. Já fraturas e deslocamentos exigem atenção especial porque podem alterar o alinhamento, a estabilidade e a função do membro. Não é prudente tentar recolocar uma articulação no lugar por conta própria.
 
 Entorses comprometem ligamentos, enquanto estiramentos atingem músculos ou tendões. Eles costumam ocorrer após esforço súbito e forçado, especialmente em corridas com mudanças repentinas de direção, conforme descreve o Manual MSD. Inchaço rápido, hematoma, estalo, instabilidade ou dificuldade de movimentar são sinais que justificam avaliação.
+
+![Os quatro tipos de lesão no esporte: esforço excessivo, trauma por impacto, fraturas e deslocamentos, entorses e estiramentos](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/os-4-tipos-de-lesao.svg "Os quatro grandes grupos de lesão no esporte, segundo o Manual MSD.")
 
 ### Quais são os 5 tipos de lesões mais comuns?
 
@@ -88,8 +88,6 @@ As lesões musculares podem ser organizadas, de forma prática, em contusão, es
 A ruptura representa um dano mais amplo às fibras, com intensidade variável. Pode haver dor súbita, perda de força, limitação para caminhar ou correr e, em alguns casos, uma depressão perceptível no músculo. O diagnóstico não deve ser baseado apenas na sensação do atleta, porque problemas em tendões, articulações e nervos podem produzir sintomas parecidos.
 
 O local, o momento em que a dor apareceu, a capacidade de continuar o movimento e a evolução nas horas seguintes ajudam o médico a definir a gravidade. Evite transformar uma dor aguda em teste de resistência. Continuar a atividade para verificar se melhora pode ampliar o dano ou modificar a mecânica do gesto esportivo.
-
-![Mão segurando um copo d'água ao lado de um kit de primeiros socorros.](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/lesoes-no-esporte-3.webp)
 
 ## Como prevenir lesões no esporte?
 
@@ -121,21 +119,19 @@ A escolha não deve se basear apenas em aparência ou promessa de desempenho. Ve
 
 Crianças e adolescentes também precisam de atenção ao tamanho do equipamento, à supervisão e ao tempo de exposição. Algumas modalidades têm diretrizes específicas sobre o período durante o qual crianças atletas podem praticar ou jogar. O limite deve respeitar maturação, recuperação e sinais de fadiga, sem tratar o jovem como um adulto em miniatura.
 
-![Perna com tala e atadura, em repouso.](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/lesoes-no-esporte-4.webp)
-
 ## Quando procurar ajuda médica?
 
 Procure ajuda médica quando a dor é intensa, persiste, piora ou impede movimentos e apoio, e também diante de deformidade, inchaço importante, perda de força, dormência, desmaio, falta de ar ou trauma relevante. Mesmo sem emergência evidente, dor que retorna sempre no mesmo treino merece investigação.
 
 Alguns sinais indicam que não é adequado observar em casa por muito tempo: articulação deformada, suspeita de fratura, incapacidade de apoiar o membro, estalo acompanhado de perda funcional, aumento rápido do inchaço, hematoma extenso ou instabilidade. Dormência, formigamento, fraqueza súbita, confusão, desorientação ou alteração de consciência também exigem atendimento imediato.
 
+![Sinais que pedem atendimento imediato e sinais que pedem uma avaliação agendada depois de uma dor ou lesão no esporte](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/quando-procurar-ajuda.svg "Na dúvida entre esperar e procurar ajuda, use estes sinais como guia.")
+
 Em lesões na cabeça, o cuidado deve ser maior. Dor de cabeça progressiva, vômitos, sonolência incomum, dificuldade de concentração, alteração de fala ou comportamento e perda de memória após impacto justificam avaliação. A lesão cerebral traumática ocorre com maior frequência em crianças muito pequenas, adolescentes, adultos jovens e pessoas idosas, mas qualquer faixa etária pode ser afetada durante o esporte.
 
 A consulta também é indicada quando a dor aparece repetidamente durante a atividade, acorda a pessoa, limita tarefas simples ou não melhora com redução do estímulo. A avaliação médica pode incluir exame físico direcionado, análise da modalidade, revisão do treino e exames complementares quando realmente necessários. O objetivo é diferenciar uma sobrecarga manejável de uma lesão que exige conduta específica.
 
 Antes de iniciar um programa mais intenso, a avaliação pré-participação ajuda a identificar condições que podem tornar o exercício perigoso e barreiras que precisam ser tratadas. Ela não precisa ser um pacote igual para todos: idade, histórico, fatores de risco e intensidade pretendida orientam a investigação.
-
-![Dicas para recuperação de lesões](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/lesoes-no-esporte-5.webp)
 
 ## Dicas para recuperação de lesões
 
@@ -146,6 +142,8 @@ No início, interrompa a atividade que provoca dor e evite testar repetidamente 
 A recuperação precisa ser específica. Uma pessoa que torceu o tornozelo pode precisar recuperar mobilidade, equilíbrio, força e capacidade de mudar de direção. Quem teve dor no ombro deve ser avaliado para entender a relação entre mobilidade, controle da escápula, força e gesto esportivo. Em lesões musculares, a progressão costuma partir de movimentos confortáveis e avançar para contrações, força e velocidade conforme a função retorna.
 
 Retomar o treino apenas porque a dor diminuiu pode ser precipitado. Antes de voltar à modalidade, a pessoa deve conseguir executar tarefas relacionadas ao esporte sem piora relevante durante ou depois. A carga, a intensidade e a complexidade do gesto entram progressivamente, com atenção à resposta nas horas seguintes. Se o sintoma aumenta de sessão para sessão, o plano precisa ser revisto.
+
+![Escada de cinco degraus para voltar ao esporte: proteger, movimento sem piorar, força e equilíbrio, gestos do esporte e intensidade habitual](/blog/imagens/como-prevenir-lesoes-no-esporte-dicas-essenciais/volta-ao-esporte.svg "Cada degrau só começa quando o anterior está tranquilo, sem piora nas horas seguintes.")
 
 Recorrência é um sinal de que a causa ainda pode estar presente. Tornozelo e joelho foram os locais mais associados à repetição entre atletas universitários avaliados em 2026 pelo CIPEEX. Nesses casos, vale revisar técnica, força, mobilidade, equipamento, superfície, sono, alimentação, hidratação, organização semanal e a velocidade do retorno.
 

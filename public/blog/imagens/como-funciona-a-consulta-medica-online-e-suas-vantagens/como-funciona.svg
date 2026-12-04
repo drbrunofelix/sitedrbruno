@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quatro etapas da consulta online: prioridade (o motivo e o objetivo), conversa (treino, sono, alimentação, histórico e exames), decisão (o que dá para conduzir à distância) e plano (orientações, exames, encaminhamento e retorno). Se o caso precisar de exame físico, testes ou urgência, o médico indica a avaliação presencial.">
+<rect width="720" height="450" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como funciona a consulta online</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Do motivo da consulta ao plano de cuidado</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#157875"/></marker></defs>
+<rect x="36" y="116" width="144" height="210" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="108" cy="160" r="24" fill="#157875"/>
+<text x="108.0" y="168.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="108.0" y="214.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Prioridade</text>
+<text x="108.0" y="242.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">Qual é o motivo</text>
+<text x="108.0" y="261.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">da consulta e o</text>
+<text x="108.0" y="280.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">objetivo agora?</text>
+<path d="M184 221 H198" stroke="#157875" stroke-width="3" marker-end="url(#a)"/>
+<rect x="204" y="116" width="144" height="210" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="276" cy="160" r="24" fill="#157875"/>
+<text x="276.0" y="168.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="276.0" y="214.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Conversa</text>
+<text x="276.0" y="242.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">Treino, sono,</text>
+<text x="276.0" y="261.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">alimentação, histórico</text>
+<text x="276.0" y="280.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">e exames</text>
+<path d="M352 221 H366" stroke="#157875" stroke-width="3" marker-end="url(#a)"/>
+<rect x="372" y="116" width="144" height="210" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="444" cy="160" r="24" fill="#157875"/>
+<text x="444.0" y="168.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="444.0" y="214.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Decisão</text>
+<text x="444.0" y="242.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">O que dá para</text>
+<text x="444.0" y="261.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">conduzir à distância</text>
+<text x="444.0" y="280.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">e o que não dá</text>
+<path d="M520 221 H534" stroke="#157875" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="116" width="144" height="210" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="612" cy="160" r="24" fill="#157875"/>
+<text x="612.0" y="168.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+<text x="612.0" y="214.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Plano</text>
+<text x="612.0" y="242.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">Orientações, exames,</text>
+<text x="612.0" y="261.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">encaminhamento</text>
+<text x="612.0" y="280.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="middle">e retorno</text>
+<rect x="36" y="346" width="648" height="56" rx="12" fill="#FCF1DA"/>
+<text x="360.0" y="371.0" font-size="14.5" font-weight="700" fill="#B7791F" text-anchor="middle">Se o caso precisar de exame físico, testes ou urgência,</text>
+<text x="360.0" y="391.0" font-size="14.5" font-weight="700" fill="#B7791F" text-anchor="middle">o próprio médico indica a avaliação presencial.</text>
+<text x="684.0" y="430.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

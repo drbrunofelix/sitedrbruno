@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Três situações com barras de antes e depois: perder gordura e preservar músculo (favorável); perder água e manter a gordura (a balança engana); ganhar massa sem ganhar gordura (pode ser bom). A pergunta útil é de onde veio a mudança de peso.">
+<rect width="720" height="520" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Mesma balança, caminhos diferentes</text>
+<rect x="36" y="104" width="14" height="14" rx="3" fill="#E8B04B"/>
+<text x="56.0" y="116.0" font-size="14" font-weight="600" fill="#4a6267" text-anchor="start">Gordura</text>
+<rect x="136" y="104" width="14" height="14" rx="3" fill="#157875"/>
+<text x="156.0" y="116.0" font-size="14" font-weight="600" fill="#4a6267" text-anchor="start">Músculo</text>
+<rect x="236" y="104" width="14" height="14" rx="3" fill="#7EC3E6"/>
+<text x="256.0" y="116.0" font-size="14" font-weight="600" fill="#4a6267" text-anchor="start">Água</text>
+<rect x="36" y="146" width="648" height="92" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<text x="56.0" y="180.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Perdeu gordura e</text>
+<text x="56.0" y="201.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">preservou músculo</text>
+<text x="56.0" y="224.0" font-size="14" font-weight="700" fill="#4a6267" text-anchor="start">peso ↓</text>
+<text x="300.0" y="179.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">antes</text>
+<rect x="310" y="164" width="88" height="20" rx="4" fill="#E8B04B"/>
+<rect x="400" y="164" width="118" height="20" rx="4" fill="#157875"/>
+<rect x="520" y="164" width="88" height="20" rx="4" fill="#7EC3E6"/>
+<text x="300.0" y="213.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">depois</text>
+<rect x="310" y="198" width="67" height="20" rx="4" fill="#E8B04B"/>
+<rect x="379" y="198" width="118" height="20" rx="4" fill="#157875"/>
+<rect x="499" y="198" width="88" height="20" rx="4" fill="#7EC3E6"/>
+<rect x="118" y="208" width="124" height="24" rx="12" fill="#E3F1F0"/>
+<text x="180.0" y="225.0" font-size="12.5" font-weight="700" fill="#157875" text-anchor="middle">Favorável</text>
+<rect x="36" y="250" width="648" height="92" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<text x="56.0" y="284.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Perdeu água e</text>
+<text x="56.0" y="305.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">manteve a gordura</text>
+<text x="56.0" y="328.0" font-size="14" font-weight="700" fill="#4a6267" text-anchor="start">peso ↓</text>
+<text x="300.0" y="283.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">antes</text>
+<rect x="310" y="268" width="88" height="20" rx="4" fill="#E8B04B"/>
+<rect x="400" y="268" width="118" height="20" rx="4" fill="#157875"/>
+<rect x="520" y="268" width="88" height="20" rx="4" fill="#7EC3E6"/>
+<text x="300.0" y="317.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">depois</text>
+<rect x="310" y="302" width="88" height="20" rx="4" fill="#E8B04B"/>
+<rect x="400" y="302" width="118" height="20" rx="4" fill="#157875"/>
+<rect x="520" y="302" width="67" height="20" rx="4" fill="#7EC3E6"/>
+<rect x="118" y="312" width="124" height="24" rx="12" fill="#FCF1DA"/>
+<text x="180.0" y="329.0" font-size="12.5" font-weight="700" fill="#B7791F" text-anchor="middle">A balança engana</text>
+<rect x="36" y="354" width="648" height="92" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<text x="56.0" y="388.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Ganhou massa</text>
+<text x="56.0" y="409.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">sem ganhar gordura</text>
+<text x="56.0" y="432.0" font-size="14" font-weight="700" fill="#4a6267" text-anchor="start">peso ↑</text>
+<text x="300.0" y="387.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">antes</text>
+<rect x="310" y="372" width="88" height="20" rx="4" fill="#E8B04B"/>
+<rect x="400" y="372" width="118" height="20" rx="4" fill="#157875"/>
+<rect x="520" y="372" width="88" height="20" rx="4" fill="#7EC3E6"/>
+<text x="300.0" y="421.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="end">depois</text>
+<rect x="310" y="406" width="88" height="20" rx="4" fill="#E8B04B"/>
+<rect x="400" y="406" width="139" height="20" rx="4" fill="#157875"/>
+<rect x="541" y="406" width="88" height="20" rx="4" fill="#7EC3E6"/>
+<rect x="118" y="416" width="124" height="24" rx="12" fill="#E3F1F0"/>
+<text x="180.0" y="433.0" font-size="12.5" font-weight="700" fill="#157875" text-anchor="middle">Pode ser bom</text>
+<text x="360.0" y="478.0" font-size="15.5" font-weight="700" fill="#0d1a18" text-anchor="middle">A pergunta útil não é só se o peso mudou: é de onde veio a mudança.</text>
+<text x="684.0" y="500.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

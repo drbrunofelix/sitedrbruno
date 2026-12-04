@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Em idosos sem doença cardiovascular prévia, a evidência mostrou menos infarto, menos AVC e menos procedimentos nas artérias do coração, mas não mostrou ganho geral de tempo vivido sem demência ou incapacidade física. Na decisão entram também risco cardiovascular, outras doenças e remédios, efeitos adversos, autonomia e prioridades.">
+<rect width="720" height="440" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Estatina em idosos sem doença cardiovascular</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Um benefício real, mas que precisa ser pesado caso a caso</text>
+<rect x="36" y="110" width="308" height="170" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="56.0" y="144.0" font-size="16.5" font-weight="700" fill="#157875" text-anchor="start">O que a evidência mostrou</text>
+<text x="56.0" y="176.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">✓</text>
+<text x="78.0" y="176.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Menos infarto</text>
+<text x="56.0" y="206.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">✓</text>
+<text x="78.0" y="206.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Menos AVC</text>
+<text x="56.0" y="236.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">✓</text>
+<text x="78.0" y="236.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Menos procedimentos</text>
+<text x="78.0" y="258.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">nas artérias do coração</text>
+<rect x="376" y="110" width="308" height="170" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="396.0" y="144.0" font-size="16.5" font-weight="700" fill="#B7791F" text-anchor="start">O que não mostrou</text>
+<text x="396.0" y="176.0" font-size="16" font-weight="800" fill="#B7791F" text-anchor="start">–</text>
+<text x="418.0" y="176.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Ganho geral de tempo vivido</text>
+<text x="418.0" y="198.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">sem demência ou</text>
+<text x="418.0" y="220.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">incapacidade física</text>
+<rect x="36" y="300" width="648" height="72" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<text x="56.0" y="328.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Na decisão entram também:</text>
+<text x="56.0" y="352.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">risco cardiovascular, outras doenças e remédios, efeitos adversos, autonomia e prioridades</text>
+<text x="36.0" y="396.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Quem já teve infarto, AVC ou doença arterial está em outra situação: a indicação tende a ser mais firme.</text>
+<text x="684.0" y="420.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

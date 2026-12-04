@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quatro tipos de lesão no esporte: esforço excessivo, quando a repetição ou a carga supera o que o tecido tolera; trauma por impacto, por colisão, queda ou contato; fraturas e deslocamentos, que alteram alinhamento e estabilidade; e entorses e estiramentos, em ligamentos, músculos ou tendões.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Os 4 tipos de lesão no esporte</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Uma mesma ocorrência pode combinar mais de um mecanismo</text>
+<rect x="36" y="108" width="318" height="158" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="88" cy="160" r="34" fill="#E3F1F0"/>
+<g transform="translate(88 160) scale(.72) translate(-88 -160)"><path d="M70 154 A20 20 0 0 1 104 148" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round"/><path d="M106 166 A20 20 0 0 1 72 172" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round"/><path d="M98 138 l8 10 l-12 2" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 182 l-8 -10 l12 -2" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="136.0" y="166.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="start">Esforço excessivo</text>
+<text x="58.0" y="216.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Repetição ou carga acima do que</text>
+<text x="58.0" y="235.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">o tecido tolera naquele momento.</text>
+<text x="58.0" y="254.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Ex.: corrida com progressão abrupta.</text>
+<rect x="366" y="108" width="318" height="158" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="418" cy="160" r="34" fill="#E3F1F0"/>
+<g transform="translate(418 160) scale(.72) translate(-418 -160)"><polygon points="444.0,160.0 429.1,164.6 436.4,178.4 422.6,171.1 418.0,186.0 413.4,171.1 399.6,178.4 406.9,164.6 392.0,160.0 406.9,155.4 399.6,141.6 413.4,148.9 418.0,134.0 422.6,148.9 436.4,141.6 429.1,155.4" fill="#157875"/></g>
+<text x="466.0" y="166.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="start">Trauma por impacto</text>
+<text x="388.0" y="216.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Uma força externa atinge o corpo:</text>
+<text x="388.0" y="235.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">colisão, queda ou contato</text>
+<text x="388.0" y="254.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">esportivo.</text>
+<rect x="36" y="280" width="318" height="158" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="88" cy="332" r="34" fill="#E3F1F0"/>
+<g transform="translate(88 332) scale(.72) translate(-88 -332)"><g transform="rotate(-30 88 332)"><rect x="58" y="326" width="26" height="12" fill="#157875"/><rect x="92" y="326" width="26" height="12" fill="#157875"/><circle cx="56" cy="325" r="7" fill="#157875"/><circle cx="56" cy="339" r="7" fill="#157875"/><circle cx="120" cy="325" r="7" fill="#157875"/><circle cx="120" cy="339" r="7" fill="#157875"/><path d="M84 326 l4 4 l-4 4 l4 4" fill="none" stroke="#157875" stroke-width="2"/></g></g>
+<text x="136.0" y="338.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="start">Fraturas e deslocamentos</text>
+<text x="58.0" y="388.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Alteram alinhamento e estabilidade.</text>
+<text x="58.0" y="407.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Não tente recolocar a articulação</text>
+<text x="58.0" y="426.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">por conta própria.</text>
+<rect x="366" y="280" width="318" height="158" rx="14" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="418" cy="332" r="34" fill="#E3F1F0"/>
+<g transform="translate(418 332) scale(.72) translate(-418 -332)"><path d="M388 332 q7.5 -12 15 0 t15 0 t15 0 t15 0" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round"/><path d="M382 320 l-8 12 l8 12 M454 320 l8 12 l-8 12" fill="none" stroke="#157875" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="466.0" y="338.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="start">Entorses e estiramentos</text>
+<text x="388.0" y="388.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Entorse atinge o ligamento;</text>
+<text x="388.0" y="407.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">estiramento, o músculo ou o tendão.</text>
+<text x="388.0" y="426.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">Comum em mudança de direção.</text>
+<text x="36.0" y="456.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Classificação do Manual MSD.</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
