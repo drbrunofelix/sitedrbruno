@@ -44,6 +44,16 @@ const photos = [
     alt: 'Certificado de Especialização — Cetrus-SP',
     caption: 'Especialização Cetrus-SP',
   },
+  {
+    src: '/avai_retrato2.jpg',
+    alt: 'Dr. Bruno Felix com a camisa do Avaí Futebol Clube',
+    caption: 'Avaí Futebol Clube',
+  },
+  {
+    src: '/avai_jogo.jpg',
+    alt: 'Dr. Bruno Felix entrando em campo em dia de jogo do Avaí Futebol Clube',
+    caption: 'Avaí Futebol Clube: dia de jogo',
+  },
 ]
 
 export default function Gallery() {
