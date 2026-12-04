@@ -56,6 +56,8 @@ O lugar da dor é a primeira pista.
 | Logo abaixo da patela | Tendinopatia patelar | Dor no tendão ao começar o treino, ao saltar ou subir escadas |
 | Parte interna ou externa da "linha" do joelho, com inchaço ou travamento | Menisco ou cartilagem | Mais comum com mais idade ou depois de trauma; pede avaliação cuidadosa |
 
+![Esquema do joelho visto de frente com quatro regiões de dor: ao redor da patela, lateral, abaixo da patela e linha da articulação](/blog/imagens/dor-no-joelho-ao-correr/onde-doi-no-joelho.svg "O lugar da dor é a primeira pista para a causa.")
+
 ### Dor patelofemoral: a mais comum
 
 É a dor "difusa" na frente do joelho, difícil de apontar com um dedo. Não é uma lesão que aparece na imagem: é uma articulação sensível à carga. Por isso, o tratamento passa por dosar essa carga e fortalecer quem ajuda a absorvê-la, principalmente os músculos do quadril e da coxa.
@@ -84,6 +86,8 @@ Procure avaliação sem esperar se houver:
 - **febre ou vermelhidão** no joelho.
 
 Nesses casos, dependendo da situação, a **avaliação presencial é a mais indicada**, porque o exame físico do joelho (testes de ligamento, menisco e estabilidade) é limitado numa consulta online.
+
+![Semáforo da dor no joelho durante o treino: dor tolerável, carga que passou do ponto e sinais de alerta](/blog/imagens/dor-no-joelho-ao-correr/semaforo-da-dor.svg "Um guia prático: o que observar durante e depois do treino.")
 
 ## Preciso fazer ressonância?
 

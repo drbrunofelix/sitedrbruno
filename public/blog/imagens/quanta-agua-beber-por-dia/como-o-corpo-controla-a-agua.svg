@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quando falta água, o sangue fica mais concentrado, o hipotálamo dispara a sede, a hipófise libera ADH e os rins economizam água, com urina escura. Quando sobra água, o sangue fica mais diluído, a sede desaparece, o ADH cai e os rins eliminam o excesso, com urina clara.">
+<rect width="720" height="480" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como o corpo controla a água</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Sede, hormônio antidiurético (ADH) e rins trabalham juntos</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a6267"/></marker></defs>
+<text x="36.0" y="124.0" font-size="17" font-weight="700" fill="#B7791F" text-anchor="start">Quando FALTA água</text>
+<rect x="36" y="140" width="144" height="96" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="108.0" y="170.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Sangue mais</text>
+<text x="108.0" y="194.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">concentrado</text>
+<path d="M184 188 H198" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="204" y="140" width="144" height="96" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="276.0" y="170.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Hipotálamo</text>
+<text x="276.0" y="194.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">percebe e</text>
+<text x="276.0" y="212.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">dispara a sede</text>
+<path d="M352 188 H366" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="372" y="140" width="144" height="96" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="444.0" y="170.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Hipófise</text>
+<text x="444.0" y="194.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">libera ADH</text>
+<text x="444.0" y="212.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">(vasopressina)</text>
+<path d="M520 188 H534" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="140" width="144" height="96" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="612.0" y="170.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Rins</text>
+<text x="612.0" y="194.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">economizam água:</text>
+<text x="612.0" y="212.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">urina escura</text>
+<text x="36.0" y="286.0" font-size="17" font-weight="700" fill="#157875" text-anchor="start">Quando SOBRA água</text>
+<rect x="36" y="302" width="144" height="96" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="108.0" y="332.0" font-size="16" font-weight="700" fill="#157875" text-anchor="middle">Sangue mais</text>
+<text x="108.0" y="356.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">diluído</text>
+<path d="M184 350 H198" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="204" y="302" width="144" height="96" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="276.0" y="332.0" font-size="16" font-weight="700" fill="#157875" text-anchor="middle">Sede</text>
+<text x="276.0" y="356.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">desaparece</text>
+<path d="M352 350 H366" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="372" y="302" width="144" height="96" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="444.0" y="332.0" font-size="16" font-weight="700" fill="#157875" text-anchor="middle">ADH</text>
+<text x="444.0" y="356.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">cai</text>
+<path d="M520 350 H534" stroke="#4a6267" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="302" width="144" height="96" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="612.0" y="332.0" font-size="16" font-weight="700" fill="#157875" text-anchor="middle">Rins</text>
+<text x="612.0" y="356.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">eliminam o excesso:</text>
+<text x="612.0" y="374.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="middle">urina clara</text>
+<text x="360.0" y="438.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="middle">É esse ajuste fino que permite beber quantidades diferentes sem adoecer.</text>
+<text x="684.0" y="460.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

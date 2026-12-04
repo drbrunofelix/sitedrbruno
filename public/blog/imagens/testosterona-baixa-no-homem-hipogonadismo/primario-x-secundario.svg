@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" width="720" height="550" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação: no hipogonadismo primário a falha está nos testículos e o LH e o FSH ficam altos; no secundário a falha está no cérebro e o LH e o FSH ficam baixos ou normais quando deveriam estar altos. Nos dois a testosterona está baixa. Exemplos de causas de cada tipo.">
+<rect width="720" height="550" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Primário ou secundário?</text>
+<defs><marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#157875"/></marker></defs>
+<rect x="36" y="104" width="308" height="380" rx="16" fill="#fff" stroke="#D9E4E3"/>
+<text x="56.0" y="132.0" font-size="19" font-weight="700" fill="#0d1a18" text-anchor="start">Primário</text>
+<text x="56.0" y="152.0" font-size="13.5" font-weight="400" fill="#6b7f82" text-anchor="start">o problema está nos testículos</text>
+<rect x="186" y="166" width="150" height="56" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="261.0" y="200.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="middle">Cérebro</text>
+<rect x="186" y="286" width="150" height="56" rx="12" fill="#FBE9E1" stroke="#C2410C" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="261.0" y="312.0" font-size="16" font-weight="700" fill="#C2410C" text-anchor="middle">Testículos</text>
+<text x="261.0" y="332.0" font-size="12.5" font-weight="700" fill="#C2410C" text-anchor="middle">falha aqui</text>
+<path d="M261 224 V282" stroke="#157875" stroke-width="3" marker-end="url(#d)"/>
+<text x="56.0" y="246.0" font-size="13.5" font-weight="700" fill="#4a6267" text-anchor="start">LH e FSH:</text>
+<text x="56.0" y="266.0" font-size="14.5" font-weight="800" fill="#C2410C" text-anchor="start">ALTOS ↑</text>
+<text x="261.0" y="378.0" font-size="15" font-weight="800" fill="#C2410C" text-anchor="middle">Testosterona: BAIXA</text>
+<text x="56.0" y="420.0" font-size="13.5" font-weight="700" fill="#4a6267" text-anchor="start">Exemplos de causas:</text>
+<text x="56.0" y="442.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="start">Klinefelter, orquite por caxumba,</text>
+<text x="56.0" y="461.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="start">trauma ou torção, quimio e radioterapia</text>
+<rect x="376" y="104" width="308" height="380" rx="16" fill="#fff" stroke="#D9E4E3"/>
+<text x="396.0" y="132.0" font-size="19" font-weight="700" fill="#0d1a18" text-anchor="start">Secundário</text>
+<text x="396.0" y="152.0" font-size="13.5" font-weight="400" fill="#6b7f82" text-anchor="start">o problema está no cérebro</text>
+<rect x="526" y="166" width="150" height="56" rx="12" fill="#FBE9E1" stroke="#C2410C" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="601.0" y="192.0" font-size="16" font-weight="700" fill="#C2410C" text-anchor="middle">Cérebro</text>
+<text x="601.0" y="212.0" font-size="12.5" font-weight="700" fill="#C2410C" text-anchor="middle">falha aqui</text>
+<rect x="526" y="286" width="150" height="56" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="601.0" y="320.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="middle">Testículos</text>
+<path d="M601 224 V282" stroke="#157875" stroke-width="3" marker-end="url(#d)"/>
+<text x="396.0" y="246.0" font-size="13.5" font-weight="700" fill="#4a6267" text-anchor="start">LH e FSH:</text>
+<text x="396.0" y="266.0" font-size="14.5" font-weight="800" fill="#B7791F" text-anchor="start">BAIXOS ou</text>
+<text x="396.0" y="284.0" font-size="14.5" font-weight="800" fill="#B7791F" text-anchor="start">&quot;normais&quot;</text>
+<text x="601.0" y="378.0" font-size="15" font-weight="800" fill="#C2410C" text-anchor="middle">Testosterona: BAIXA</text>
+<text x="396.0" y="420.0" font-size="13.5" font-weight="700" fill="#4a6267" text-anchor="start">Exemplos de causas:</text>
+<text x="396.0" y="442.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="start">Anabolizantes, obesidade, opioides,</text>
+<text x="396.0" y="461.0" font-size="13.5" font-weight="400" fill="#0d1a18" text-anchor="start">corticoides, tumor de hipófise</text>
+<text x="36.0" y="506.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">O LH e o FSH mostram onde está a falha. Fontes: Endocrine Society e AUA, 2018.</text>
+<text x="684.0" y="530.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

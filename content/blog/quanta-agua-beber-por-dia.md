@@ -52,6 +52,8 @@ O organismo mantém a concentração de partículas no sangue (a osmolalidade pl
 - **ADH, o hormônio que economiza água.** Ao mesmo tempo, a hipófise libera o hormônio antidiurético (ADH, ou vasopressina). Ele faz os rins reabsorverem mais água. O resultado é menos urina, mais concentrada e mais escura.
 - **Rins, o ajuste fino.** Quando sobra água, o processo se inverte: o ADH cai, a sede some e os rins eliminam o excesso em urina clara e abundante. É esse ajuste que permite a pessoas saudáveis beberem quantidades bem diferentes sem adoecer.
 
+![Esquema: quando falta água, o hipotálamo dispara a sede, a hipófise libera ADH e os rins economizam água; quando sobra, o ADH cai e os rins eliminam o excesso](/blog/imagens/quanta-agua-beber-por-dia/como-o-corpo-controla-a-agua.svg "Sede, ADH e rins mantêm a água do corpo em equilíbrio, para mais ou para menos.")
+
 ## De onde vem e para onde vai a água do dia a dia?
 
 Em repouso, um adulto mantém um equilíbrio aproximado como este (valores típicos, que variam bastante entre pessoas):
@@ -101,6 +103,8 @@ Três sinais simples ajudam no dia a dia:
 - **Cor da urina:** amarelo-claro costuma indicar boa hidratação; amarelo-escuro ou âmbar sugere falta de líquido. Vitaminas do complexo B e alguns alimentos alteram a cor.
 - **Frequência:** urinar a cada poucas horas ao longo do dia é o esperado.
 - **Peso ao acordar:** em quem treina, uma variação de menos de 1% no peso da manhã de um dia para o outro sugere hidratação adequada. Quedas maiores podem refletir perda de água, e não de gordura (ACSM, 2007).
+
+![Escala de cor da urina, do amarelo-claro ao âmbar, e sinais de hidratação: frequência para urinar, peso ao acordar e perda de suor no treino](/blog/imagens/quanta-agua-beber-por-dia/estou-bem-hidratado.svg "A cor da urina é um guia simples; em quem treina, o peso ajuda a completar a leitura.")
 
 ## Beber água demais faz mal?
 

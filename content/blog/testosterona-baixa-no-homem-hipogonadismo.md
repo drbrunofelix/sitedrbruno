@@ -40,6 +40,8 @@ A produção depende de uma cadeia de comando chamada eixo hipotálamo-hipófise
 
 Funciona como um termostato: quando a testosterona cai, o cérebro aumenta o estímulo; quando sobe, ele reduz. Entender esse circuito é o que permite descobrir onde está a falha.
 
+![Esquema do eixo hipotálamo-hipófise-testículo, com GnRH, LH e FSH e o freio da testosterona sobre o cérebro](/blog/imagens/testosterona-baixa-no-homem-hipogonadismo/eixo-hormonal.svg "O eixo hormonal funciona como um termostato: é entendendo esse circuito que se descobre onde está a falha.")
+
 ## Qual a diferença entre hipogonadismo primário e secundário?
 
 | | Primário | Secundário |
@@ -49,6 +51,8 @@ Funciona como um termostato: quando a testosterona cai, o cérebro aumenta o est
 | LH e FSH | Altos: o cérebro aumenta o estímulo, mas o testículo não responde | Baixos ou "normais" quando deveriam estar altos: o estímulo não chega |
 | Exemplos de causas | Síndrome de Klinefelter, orquite por caxumba, trauma ou torção testicular, quimioterapia e radioterapia, testículo que não desceu na infância | Uso de anabolizantes, obesidade, uso crônico de opioides ou corticoides, tumores de hipófise, doenças graves |
 | Fertilidade | Costuma ser comprometida de forma mais duradoura | Pode ser recuperada em muitos casos, tratando a causa |
+
+![Comparação entre hipogonadismo primário, com falha nos testículos e LH e FSH altos, e secundário, com falha no cérebro e LH e FSH baixos ou normais](/blog/imagens/testosterona-baixa-no-homem-hipogonadismo/primario-x-secundario.svg "Testosterona baixa nos dois casos: são o LH e o FSH que mostram onde está o problema.")
 
 Há ainda um grupo importante, o chamado **hipogonadismo funcional**: a testosterona cai por causa de condições potencialmente reversíveis, como obesidade, uso de certos medicamentos ou doenças crônicas. Na obesidade, por exemplo, a testosterona total pode vir baixa porque cai a SHBG, a proteína que transporta o hormônio no sangue, enquanto a testosterona livre, a fração ativa, pode estar normal (Shumaker et al., 2024).
 
@@ -81,6 +85,8 @@ Os sintomas do segundo grupo se sobrepõem a estresse crônico, sono ruim, depre
 Como referência, a AUA considera que testosterona total abaixo de 300 ng/dL apoia o diagnóstico, sempre junto com sintomas. Um estudo que padronizou os métodos de laboratório definiu como faixa normal, em homens não obesos de 19 a 39 anos, valores entre 264 e 916 ng/dL (Travison et al., 2017).
 
 Para evitar resultados falsamente baixos, é prudente não colher o exame durante uma doença aguda, após uma noite sem dormir ou logo depois de um período de treino exaustivo.
+
+![O diagnóstico de hipogonadismo exige sintomas ou sinais compatíveis mais testosterona baixa em duas dosagens pela manhã; cuidados na coleta do exame](/blog/imagens/testosterona-baixa-no-homem-hipogonadismo/diagnostico.svg "Nem o exame sozinho nem os sintomas sozinhos fecham o diagnóstico.")
 
 ## Anabolizantes e hipogonadismo: por que isso importa para quem treina?
 

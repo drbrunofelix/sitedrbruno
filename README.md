@@ -35,7 +35,7 @@ A caixa do autor, as "Perguntas frequentes", o aviso "Conteúdo informativo…",
 
 **Imagens no texto:** cada artigo deve ter cerca de 2 ilustrações didáticas no meio do texto (o build avisa quando um artigo não tem nenhuma). Salve em `public/blog/imagens/<slug>/` e insira numa linha sozinha, com descrição e legenda:
 `![Descrição do que a imagem mostra](/blog/imagens/<slug>/arquivo.svg "Legenda curta que aparece embaixo")`.
-Ilustrações em `.svg` ficam nítidas em qualquer tela e abrem em tamanho real ao tocar. Use a identidade do site: verde `#157875`, fundo claro, título em negrito, "drbrunofelix.com.br" no rodapé.
+Ilustrações em `.svg` ficam nítidas em qualquer tela e abrem em tamanho real ao tocar. Elas são feitas com o kit do JARVIS (`JARVIS/site/ilustracoes/`, passo a passo em `COMO-FAZER.md`), que guarda os scripts de todas as ilustrações publicadas. O build avisa se um artigo não tem imagem ou se aponta para uma ilustração que não foi copiada. Use a identidade do site: verde `#157875`, fundo claro, título em negrito, "drbrunofelix.com.br" no rodapé.
 
 **Categorias:** os botões no topo do `/blog` saem das `tags` dos artigos (com a contagem). "Saúde e Performance" é o tema do blog inteiro e não vira botão. Para uma categoria nova, basta usar uma tag nova.
 

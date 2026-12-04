@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Semáforo da dor: verde, dor leve que não piora durante o treino e volta ao normal até a manhã seguinte, costuma ser tolerável; amarelo, dor que aumenta a cada quilômetro ou piora no dia seguinte, a carga passou do ponto e é hora de reduzir; vermelho, inchaço, travamento, falseio, dor após torção ou pancada, em repouso, à noite ou com febre, procure avaliação.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Dor no joelho durante o treino: e agora?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Um guia prático para ajustar a carga</text>
+<rect x="36" y="112" width="648" height="104" rx="16" fill="#E3F1F0"/>
+<circle cx="84" cy="164" r="26" fill="#157875"/>
+<text x="128.0" y="146.0" font-size="17.5" font-weight="700" fill="#157875" text-anchor="start">Costuma ser tolerável</text>
+<text x="128.0" y="172.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Dor leve, que não piora durante o treino</text>
+<text x="128.0" y="191.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">e volta ao normal até a manhã seguinte.</text>
+<rect x="36" y="230" width="648" height="104" rx="16" fill="#FCF1DA"/>
+<circle cx="84" cy="282" r="26" fill="#B7791F"/>
+<text x="128.0" y="264.0" font-size="17.5" font-weight="700" fill="#B7791F" text-anchor="start">A carga passou do ponto</text>
+<text x="128.0" y="290.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Dor que aumenta a cada quilômetro</text>
+<text x="128.0" y="309.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">ou piora no dia seguinte.</text>
+<rect x="36" y="348" width="648" height="104" rx="16" fill="#FBE9E1"/>
+<circle cx="84" cy="400" r="26" fill="#C2410C"/>
+<text x="128.0" y="382.0" font-size="17.5" font-weight="700" fill="#C2410C" text-anchor="start">Sinal de alerta</text>
+<text x="128.0" y="408.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Inchaço, travamento, falseio, dor após torção</text>
+<text x="128.0" y="427.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">ou pancada, em repouso ou à noite, febre.</text>
+<text x="668.0" y="146.0" font-size="13.5" font-weight="700" fill="#157875" text-anchor="end">Siga o plano, de olho.</text>
+<text x="668.0" y="264.0" font-size="13.5" font-weight="700" fill="#B7791F" text-anchor="end">Reduza volume, ritmo ou descidas.</text>
+<text x="668.0" y="382.0" font-size="13.5" font-weight="700" fill="#C2410C" text-anchor="end">Procure avaliação sem esperar.</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

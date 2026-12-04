@@ -157,6 +157,9 @@ function loadPosts() {
       warnings.push(`${where}: description com ${post.description.length} caracteres (ideal 140–160)`)
     for (const c of post.calcsOverride || [])
       if (!CALCS[c]) errors.push(`${where}: calculadora "${c}" não existe (use: ${Object.keys(CALCS).join(', ')})`)
+    for (const [, src] of post.body.matchAll(/!\[[^\]]*\]\((\/[^)\s]+)/g))
+      if (!fs.existsSync(path.join(ROOT, 'public', decodeURI(src))))
+        warnings.push(`${where}: imagem não encontrada em public${src} (faltou copiar a ilustração?)`)
     if (!/!\[[^\]]*\]\(/.test(post.body)) warnings.push(`${where}: sem imagens no corpo (o ideal são 2 ilustrações por artigo; veja o README)`)
     if (/^#\s/m.test(post.body)) warnings.push(`${where}: o corpo tem "# " (H1); foi convertido em H2`)
 

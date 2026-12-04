@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="O diagnóstico de hipogonadismo exige sintomas ou sinais compatíveis mais testosterona baixa confirmada em pelo menos duas dosagens. O exame deve ser colhido pela manhã, entre 7h e 11h, em jejum, em laboratório confiável, evitando doença aguda, noite sem dormir ou treino exaustivo.">
+<rect width="720" height="520" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O diagnóstico tem duas peças</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Um exame baixo sozinho, ou sintomas sozinhos, não fecham o diagnóstico</text>
+<rect x="36" y="110" width="288" height="118" rx="16" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="180.0" y="148.0" font-size="18" font-weight="700" fill="#157875" text-anchor="middle">Sintomas ou sinais</text>
+<text x="180.0" y="178.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="middle">libido baixa, disfunção erétil,</text>
+<text x="180.0" y="198.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="middle">menos pelos, testículos menores...</text>
+<rect x="396" y="110" width="288" height="118" rx="16" fill="#E3F1F0" stroke="#157875" stroke-width="2"/>
+<text x="540.0" y="148.0" font-size="18" font-weight="700" fill="#157875" text-anchor="middle">Testosterona baixa</text>
+<text x="540.0" y="178.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="middle">confirmada em pelo menos</text>
+<text x="540.0" y="198.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="middle">duas dosagens, em dias diferentes</text>
+<text x="360.0" y="182.0" font-size="40" font-weight="800" fill="#157875" text-anchor="middle">+</text>
+<path d="M360 240 V262" stroke="#157875" stroke-width="3"/>
+<rect x="210" y="262" width="300" height="46" rx="23" fill="#157875"/>
+<text x="360.0" y="291.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Diagnóstico de hipogonadismo</text>
+<text x="36.0" y="352.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Como colher o exame</text>
+<text x="40.0" y="382.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">✓</text>
+<text x="64.0" y="382.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Pela manhã, entre 7h e 11h, em jejum</text>
+<text x="40.0" y="412.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">✓</text>
+<text x="64.0" y="412.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Laboratório com método confiável</text>
+<text x="40.0" y="442.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="start">✗</text>
+<text x="64.0" y="442.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Evite colher em doença aguda, após noite sem dormir ou treino exaustivo</text>
+<text x="36.0" y="476.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: Bhasin et al., 2018 (Endocrine Society); Mulhall et al., 2018 (AUA).</text>
+<text x="684.0" y="500.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
