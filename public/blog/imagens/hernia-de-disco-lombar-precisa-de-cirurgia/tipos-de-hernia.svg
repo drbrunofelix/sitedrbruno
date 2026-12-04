@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quatro tipos de hérnia de disco e a chance de regressão espontânea: abaulamento 13%, protrusão 41%, extrusão 70% e sequestro 96%. Quanto mais o material sai do disco, maior a chance de o corpo reabsorvê-lo.">
+<rect width="720" height="480" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Tipos de hérnia e chance de regredir sozinha</text>
+<ellipse cx="114" cy="188" rx="70" ry="48" fill="#F1E6D3" stroke="#C9B48E" stroke-width="2.5"/>
+<ellipse cx="114" cy="184" rx="62" ry="40" fill="none" stroke="#6b7f82" stroke-width="1.5" stroke-dasharray="4 4"/>
+<ellipse cx="114" cy="184" rx="26" ry="16" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2"/>
+<text x="114.0" y="296.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Abaulamento</text>
+<rect x="44" y="316" width="140" height="16" rx="8" fill="#E6ECEB"/>
+<rect x="44" y="316" width="18" height="16" rx="8" fill="#157875"/>
+<text x="114.0" y="374.0" font-size="34" font-weight="800" fill="#157875" text-anchor="middle">13%</text>
+<ellipse cx="279" cy="184" rx="62" ry="40" fill="#F1E6D3" stroke="#C9B48E" stroke-width="2.5"/>
+<path d="M265 222 Q279 240 293 222 Z" fill="#F1E6D3" stroke="#C9B48E" stroke-width="2.5"/>
+<path d="M253 184 C253 162 305 162 305 184 C305 198 289 204 285 224 Q279 230 273 224 C269 204 253 198 253 184 Z" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2"/>
+<text x="279.0" y="296.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Protrusão</text>
+<rect x="209" y="316" width="140" height="16" rx="8" fill="#E6ECEB"/>
+<rect x="209" y="316" width="57" height="16" rx="8" fill="#157875"/>
+<text x="279.0" y="374.0" font-size="34" font-weight="800" fill="#157875" text-anchor="middle">41%</text>
+<ellipse cx="444" cy="184" rx="62" ry="40" fill="#F1E6D3" stroke="#C9B48E" stroke-width="2.5"/>
+<path d="M418 184 C418 162 470 162 470 184 C470 198 450 206 450 224 C466 232 464 256 444 256 C424 256 422 232 438 224 C438 206 418 198 418 184 Z" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2"/>
+<text x="444.0" y="296.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Extrusão</text>
+<rect x="374" y="316" width="140" height="16" rx="8" fill="#E6ECEB"/>
+<rect x="374" y="316" width="98" height="16" rx="8" fill="#157875"/>
+<text x="444.0" y="374.0" font-size="34" font-weight="800" fill="#157875" text-anchor="middle">70%</text>
+<ellipse cx="609" cy="184" rx="62" ry="40" fill="#F1E6D3" stroke="#C9B48E" stroke-width="2.5"/>
+<path d="M583 184 C583 162 635 162 635 184 C635 198 617 206 614 224 L604 224 C601 206 583 198 583 184 Z" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2"/>
+<ellipse cx="615" cy="254" rx="16" ry="12" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2"/>
+<text x="609.0" y="296.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Sequestro</text>
+<rect x="539" y="316" width="140" height="16" rx="8" fill="#E6ECEB"/>
+<rect x="539" y="316" width="134" height="16" rx="8" fill="#157875"/>
+<text x="609.0" y="374.0" font-size="34" font-weight="800" fill="#157875" text-anchor="middle">96%</text>
+<path d="M60 116 H660" stroke="#4a6267" stroke-width="2" marker-end="url(#s)"/>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a6267"/></marker></defs>
+<text x="360.0" y="108.0" font-size="14" font-weight="600" fill="#4a6267" text-anchor="middle">quanto mais o material sai do disco →</text>
+<text x="360.0" y="412.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="middle">Chance de regressão espontânea: hérnias maiores costumam reabsorver mais</text>
+<text x="36.0" y="436.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Chiu et al., Clinical Rehabilitation, 2015.</text>
+<text x="684.0" y="460.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

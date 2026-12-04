@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" width="720" height="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico: dieta de pior qualidade se associou a 3% a 20% a mais de mortalidade; sedentarismo extremo, a 46% até mais de 163% a mais; somar 2.000 passos por dia em sedentários, a 25% a 50% menos; dar 11 a 16 mil passos por dia, comparado a 2 a 5 mil, a 45% a 67% menos.">
+<rect width="720" height="490" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O que os números mostram</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Variação na mortalidade por todas as causas associada a cada fator</text>
+<line x1="332.5" y1="132" x2="332.5" y2="392" stroke="#DCE5E4" stroke-dasharray="3 4"/>
+<line x1="495.0" y1="132" x2="495.0" y2="392" stroke="#DCE5E4" stroke-dasharray="3 4"/>
+<line x1="576.2" y1="132" x2="576.2" y2="392" stroke="#DCE5E4" stroke-dasharray="3 4"/>
+<line x1="657.5" y1="132" x2="657.5" y2="392" stroke="#DCE5E4" stroke-dasharray="3 4"/>
+<line x1="413.8" y1="124" x2="413.8" y2="392" stroke="#0d1a18" stroke-width="2"/>
+<text x="332.5" y="414.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">−50%</text>
+<text x="413.8" y="414.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">0%</text>
+<text x="495.0" y="414.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">+50%</text>
+<text x="576.2" y="414.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">+100%</text>
+<text x="657.5" y="414.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">+150%</text>
+<text x="403.8" y="124.0" font-size="14" font-weight="700" fill="#157875" text-anchor="end">← menos mortalidade</text>
+<text x="423.8" y="124.0" font-size="14" font-weight="700" fill="#C2410C" text-anchor="start">mais mortalidade →</text>
+<text x="36.0" y="171.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Dieta de pior qualidade</text>
+<rect x="418.6" y="153" width="27.6" height="26" rx="6" fill="#C2410C"/>
+<text x="454.2" y="171.0" font-size="14" font-weight="700" fill="#C2410C" text-anchor="start">+3% a +20%</text>
+<text x="36.0" y="235.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Sedentarismo extremo</text>
+<rect x="488.5" y="217" width="190.1" height="26" rx="6" fill="#C2410C"/>
+<path d="M678.6 217 l12 13 l-12 13 z" fill="#C2410C"/>
+<text x="583.6" y="235.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">+46% a mais de +163%</text>
+<text x="36.0" y="290.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">+2.000 passos por dia</text>
+<text x="36.0" y="309.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">(em quem é sedentário)</text>
+<rect x="332.5" y="281" width="40.6" height="26" rx="6" fill="#157875"/>
+<text x="421.8" y="299.0" font-size="14" font-weight="700" fill="#157875" text-anchor="start">−25% a −50%</text>
+<text x="36.0" y="354.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">11 a 16 mil passos/dia</text>
+<text x="36.0" y="373.0" font-size="13.5" font-weight="400" fill="#4a6267" text-anchor="start">(vs. 2 a 5 mil)</text>
+<rect x="304.9" y="345" width="35.8" height="26" rx="6" fill="#157875"/>
+<text x="421.8" y="363.0" font-size="14" font-weight="700" fill="#157875" text-anchor="start">−45% a −67%</text>
+<text x="36.0" y="446.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Associações de estudos diferentes (comparação indireta). Fonte: Mayo Clinic Proceedings, nov. 2026.</text>
+<text x="684.0" y="470.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

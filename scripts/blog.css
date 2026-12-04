@@ -85,12 +85,29 @@ img{max-width:100%;display:block}
 .bprose blockquote{border-left:3px solid var(--accent);background:var(--accent-dim);padding:18px 22px;border-radius:0 var(--r-md) var(--r-md) 0;color:var(--ink)}
 .bprose blockquote>*+*{margin-top:.7em}
 .bprose img{width:100%;height:auto;border-radius:var(--r-md);margin-top:2em;margin-bottom:.5em}
+.bprose .bfig{margin:2.2em 0}
+.bprose .bfig img{margin:0}
+.bprose .bfig--ilustra img{border:1px solid var(--accent-border);background:#fff}
+.bprose .bfig a{display:block;border-bottom:0}
+.bprose figcaption{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5;text-align:center}
 .bprose hr{border:0;border-top:1px solid var(--border);margin:2.5em 0}
 .bprose table{width:100%;border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto}
 .bprose th,.bprose td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
 .bprose th{background:var(--bg-2);font-weight:600}
 .bprose code{font-size:.9em;background:var(--bg-2);padding:2px 6px;border-radius:4px}
 
+/* categorias do blog */
+.bfilters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 36px}
+.bfilter{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:500;color:var(--text-2);background:#fff;border:1px solid var(--accent-border);border-radius:999px;padding:9px 16px;line-height:1;transition:background .2s,color .2s,border-color .2s}
+.bfilter span{font-size:.75rem;font-weight:600;color:var(--accent);background:var(--accent-dim);border-radius:999px;padding:3px 8px}
+.bfilter:hover{border-color:var(--accent);color:var(--ink)}
+.bfilter.is-active{background:var(--accent);border-color:var(--accent);color:#fff}
+.bfilter.is-active span{background:rgba(255,255,255,.2);color:#fff}
+@media (max-width:640px){
+  .bfilters{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px 28px;padding:0 24px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .bfilters::-webkit-scrollbar{display:none}
+  .bfilter{flex:0 0 auto}
+}
 .bcalcs{margin-top:56px}
 .bcalcs .bcalcs__title{font-family:var(--serif);font-size:1.5rem;margin:0 0 16px}
 .bcalcs__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}

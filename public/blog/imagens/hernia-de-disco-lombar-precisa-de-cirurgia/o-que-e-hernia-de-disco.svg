@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" width="720" height="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Esquema do disco intervertebral visto de cima: a parede externa (ânulo fibroso) em camadas e o centro gelatinoso (núcleo pulposo). Na hérnia, parte do núcleo escapa por uma fissura da parede, para trás e para o lado, e comprime uma raiz nervosa ao lado do canal vertebral.">
+<rect width="720" height="490" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O que é uma hérnia de disco</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Disco da coluna lombar visto de cima (esquema)</text>
+<path d="M98 328 Q210 306 322 328 L296 412 Q210 436 124 412 Z" fill="#E6E0D3" stroke="#C8C0AE" stroke-width="2"/>
+<ellipse cx="210" cy="374" rx="44" ry="30" fill="#FFF8E6" stroke="#D9C9A0" stroke-width="2"/>
+<ellipse cx="210" cy="236" rx="160" ry="100" fill="#F1E6D3" stroke="#C9B48E" stroke-width="3"/>
+<ellipse cx="210" cy="236" rx="138" ry="86" fill="none" stroke="#C9B48E" stroke-width="1.8"/>
+<ellipse cx="210" cy="236" rx="116" ry="72" fill="none" stroke="#C9B48E" stroke-width="1.8"/>
+<ellipse cx="210" cy="236" rx="94" ry="58" fill="none" stroke="#C9B48E" stroke-width="1.8"/>
+<path d="M150 230 C150 190 260 190 268 230 C272 254 266 276 274 306 C282 336 306 354 284 364 C260 372 248 340 246 306 C244 280 180 276 162 264 C150 254 150 244 150 230 Z" fill="#9FD3CF" stroke="#4FA9A4" stroke-width="2.5"/>
+<path d="M250 296 l8 12 l-6 8 l9 14" fill="none" stroke="#C2410C" stroke-width="2" stroke-opacity=".7"/>
+<circle cx="132" cy="364" r="13" fill="#F5D06B" stroke="#C9A227" stroke-width="2"/>
+<circle cx="288" cy="364" r="24" fill="#C2410C" fill-opacity=".18"/>
+<circle cx="288" cy="364" r="13" fill="#C2410C" stroke="#C2410C" stroke-width="2"/>
+<text x="210.0" y="122.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="middle">frente (barriga)</text>
+<text x="210.0" y="448.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="middle">costas</text>
+<circle cx="350" cy="186" r="4" fill="#0d1a18"/>
+<path d="M350 186 L426 144 H436" fill="none" stroke="#0d1a18" stroke-width="1.5"/>
+<text x="440.0" y="150.0" font-size="15.5" font-weight="700" fill="#0d1a18" text-anchor="start">Ânulo fibroso</text>
+<text x="440.0" y="169.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">parede externa, em camadas</text>
+<circle cx="220" cy="222" r="4" fill="#0d1a18"/>
+<path d="M220 222 L426 216 H436" fill="none" stroke="#0d1a18" stroke-width="1.5"/>
+<text x="440.0" y="222.0" font-size="15.5" font-weight="700" fill="#0d1a18" text-anchor="start">Núcleo pulposo</text>
+<text x="440.0" y="241.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">centro gelatinoso, rico em água</text>
+<circle cx="294" cy="348" r="4" fill="#C2410C"/>
+<path d="M294 348 L426 288 H436" fill="none" stroke="#C2410C" stroke-width="1.5"/>
+<text x="440.0" y="294.0" font-size="15.5" font-weight="700" fill="#C2410C" text-anchor="start">Hérnia</text>
+<text x="440.0" y="313.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">o núcleo escapa pela parede</text>
+<circle cx="300" cy="368" r="4" fill="#C2410C"/>
+<path d="M300 368 L426 360 H436" fill="none" stroke="#C2410C" stroke-width="1.5"/>
+<text x="440.0" y="366.0" font-size="15.5" font-weight="700" fill="#C2410C" text-anchor="start">Raiz nervosa comprimida</text>
+<text x="440.0" y="385.0" font-size="14" font-weight="400" fill="#4a6267" text-anchor="start">pode causar a dor ciática</text>
+<circle cx="240" cy="396" r="4" fill="#0d1a18"/>
+<path d="M240 396 L426 424 H436" fill="none" stroke="#0d1a18" stroke-width="1.5"/>
+<text x="440.0" y="430.0" font-size="15.5" font-weight="700" fill="#0d1a18" text-anchor="start">Canal vertebral</text>
+<text x="684.0" y="470.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

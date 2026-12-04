@@ -33,6 +33,8 @@ Entre as vértebras existe o disco intervertebral, que funciona como um amortece
 
 Pense em uma bala de goma com recheio. Quando a parede externa se rompe, parte do recheio pode escapar para trás e encostar em uma raiz nervosa. Isso é a hérnia de disco. Na coluna lombar, os níveis mais afetados são L4-L5 e L5-S1, que suportam mais carga e mais movimento.
 
+![Esquema do disco visto de cima: ânulo fibroso, núcleo pulposo, a hérnia escapando pela parede e comprimindo uma raiz nervosa](/blog/imagens/hernia-de-disco-lombar-precisa-de-cirurgia/o-que-e-hernia-de-disco.svg "Quando a parede do disco se rompe, parte do núcleo pode escapar e encostar na raiz nervosa.")
+
 ## A ressonância mostrou hérnia. Isso explica a minha dor?
 
 Nem sempre. Esse é um dos pontos mais importantes deste texto.
@@ -58,6 +60,8 @@ O tipo de hérnia ajuda a prever o comportamento dela. Uma revisão sistemática
 | Sequestro | Um fragmento se solta do disco | 96% |
 
 *Fonte: Chiu et al., Clinical Rehabilitation, 2015.* Uma meta-análise mais recente, com 31 estudos e mais de 2 mil pacientes, encontrou números semelhantes e observou que a reabsorção acontece principalmente nos primeiros 6 meses de tratamento sem cirurgia.
+
+![Quatro tipos de hérnia e a chance de regressão espontânea: abaulamento 13%, protrusão 41%, extrusão 70% e sequestro 96%](/blog/imagens/hernia-de-disco-lombar-precisa-de-cirurgia/tipos-de-hernia.svg "Quanto mais o material sai do disco, maior a chance de o corpo reabsorvê-lo.")
 
 Parece contraintuitivo, mas faz sentido. Quanto mais exposto o fragmento, mais o organismo o reconhece como "corpo estranho" e o reabsorve por meio de uma resposta inflamatória. Hérnias grandes podem doer muito, mas costumam ter bom prognóstico.
 

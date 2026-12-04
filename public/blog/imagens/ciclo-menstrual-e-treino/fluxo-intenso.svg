@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" width="720" height="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Na pesquisa com corredoras da Maratona de Londres de 2015, 36% relataram fluxo menstrual intenso e só 1 em cada 5 das que tinham o sintoma procurou orientação médica. Sinais de alerta: trocar o absorvente em menos de 2 horas, vazamentos frequentes, coágulos visíveis, evitar sair de casa por causa da menstruação e anemia ou ferro baixo.">
+<rect width="720" height="530" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Fluxo intenso: comum e pouco falado</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Pesquisa com corredoras da Maratona de Londres de 2015</text>
+<circle cx="150" cy="220" r="74" fill="none" stroke="#E6ECEB" stroke-width="24"/>
+<circle cx="150" cy="220" r="74" fill="none" stroke="#C2410C" stroke-width="24" stroke-dasharray="167.4 465.0" transform="rotate(-90 150 220)"/>
+<text x="150.0" y="232.0" font-size="34" font-weight="800" fill="#C2410C" text-anchor="middle">36%</text>
+<text x="150.0" y="332.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="middle">das corredoras relataram</text>
+<text x="150.0" y="352.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="middle">fluxo menstrual intenso</text>
+<circle cx="372" cy="168" r="15" fill="#157875"/><path d="M348 234 Q348 190 372 190 Q396 190 396 234 Z" fill="#157875"/>
+<circle cx="436" cy="168" r="15" fill="#CBD8D7"/><path d="M412 234 Q412 190 436 190 Q460 190 460 234 Z" fill="#CBD8D7"/>
+<circle cx="500" cy="168" r="15" fill="#CBD8D7"/><path d="M476 234 Q476 190 500 190 Q524 190 524 234 Z" fill="#CBD8D7"/>
+<circle cx="564" cy="168" r="15" fill="#CBD8D7"/><path d="M540 234 Q540 190 564 190 Q588 190 588 234 Z" fill="#CBD8D7"/>
+<circle cx="628" cy="168" r="15" fill="#CBD8D7"/><path d="M604 234 Q604 190 628 190 Q652 190 652 234 Z" fill="#CBD8D7"/>
+<text x="500.0" y="290.0" font-size="26" font-weight="800" fill="#157875" text-anchor="middle">1 em cada 5</text>
+<text x="500.0" y="316.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="middle">das que tinham o sintoma procuraram</text>
+<text x="500.0" y="336.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="middle">orientação médica</text>
+<line x1="300" y1="120" x2="300" y2="350" stroke="#D9E4E3" stroke-width="2"/>
+<text x="36.0" y="394.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Sinais de alerta:</text>
+<rect x="36" y="410" width="292" height="34" rx="17" fill="#FBE9E1"/>
+<text x="181.8" y="432.0" font-size="14" font-weight="600" fill="#C2410C" text-anchor="middle">Trocar o absorvente em menos de 2 h</text>
+<rect x="337.5" y="410" width="184" height="34" rx="17" fill="#FBE9E1"/>
+<text x="429.4" y="432.0" font-size="14" font-weight="600" fill="#C2410C" text-anchor="middle">Vazamentos frequentes</text>
+<rect x="36" y="454" width="153" height="34" rx="17" fill="#FBE9E1"/>
+<text x="112.5" y="476.0" font-size="14" font-weight="600" fill="#C2410C" text-anchor="middle">Coágulos visíveis</text>
+<rect x="198.9" y="454" width="168" height="34" rx="17" fill="#FBE9E1"/>
+<text x="283.1" y="476.0" font-size="14" font-weight="600" fill="#C2410C" text-anchor="middle">Evitar sair de casa</text>
+<rect x="377.20000000000005" y="454" width="184" height="34" rx="17" fill="#FBE9E1"/>
+<text x="469.1" y="476.0" font-size="14" font-weight="600" fill="#C2410C" text-anchor="middle">Anemia ou ferro baixo</text>
+<text x="684.0" y="510.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

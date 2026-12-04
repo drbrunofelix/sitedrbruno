@@ -35,6 +35,8 @@ Existem dois tipos principais:
 
 Segundo a Mayo Clinic, a rigor, só o aparelho focal gera uma onda de choque verdadeira; o radial produz uma "onda de pressão", com propriedades físicas diferentes.
 
+![Corte das camadas do corpo mostrando a energia do aparelho focal concentrada em um ponto profundo e a do radial se espalhando a partir da pele](/blog/imagens/terapia-por-ondas-de-choque/focal-x-radial.svg "Focal e radial: a diferença está em onde a energia se concentra.")
+
 ## Como ela age no tecido?
 
 O mecanismo exato ainda não está totalmente esclarecido. A hipótese mais aceita é que a onda gere **mecanotransdução**: a célula percebe o estímulo mecânico e ativa sinais de migração e proliferação, aumento da vascularização e modulação das vias de dor.
@@ -74,6 +76,8 @@ Dois pontos práticos:
 
 - O efeito completo costuma levar **cerca de 12 semanas**, porque depende da remodelação do tecido.
 - Se não houver melhora relevante depois de uma série completa, a conduta deve ser revista.
+
+![Linha do tempo com 3 a 5 sessões semanais e efeito completo em cerca de 12 semanas, junto com controle de carga, exercício, biomecânica, sono e nutrição](/blog/imagens/terapia-por-ondas-de-choque/como-e-o-tratamento.svg "As sessões terminam cedo, mas a resposta do tecido continua por semanas.")
 
 ## Ondas de choque dói?
 

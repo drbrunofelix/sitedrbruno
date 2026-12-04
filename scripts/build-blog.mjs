@@ -77,6 +77,18 @@ const marked = new Marked({
       if (n) id += `-${n + 1}`
       return `<h${level} id="${id}">${html}</h${level}>\n`
     },
+    // Imagem sozinha no parágrafo vira <figure>; o título entre aspas, ![alt](src "legenda"), vira a legenda.
+    // Ilustrações (.svg) abrem em tamanho real ao tocar, para leitura no celular.
+    paragraph({ tokens }) {
+      const t = tokens.filter((k) => !(k.type === 'text' && !k.text.trim()))
+      if (t.length === 1 && t[0].type === 'image') {
+        const { href, title, text } = t[0]
+        const img = `<img src="${esc(href)}" alt="${esc(text)}" loading="lazy" decoding="async">`
+        const body = /\.svg$/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="Abrir imagem em tamanho real">${img}</a>` : img
+        return `<figure class="bfig${/\.svg$/i.test(href) ? ' bfig--ilustra' : ''}">${body}${title ? `<figcaption>${esc(title)}</figcaption>` : ''}</figure>\n`
+      }
+      return `<p>${this.parser.parseInline(tokens)}</p>\n`
+    },
     image({ href, title, text }) {
       return `<img src="${esc(href)}" alt="${esc(text)}"${title ? ` title="${esc(title)}"` : ''} loading="lazy" decoding="async">`
     },
@@ -145,6 +157,7 @@ function loadPosts() {
       warnings.push(`${where}: description com ${post.description.length} caracteres (ideal 140–160)`)
     for (const c of post.calcsOverride || [])
       if (!CALCS[c]) errors.push(`${where}: calculadora "${c}" não existe (use: ${Object.keys(CALCS).join(', ')})`)
+    if (!/!\[[^\]]*\]\(/.test(post.body)) warnings.push(`${where}: sem imagens no corpo (o ideal são 2 ilustrações por artigo; veja o README)`)
     if (/^#\s/m.test(post.body)) warnings.push(`${where}: o corpo tem "# " (H1); foi convertido em H2`)
 
     post.published = !post.draft && post.date && post.date <= today
@@ -394,7 +407,22 @@ const breadcrumbHtml = (items) =>
 
 // ---------------------------------------------------------------- páginas
 
-function listPage({ posts, page, pages, basePath, h1, lead, title, description, crumbs, extraLd = [] }) {
+// Botões de categoria no topo do /blog. "Saúde e Performance" é o tema do blog inteiro (está em quase
+// todos os artigos), então não vira botão; "Geral" fica por último.
+const UMBRELLA_TAGS = new Set(['saude-e-performance'])
+function filterBar(tags, total, active) {
+  const list = tags
+    .filter((t) => !UMBRELLA_TAGS.has(t.slug) || t.slug === active)
+    .sort((a, b) => (a.slug === 'geral') - (b.slug === 'geral') || b.posts.length - a.posts.length || a.name.localeCompare(b.name, 'pt-BR'))
+  const btn = (href, name, n, on) =>
+    `<a class="bfilter${on ? ' is-active' : ''}" href="${href}"${on ? ' aria-current="page"' : ''}>${esc(name)} <span>${n}</span></a>`
+  return `<nav class="bfilters" aria-label="Categorias do blog">
+    ${btn('/blog', 'Todos', total, !active)}
+    ${list.map((t) => btn(`/blog/tag/${t.slug}`, t.name, t.posts.length, t.slug === active)).join('\n    ')}
+  </nav>`
+}
+
+function listPage({ posts, page, pages, basePath, h1, lead, title, description, crumbs, extraLd = [], filters = '' }) {
   const url = page === 1 ? basePath : `${basePath}/pagina/${page}`
   const pageUrl = (n) => (n === 1 ? basePath : `${basePath}/pagina/${n}`)
   const pager =
@@ -424,6 +452,7 @@ function listPage({ posts, page, pages, basePath, h1, lead, title, description, 
   </div>
 </section>
 <section class="bcontainer blist">
+  ${filters}
   ${posts.length ? `<div class="bgrid">${posts.map(card).join('\n')}</div>` : '<p class="bempty">Em breve, novos artigos por aqui.</p>'}
   ${pager}
 </section>`,
@@ -633,6 +662,15 @@ function main() {
   }
   const { published, all, today } = loadPosts()
 
+  const tagMap = new Map()
+  for (const p of published)
+    for (const t of p.tagObjs) {
+      if (!tagMap.has(t.slug)) tagMap.set(t.slug, { ...t, posts: [] })
+      tagMap.get(t.slug).posts.push(p)
+    }
+  const tags = [...tagMap.values()]
+  const bar = (active) => filterBar(tags, published.length, active)
+
   // /blog e paginação
   const pages = Math.max(1, Math.ceil(published.length / PER_PAGE))
   const blogLd = {
@@ -660,6 +698,7 @@ function main() {
         ['Blog', '/blog'],
       ],
       extraLd: page === 1 ? [blogLd] : [],
+      filters: bar(''),
     })
     write(page === 1 ? 'blog/index.html' : `blog/pagina/${page}/index.html`, html)
   }
@@ -675,13 +714,6 @@ function main() {
   }
 
   // tags
-  const tagMap = new Map()
-  for (const p of published)
-    for (const t of p.tagObjs) {
-      if (!tagMap.has(t.slug)) tagMap.set(t.slug, { ...t, posts: [] })
-      tagMap.get(t.slug).posts.push(p)
-    }
-  const tags = [...tagMap.values()]
   for (const t of tags) {
     const tPages = Math.ceil(t.posts.length / PER_PAGE)
     for (let page = 1; page <= tPages; page++) {
@@ -702,6 +734,7 @@ function main() {
             ['Blog', '/blog'],
             [t.name, base],
           ],
+          filters: bar(t.slug),
         }),
       )
     }

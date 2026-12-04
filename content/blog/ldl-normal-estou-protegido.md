@@ -34,6 +34,8 @@ De forma simplificada, o caminho é este:
 4. O corpo reage com inflamação.
 5. Com o tempo, forma-se a placa.
 
+![Esquema em 5 etapas: o LDL entra na parede da artéria, fica preso, sofre oxidação, o corpo reage com inflamação e forma-se a placa](/blog/imagens/ldl-normal-estou-protegido/como-a-placa-se-forma.svg "Da partícula de LDL à placa: um processo lento, que se acumula ao longo dos anos.")
+
 Eu costumo resumir assim: **"O problema não é só o colesterol no sangue, é quando ele entra na parede da artéria e fica preso lá."**
 
 E tem um detalhe que muda a forma de olhar para o exame: **"A placa não é só gordura. É uma inflamação crônica dentro da artéria."** Quando a partícula fica presa, ela ativa a inflamação, muda o comportamento das células da parede do vaso e mantém o processo funcionando.
@@ -66,6 +68,8 @@ Cada partícula de LDL, e outras partículas parecidas, carrega uma proteína ch
 - Cada partícula é uma "chance" de entrar na artéria.
 - Quanto mais partículas, maior o risco.
 - Quanto mais tempo, maior o acúmulo.
+
+![Dois vasos com o mesmo LDL-colesterol: um com poucas partículas maiores (ApoB mais baixa) e outro com muitas partículas menores (ApoB mais alta)](/blog/imagens/ldl-normal-estou-protegido/ldl-x-apob.svg "Mesmo LDL no exame, número de partículas diferente: é isso que a ApoB ajuda a enxergar.")
 
 Por isso existe uma situação que surpreende muita gente: **o LDL vem "normal", mas a ApoB está alta**. Ou seja, o colesterol total dentro das partículas parece aceitável, mas há muitas partículas circulando. **"Às vezes o exame parece bom, mas ainda existem muitas partículas circulando, e isso mantém o risco."**
 

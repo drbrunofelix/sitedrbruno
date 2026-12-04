@@ -32,6 +32,8 @@ O consenso do COI (2018) afirma que, entre os suplementos vendidos para melhorar
 
 Há ainda o risco de contaminação. O consenso alerta que alguns suplementos podem levar à ingestão involuntária de substâncias proibidas pelas regras antidoping.
 
+![Quadro em três colunas separando suplementos com evidência forte, evidência fraca ou inconsistente e risco ou segurança não comprovada](/blog/imagens/suplementos-que-realmente-funcionam/semaforo-da-evidencia.svg "Um resumo visual do que a evidência sustenta para desempenho esportivo. Detalhes e cuidados de cada um no texto.")
+
 ## Quais suplementos têm evidência forte?
 
 | Suplemento | O que a evidência mostra | Faixa estudada na literatura\* | Cuidados |
@@ -100,6 +102,8 @@ Antes de comprar qualquer produto, vale responder:
 - **É seguro para mim?** É preciso considerar doenças, medicamentos, gravidez e exames.
 - **O produto tem qualidade?** Prefira marcas com lote testado por laboratório independente, principalmente se você compete.
 - **Testou no treino antes da prova?** Nunca use algo novo pela primeira vez em competição.
+
+![Checklist com seis perguntas para responder antes de comprar um suplemento](/blog/imagens/suplementos-que-realmente-funcionam/antes-de-comprar.svg "Salve este checklist para a próxima vez que um suplemento chamar sua atenção.")
 
 Se você treina com regularidade e quer saber o que faz sentido no seu caso, procure uma avaliação médica que considere seus exames, sua rotina de treinos e seus objetivos.
 

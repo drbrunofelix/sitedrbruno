@@ -40,6 +40,8 @@ O ciclo é controlado pelo eixo hipotálamo-hipófise-ovário, um sistema de com
 | Ovulatória | Curta, por volta da metade do ciclo | Pico de estrogênio |
 | Lútea | Da ovulação até a próxima menstruação | Progesterona |
 
+![Gráfico ilustrativo de um ciclo de 28 dias com as fases folicular, ovulação e lútea e as curvas de estrogênio e progesterona](/blog/imagens/ciclo-menstrual-e-treino/fases-do-ciclo.svg "Esquema de um ciclo de 28 dias. Cada mulher tem o próprio ritmo, por isso vale registrar o seu.")
+
 ### O que é um ciclo menstrual normal?
 
 Pelos parâmetros da Federação Internacional de Ginecologia e Obstetrícia (FIGO), o ciclo é considerado normal quando:
@@ -80,6 +82,8 @@ Uma forma mais intensa, o transtorno disfórico pré-menstrual, afeta cerca de 3
 ## Fluxo menstrual intenso: quando desconfiar?
 
 Sangramento menstrual intenso é mais comum do que se imagina entre mulheres que treinam. Em uma pesquisa com corredoras da Maratona de Londres de 2015, 36% relataram fluxo intenso, e o problema apareceu em 37% das atletas de elite avaliadas. Só cerca de 1 em cada 5 mulheres com o sintoma tinha procurado orientação médica.
+
+![Infográfico: 36% das corredoras relataram fluxo menstrual intenso e só 1 em cada 5 com o sintoma procurou orientação médica; abaixo, os sinais de alerta](/blog/imagens/ciclo-menstrual-e-treino/fluxo-intenso.svg "Fluxo intenso é frequente em quem treina, e pouca gente procura ajuda.")
 
 Sinais de alerta:
 

@@ -33,6 +33,12 @@ Corpo em Markdown, com subtítulos ## e ###.
 
 A caixa do autor, as "Perguntas frequentes", o aviso "Conteúdo informativo…", o botão "Agendar consulta" e os dados estruturados (JSON-LD) entram automaticamente.
 
+**Imagens no texto:** cada artigo deve ter cerca de 2 ilustrações didáticas no meio do texto (o build avisa quando um artigo não tem nenhuma). Salve em `public/blog/imagens/<slug>/` e insira numa linha sozinha, com descrição e legenda:
+`![Descrição do que a imagem mostra](/blog/imagens/<slug>/arquivo.svg "Legenda curta que aparece embaixo")`.
+Ilustrações em `.svg` ficam nítidas em qualquer tela e abrem em tamanho real ao tocar. Use a identidade do site: verde `#157875`, fundo claro, título em negrito, "drbrunofelix.com.br" no rodapé.
+
+**Categorias:** os botões no topo do `/blog` saem das `tags` dos artigos (com a contagem). "Saúde e Performance" é o tema do blog inteiro e não vira botão. Para uma categoria nova, basta usar uma tag nova.
+
 **Calcule agora:** no fim de cada artigo aparece um quadro com até 2 calculadoras do site, escolhidas automaticamente pelo assunto (título, descrição, tags e texto). Para escolher à mão, acrescente ao frontmatter `calculadoras: ["ldl", "risco-cardiovascular"]`; para não mostrar o quadro, `calculadoras: []`. Valores aceitos: `ldl`, `risco-cardiovascular`, `imc`, `tmb`, `zonas-fc`, `semaglutida`.
 
 ## O que o build gera

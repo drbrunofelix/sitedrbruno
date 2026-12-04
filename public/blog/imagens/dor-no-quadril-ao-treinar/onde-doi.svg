@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Três desenhos do quadril com a área da dor destacada. Dor na frente ou na virilha: investiga-se a articulação do quadril (impacto, lábio), os adutores e fratura por estresse. Dor na lateral: tendões do glúteo médio e mínimo, no trocânter maior. Dor atrás ou na nádega: isquiotibiais, sacroilíaca e coluna lombar.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Onde dói? A primeira pista</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A localização da dor orienta o que o médico vai investigar</text>
+<path d="M96 120 L192 120 C208 150 218 176 216 208 L204 332 L156 332 L149 232 Q144 224 139 232 L132 332 L84 332 L72 208 C70 176 80 150 96 120 Z" fill="#E4ECEB" stroke="#A9BFBD" stroke-width="2"/>
+<path d="M86 190 Q114 220 138 228 M202 190 Q174 220 150 228" fill="none" stroke="#A9BFBD" stroke-width="2"/>
+<ellipse cx="174" cy="214" rx="26" ry="21" fill="#C2410C" fill-opacity=".14"/><ellipse cx="174" cy="214" rx="16" ry="11" fill="#C2410C" fill-opacity=".5"/>
+<text x="144.0" y="356.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="middle">vista de frente</text>
+<text x="144.0" y="388.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Frente / virilha</text>
+<text x="144.0" y="412.0" font-size="13" font-weight="600" fill="#4a6267" text-anchor="middle">Costuma ser investigado:</text>
+<text x="144.0" y="436.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Articulação do quadril</text>
+<text x="144.0" y="456.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">(impacto, lábio)</text>
+<text x="144.0" y="476.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Adutores</text>
+<text x="144.0" y="496.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Fratura por estresse</text>
+<path d="M312 120 L408 120 C424 150 434 176 432 208 L420 332 L372 332 L365 232 Q360 224 355 232 L348 332 L300 332 L288 208 C286 176 296 150 312 120 Z" fill="#E4ECEB" stroke="#A9BFBD" stroke-width="2"/>
+<ellipse cx="430" cy="202" rx="20" ry="26" fill="#C2410C" fill-opacity=".14"/><ellipse cx="430" cy="202" rx="10" ry="16" fill="#C2410C" fill-opacity=".5"/>
+<text x="360.0" y="356.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="middle">vista de frente</text>
+<text x="360.0" y="388.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Lateral</text>
+<text x="360.0" y="412.0" font-size="13" font-weight="600" fill="#4a6267" text-anchor="middle">Costuma ser investigado:</text>
+<text x="360.0" y="436.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Tendões do glúteo</text>
+<text x="360.0" y="456.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">médio e mínimo</text>
+<text x="360.0" y="476.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">(trocânter maior)</text>
+<path d="M528 120 L624 120 C640 150 650 176 648 208 L636 332 L588 332 L581 232 Q576 224 571 232 L564 332 L516 332 L504 208 C502 176 512 150 528 120 Z" fill="#E4ECEB" stroke="#A9BFBD" stroke-width="2"/>
+<path d="M576 134 V220" stroke="#A9BFBD" stroke-width="2"/>
+<path d="M512 232 Q542 244 570 232 M582 232 Q610 244 640 232" fill="none" stroke="#A9BFBD" stroke-width="2"/>
+<ellipse cx="608" cy="202" rx="32" ry="30" fill="#C2410C" fill-opacity=".14"/><ellipse cx="608" cy="202" rx="22" ry="20" fill="#C2410C" fill-opacity=".5"/>
+<text x="576.0" y="356.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="middle">vista de costas</text>
+<text x="576.0" y="388.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Atrás / nádega</text>
+<text x="576.0" y="412.0" font-size="13" font-weight="600" fill="#4a6267" text-anchor="middle">Costuma ser investigado:</text>
+<text x="576.0" y="436.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Isquiotibiais</text>
+<text x="576.0" y="456.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Sacroilíaca</text>
+<text x="576.0" y="476.0" font-size="15" font-weight="400" fill="#0d1a18" text-anchor="middle">Coluna lombar</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

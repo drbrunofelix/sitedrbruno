@@ -49,6 +49,8 @@ Segundo a revisão (Mayo Clinic Proceedings, 2026):
 - **Somar cerca de 2.000 passos por dia** em pessoas sedentárias se associou a **25% a 50% menos** mortalidade.
 - Quem dá **11 a 16 mil passos por dia**, comparado a quem dá **2 a 5 mil**, teve **45% a 67% menos** mortalidade.
 
+![Gráfico com a variação da mortalidade associada a dieta de pior qualidade, sedentarismo extremo e número de passos por dia](/blog/imagens/exercicio-ou-dieta-o-que-pesa-mais/o-que-os-numeros-mostram.svg "Os números da revisão lado a lado. São associações vindas de estudos diferentes, não uma comparação direta.")
+
 Olhando assim, lado a lado, a diferença chama atenção. E a mensagem mais útil está no terceiro item: **para quem está parado, não precisa virar atleta para ter benefício**. O maior salto acontece quando a pessoa sai do zero.
 
 Um detalhe importante: a palavra é "**se associou**". Esses estudos observam grupos de pessoas. Eles mostram que duas coisas andam juntas, mas não provam sozinhos que uma causa a outra.
@@ -87,6 +89,8 @@ O primeiro passo é **sair do zero**. Não precisa começar com treino pesado.
 - **Junte força e aeróbico.** O aeróbico (caminhada, bike, corrida) melhora o fôlego. A musculação ou outro treino de força ajuda a manter músculo e função ao longo da vida.
 - **Aumente aos poucos.** Constância vale mais que intensidade no começo.
 - **Ajuste a alimentação junto**, uma mudança de cada vez, sem dieta radical.
+
+![Escada com cinco degraus para sair do sedentarismo: mais passos, quebrar o tempo sentado, força e aeróbico, aumentar aos poucos e ajustar a alimentação](/blog/imagens/exercicio-ou-dieta-o-que-pesa-mais/por-onde-comecar.svg "Um degrau de cada vez: o maior ganho está em sair do zero.")
 
 Para treinar com segurança e evitar parar no meio do caminho por dor, leia também *Como prevenir lesões no esporte*. E se o seu objetivo envolve perder gordura ou ganhar massa muscular, *Avaliação corporal* explica como acompanhar isso.
 

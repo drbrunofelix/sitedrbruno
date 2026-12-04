@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico ilustrativo de um ciclo de 28 dias. Na fase folicular, do primeiro dia da menstruação até a ovulação, o estrogênio sobe até um pico perto da metade do ciclo. Depois da ovulação vem a fase lútea, em que predomina a progesterona.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">As fases do ciclo menstrual</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Exemplo de um ciclo de 28 dias (esquema ilustrativo)</text>
+<rect x="70.0" y="146" width="271.1" height="234" fill="#E3F1F0" fill-opacity=".7"/>
+<text x="205.6" y="170.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">Folicular</text>
+<rect x="341.1" y="146" width="49.7" height="234" fill="#FCF1DA" fill-opacity=".7"/>
+<text x="366.0" y="136.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Ovulação</text>
+<line x1="366.0" y1="142" x2="366.0" y2="150" stroke="#B7791F" stroke-width="2"/>
+<rect x="390.8" y="146" width="289.2" height="234" fill="#ECE9FB" fill-opacity=".7"/>
+<text x="535.4" y="170.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="middle">Lútea</text>
+<path d="M70.0 353.4 C81.3 352.8 115.2 354.7 137.8 349.6 C160.4 344.5 183.0 336.3 205.6 323.0 C228.1 309.7 250.7 290.4 273.3 269.8 C295.9 249.2 326.0 200.8 341.1 199.5 C356.2 198.2 352.4 242.2 363.7 262.2 C375.0 282.1 390.1 314.8 408.9 319.2 C427.7 323.6 454.1 296.1 476.7 288.8 C499.3 281.5 521.9 272.3 544.4 275.5 C567.0 278.7 589.6 294.8 612.2 307.8 C634.8 320.8 668.7 345.8 680.0 353.4" fill="none" stroke="#157875" stroke-width="4" stroke-linecap="round"/>
+<path d="M70.0 370.5 C111.4 370.5 269.6 372.1 318.5 370.5 C367.5 368.9 344.9 373.7 363.7 361.0 C382.5 348.3 405.1 316.7 431.5 294.5 C457.8 272.3 495.5 231.2 521.9 228.0 C548.2 224.8 563.3 252.1 589.6 275.5 C616.0 298.9 664.9 353.1 680.0 368.6" fill="none" stroke="#6D5BD0" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 6"/>
+<line x1="70" y1="380" x2="680" y2="380" stroke="#0d1a18" stroke-width="2"/>
+<rect x="70.0" y="390" width="90.4" height="14" rx="7" fill="#C2410C"/>
+<text x="168.4" y="402.0" font-size="13.5" font-weight="600" fill="#C2410C" text-anchor="start">menstruação</text>
+<text x="70.0" y="428.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">dia 1</text>
+<text x="205.6" y="428.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">dia 7</text>
+<text x="363.7" y="428.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">dia 14</text>
+<text x="521.9" y="428.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">dia 21</text>
+<text x="680.0" y="428.0" font-size="13" font-weight="400" fill="#6b7f82" text-anchor="middle">dia 28</text>
+<text x="286.9" y="203.0" font-size="15" font-weight="700" fill="#157875" text-anchor="end">Estrogênio</text>
+<text x="535.4" y="214.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="middle">Progesterona</text>
+<text x="36.0" y="456.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Ciclo normal: intervalo de 24 a 38 dias e sangramento de até 8 dias (FIGO).</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -37,6 +37,8 @@ O quadril é uma região onde várias estruturas dividem pouco espaço:
 
 Além disso, problemas na coluna lombar podem "projetar" dor para o quadril. Por isso, a primeira pergunta da consulta costuma ser simples: **onde exatamente dói?**
 
+![Três desenhos do quadril destacando dor na frente ou virilha, na lateral e atrás ou na nádega, com o que costuma ser investigado em cada região](/blog/imagens/dor-no-quadril-ao-treinar/onde-doi.svg "A localização da dor é a primeira pista do exame.")
+
 | Onde dói | O que costuma ser investigado | Pistas comuns |
 |---|---|---|
 | Virilha / frente do quadril | Articulação (impacto femoroacetabular, lesão do lábio), adutores, fratura por estresse | Dor ao agachar fundo, ao ficar muito tempo sentado, ao cruzar as pernas |
@@ -95,6 +97,8 @@ Uma meta-análise mais recente reforça a lógica de combinar testes: palpação
 Não necessariamente. Imagem e dor nem sempre andam juntas. Em um estudo com mulheres, todas as participantes com dor e 88% das sem dor tinham alterações nos tendões glúteos na ressonância (Ganderton et al., 2017).
 
 Por isso, o consenso internacional sobre impacto femoroacetabular (Warwick Agreement, 2016) estabelece que o diagnóstico exige três coisas juntas: **sintomas compatíveis, sinais clínicos positivos e achados de imagem**. Imagem sem clínica não é diagnóstico.
+
+![Diagrama: o diagnóstico fica na interseção entre sintomas compatíveis, sinais no exame clínico e achados de imagem; ao lado, gráfico com alterações na ressonância em 100% das mulheres com dor e 88% das sem dor](/blog/imagens/dor-no-quadril-ao-treinar/diagnostico-tres-pecas.svg "Imagem, sozinha, não fecha diagnóstico: ela precisa combinar com os sintomas e com o exame.")
 
 ## Quando a dor no quadril exige avaliação rápida?
 

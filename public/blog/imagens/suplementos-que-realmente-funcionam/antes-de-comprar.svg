@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Checklist com seis perguntas antes de comprar um suplemento: a alimentação já está ajustada; qual é o objetivo; existe evidência em humanos; é seguro para mim; o produto tem qualidade, com lote testado por laboratório independente; e testei no treino antes da prova.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Antes de comprar um suplemento</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Seis perguntas para responder primeiro</text>
+<rect x="36" y="112" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="139" r="16" fill="#157875"/>
+<text x="66.0" y="145.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="96.0" y="145.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">A alimentação já está ajustada?</text>
+<text x="668.0" y="145.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Suplemento complementa, não substitui</text>
+<rect x="36" y="176" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="203" r="16" fill="#157875"/>
+<text x="66.0" y="209.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="96.0" y="209.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">Qual é o objetivo?</text>
+<text x="668.0" y="209.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Força, resistência, recuperação ou saúde</text>
+<rect x="36" y="240" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="267" r="16" fill="#157875"/>
+<text x="66.0" y="273.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="96.0" y="273.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">Existe evidência em humanos?</text>
+<text x="668.0" y="273.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Com desfechos que importam</text>
+<rect x="36" y="304" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="331" r="16" fill="#157875"/>
+<text x="66.0" y="337.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="96.0" y="337.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">É seguro para mim?</text>
+<text x="668.0" y="337.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Doenças, remédios, gravidez, exames</text>
+<rect x="36" y="368" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="395" r="16" fill="#157875"/>
+<text x="66.0" y="401.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="96.0" y="401.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">O produto tem qualidade?</text>
+<text x="668.0" y="401.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Lote testado por laboratório independente</text>
+<rect x="36" y="432" width="648" height="54" rx="12" fill="#fff" stroke="#D9E4E3"/>
+<circle cx="66" cy="459" r="16" fill="#157875"/>
+<text x="66.0" y="465.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="96.0" y="465.0" font-size="16.5" font-weight="700" fill="#0d1a18" text-anchor="start">Testei no treino antes da prova?</text>
+<text x="668.0" y="465.0" font-size="14.5" font-weight="400" fill="#4a6267" text-anchor="end">Nada novo no dia da competição</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

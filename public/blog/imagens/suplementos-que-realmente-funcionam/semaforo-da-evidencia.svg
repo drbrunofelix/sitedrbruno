@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" width="720" height="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quadro em três colunas. Evidência forte: creatina, cafeína, beta-alanina, bicarbonato e nitrato; whey é prático para atingir a meta de proteína. Evidência fraca ou inconsistente: BCAA, ashwagandha, L-citrulina, rhodiola, maca e L-teanina. Risco ou segurança não comprovada: BPC-157, Fadogia agrestis, DHEA e berberina, esta por interações com medicamentos.">
+<rect width="720" height="530" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Suplementos: o que a ciência sustenta</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Desempenho esportivo, segundo o consenso do COI e os estudos citados no texto</text>
+<rect x="36" y="112" width="204" height="76" rx="12" fill="#157875"/>
+<circle cx="66" cy="150" r="16" fill="#fff"/>
+<text x="66.0" y="156.0" font-size="18" font-weight="800" fill="#157875" text-anchor="middle">✓</text>
+<text x="92.0" y="156.0" font-size="17" font-weight="700" fill="#fff" text-anchor="start">Evidência forte</text>
+<rect x="36" y="200" width="204" height="36" rx="8" fill="#E3F1F0"/>
+<text x="52.0" y="224.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Creatina</text>
+<rect x="36" y="244" width="204" height="36" rx="8" fill="#E3F1F0"/>
+<text x="52.0" y="268.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Cafeína</text>
+<rect x="36" y="288" width="204" height="36" rx="8" fill="#E3F1F0"/>
+<text x="52.0" y="312.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Beta-alanina</text>
+<rect x="36" y="332" width="204" height="36" rx="8" fill="#E3F1F0"/>
+<text x="52.0" y="356.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Bicarbonato</text>
+<rect x="36" y="376" width="204" height="36" rx="8" fill="#E3F1F0"/>
+<text x="52.0" y="400.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Nitrato</text>
+<rect x="258" y="112" width="204" height="76" rx="12" fill="#B7791F"/>
+<circle cx="288" cy="150" r="16" fill="#fff"/>
+<text x="288.0" y="156.0" font-size="18" font-weight="800" fill="#B7791F" text-anchor="middle">~</text>
+<text x="314.0" y="145.0" font-size="16" font-weight="700" fill="#fff" text-anchor="start">Evidência fraca</text>
+<text x="314.0" y="165.0" font-size="16" font-weight="700" fill="#fff" text-anchor="start">ou inconsistente</text>
+<rect x="258" y="200" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="224.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">BCAA</text>
+<rect x="258" y="244" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="268.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Ashwagandha</text>
+<rect x="258" y="288" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="312.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">L-citrulina</text>
+<rect x="258" y="332" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="356.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Rhodiola</text>
+<rect x="258" y="376" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="400.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Maca</text>
+<rect x="258" y="420" width="204" height="36" rx="8" fill="#FCF1DA"/>
+<text x="274.0" y="444.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">L-teanina</text>
+<rect x="480" y="112" width="204" height="76" rx="12" fill="#C2410C"/>
+<circle cx="510" cy="150" r="16" fill="#fff"/>
+<text x="510.0" y="156.0" font-size="18" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="536.0" y="134.0" font-size="15" font-weight="700" fill="#fff" text-anchor="start">Risco ou</text>
+<text x="536.0" y="152.0" font-size="15" font-weight="700" fill="#fff" text-anchor="start">segurança não</text>
+<text x="536.0" y="170.0" font-size="15" font-weight="700" fill="#fff" text-anchor="start">comprovada</text>
+<rect x="480" y="200" width="204" height="36" rx="8" fill="#FBE9E1"/>
+<text x="496.0" y="224.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">BPC-157</text>
+<rect x="480" y="244" width="204" height="36" rx="8" fill="#FBE9E1"/>
+<text x="496.0" y="268.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Fadogia agrestis</text>
+<rect x="480" y="288" width="204" height="36" rx="8" fill="#FBE9E1"/>
+<text x="496.0" y="312.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">DHEA</text>
+<rect x="480" y="332" width="204" height="36" rx="8" fill="#FBE9E1"/>
+<text x="496.0" y="356.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Berberina*</text>
+<rect x="36" y="420" width="204" height="36" rx="8" fill="#fff" stroke="#157875" stroke-dasharray="4 3"/>
+<text x="52.0" y="444.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="start">Whey: prático p/ proteína</text>
+<text x="36.0" y="486.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">*Berberina: interage com vários medicamentos. Nada aqui é indicação de uso; converse com seu médico.</text>
+<text x="684.0" y="510.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
