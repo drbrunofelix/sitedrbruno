@@ -149,4 +149,7 @@
   .gallery__grid {
     grid-template-columns: 1fr;
   }
+  .gallery__item--wide {
+    grid-column: auto;
+  }
 }

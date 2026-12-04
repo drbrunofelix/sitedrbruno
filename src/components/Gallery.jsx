@@ -30,11 +30,6 @@ const photos = [
     caption: 'Força Aérea Brasileira',
   },
   {
-    src: '/avai_retrato.jpg',
-    alt: 'Dr. Bruno Felix no Avaí Futebol Clube',
-    caption: 'Avaí Futebol Clube',
-  },
-  {
     src: '/exp-consultorio.jpg',
     alt: 'Dr. Bruno Felix no consultório particular',
     caption: 'Consultório particular',
@@ -50,9 +45,10 @@ const photos = [
     caption: 'Avaí Futebol Clube',
   },
   {
-    src: '/avai_jogo.jpg',
+    src: '/avai_jogo_largo.jpg',
     alt: 'Dr. Bruno Felix entrando em campo em dia de jogo do Avaí Futebol Clube',
     caption: 'Avaí Futebol Clube: dia de jogo',
+    wide: true, // ocupa as duas colunas (com 5 fotos, evita um buraco na última linha)
   },
 ]
 
@@ -81,7 +77,7 @@ export default function Gallery() {
 
         <div className="gallery__grid">
           {photos.map((p, i) => (
-            <div key={i} className="gallery__item">
+            <div key={i} className={`gallery__item${p.wide ? ' gallery__item--wide' : ''}`}>
               <img src={p.src} alt={p.alt} loading="lazy" />
               <div className="gallery__overlay">
                 <p className="gallery__caption">{p.caption}</p>
