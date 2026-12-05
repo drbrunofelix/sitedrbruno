@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Três esquemas da perna vista de lado: com o joelho quase esticado, de 0 a 20 graus, a parte de baixo da patela é a mais solicitada, como no início da cadeira extensora; no intermediário, de 60 a 90 graus, a parte central e de cima, como no agachamento até 90 graus e ao subir escadas; na flexão profunda, acima de 90 graus, as laterais e a parte de cima, e o tendão do quadríceps passa a tocar o fêmur, como no agachamento profundo e ao ajoelhar.">
+<rect width="720" height="640" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Onde a patela recebe mais carga</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Perna vista de lado, frente à direita (esquema)</text>
+<rect x="36" y="104" width="208" height="470" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="140.0" y="136.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="middle">Quase esticado</text>
+<text x="140.0" y="158.0" font-size="14" font-weight="600" fill="#157875" text-anchor="middle">0° a 20°</text>
+<g transform="rotate(0 164 290)">
+<line x1="164" y1="290" x2="145.8" y2="186.6" stroke="#EFE9DC" stroke-width="30" stroke-linecap="round"/>
+<line x1="164" y1="290" x2="164" y2="395" stroke="#EFE9DC" stroke-width="26" stroke-linecap="round"/>
+<circle cx="164" cy="290" r="19" fill="#EFE9DC" stroke="#BFB49C" stroke-width="2"/>
+<g transform="translate(193.9,287.4) rotate(-5.0)">
+<rect x="-12" y="-30" width="24" height="60" rx="12" fill="#fff" stroke="#BFB49C" stroke-width="2"/>
+<rect x="-10" y="10" width="20" height="18" rx="7" fill="#C2410C"/>
+</g>
+</g>
+<text x="140.0" y="458.0" font-size="12" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">MAIS SOLICITADA</text>
+<text x="140.0" y="480.0" font-size="14.5" font-weight="700" fill="#C2410C" text-anchor="middle">Parte de baixo</text>
+<text x="140.0" y="532.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">Início da cadeira</text>
+<text x="140.0" y="549.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">extensora</text>
+<rect x="256" y="104" width="208" height="470" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="360.0" y="136.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="middle">Intermediário</text>
+<text x="360.0" y="158.0" font-size="14" font-weight="600" fill="#157875" text-anchor="middle">60° a 90°</text>
+<g transform="rotate(0 384 290)">
+<line x1="384" y1="290" x2="280.6" y2="271.8" stroke="#EFE9DC" stroke-width="30" stroke-linecap="round"/>
+<line x1="384" y1="290" x2="384" y2="395" stroke="#EFE9DC" stroke-width="26" stroke-linecap="round"/>
+<circle cx="384" cy="290" r="19" fill="#EFE9DC" stroke="#BFB49C" stroke-width="2"/>
+<g transform="translate(407.0,270.7) rotate(-40.0)">
+<rect x="-12" y="-30" width="24" height="60" rx="12" fill="#fff" stroke="#BFB49C" stroke-width="2"/>
+<rect x="-10" y="-28" width="20" height="18" rx="7" fill="#C2410C"/>
+<rect x="-10" y="-9" width="20" height="18" rx="7" fill="#C2410C"/>
+</g>
+</g>
+<text x="360.0" y="458.0" font-size="12" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">MAIS SOLICITADA</text>
+<text x="360.0" y="480.0" font-size="14.5" font-weight="700" fill="#C2410C" text-anchor="middle">Parte central</text>
+<text x="360.0" y="499.0" font-size="14.5" font-weight="700" fill="#C2410C" text-anchor="middle">e de cima</text>
+<text x="360.0" y="532.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">Agachamento até 90°,</text>
+<text x="360.0" y="549.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">subir escadas</text>
+<rect x="476" y="104" width="208" height="470" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="580.0" y="136.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="middle">Flexão profunda</text>
+<text x="580.0" y="158.0" font-size="14" font-weight="600" fill="#157875" text-anchor="middle">acima de 90°</text>
+<g transform="rotate(35 604 290)">
+<line x1="604" y1="290" x2="518.0" y2="350.2" stroke="#EFE9DC" stroke-width="30" stroke-linecap="round"/>
+<line x1="604" y1="290" x2="604" y2="395" stroke="#EFE9DC" stroke-width="26" stroke-linecap="round"/>
+<circle cx="604" cy="290" r="19" fill="#EFE9DC" stroke="#BFB49C" stroke-width="2"/>
+<line x1="591.2" y1="249.5" x2="548.9" y2="284.8" stroke="#C2410C" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(617.9,263.4) rotate(-62.5)">
+<rect x="-12" y="-30" width="24" height="60" rx="12" fill="#fff" stroke="#BFB49C" stroke-width="2"/>
+<rect x="-10" y="-28" width="20" height="18" rx="7" fill="#C2410C"/>
+</g>
+</g>
+<text x="580.0" y="458.0" font-size="12" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">MAIS SOLICITADA</text>
+<text x="580.0" y="480.0" font-size="14.5" font-weight="700" fill="#C2410C" text-anchor="middle">Laterais e parte de cima;</text>
+<text x="580.0" y="499.0" font-size="14.5" font-weight="700" fill="#C2410C" text-anchor="middle">tendão toca o fêmur</text>
+<text x="580.0" y="532.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">Agachamento profundo,</text>
+<text x="580.0" y="549.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">ajoelhar</text>
+<text x="36.0" y="596.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: Goodfellow et al., 1976; Salsich et al., 2003.</text>
+<text x="684.0" y="620.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

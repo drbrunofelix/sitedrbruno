@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo de exames do joelho: na dor crônica, radiografia em pé e ressonância se houver suspeita de lesão interna ou a dor não combinar; na entorse ou trauma agudo, radiografia se houver suspeita de fratura e ressonância para ligamentos, meniscos e osso; na dor em tendão, bursa ou atrás do joelho, exame clínico e ultrassom, e ressonância se a dor não se explicar.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Qual exame pedir primeiro?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A suspeita da consulta escolhe o exame</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<text x="134.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">SITUAÇÃO</text>
+<text x="360.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">PRIMEIRO PASSO</text>
+<text x="586.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">SE PRECISAR AVANÇAR</text>
+<rect x="36" y="142" width="196" height="96" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="134.0" y="185.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">Dor crônica</text>
+<text x="134.0" y="205.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">no joelho</text>
+<rect x="262" y="142" width="196" height="96" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="185.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Radiografia em pé</text>
+<text x="360.0" y="205.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">(com carga)</text>
+<rect x="488" y="142" width="196" height="96" rx="14" fill="#ECE9FB"/>
+<text x="586.0" y="175.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Ressonância se houver</text>
+<text x="586.0" y="195.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">suspeita de lesão interna</text>
+<text x="586.0" y="215.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">ou a dor não combinar</text>
+<line x1="236" y1="190" x2="256" y2="190" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="462" y1="190" x2="482" y2="190" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="36" y="260" width="196" height="96" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="134.0" y="303.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">Entorse ou</text>
+<text x="134.0" y="323.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">trauma agudo</text>
+<rect x="262" y="260" width="196" height="96" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="303.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Radiografia, se houver</text>
+<text x="360.0" y="323.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">suspeita de fratura</text>
+<rect x="488" y="260" width="196" height="96" rx="14" fill="#ECE9FB"/>
+<text x="586.0" y="293.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Ressonância para</text>
+<text x="586.0" y="313.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">ligamentos, meniscos</text>
+<text x="586.0" y="333.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">e osso</text>
+<line x1="236" y1="308" x2="256" y2="308" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="462" y1="308" x2="482" y2="308" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="36" y="378" width="196" height="96" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="134.0" y="421.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">Dor em tendão, bursa</text>
+<text x="134.0" y="441.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="middle">ou atrás do joelho</text>
+<rect x="262" y="378" width="196" height="96" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="421.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Exame clínico</text>
+<text x="360.0" y="441.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">+ ultrassom</text>
+<rect x="488" y="378" width="196" height="96" rx="14" fill="#ECE9FB"/>
+<text x="586.0" y="421.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Ressonância se a dor</text>
+<text x="586.0" y="441.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">não se explicar</text>
+<line x1="236" y1="426" x2="256" y2="426" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="462" y1="426" x2="482" y2="426" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="36.0" y="516.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Baseado nos critérios do American College of Radiology (2018 e 2020).</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
