@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo de diagnóstico proposto em 2025: primeiro, confirmar o excesso de gordura com IMC mais pelo menos uma medida corporal (cintura, cintura-quadril ou cintura-altura) ou com medida direta, como o DEXA; com IMC acima de 40, o excesso pode ser presumido. Depois, perguntar se os órgãos já mostram sinais de doença ou se há limitação no dia a dia. Se não: obesidade pré-clínica, excesso de gordura com órgãos ainda funcionando bem, um estado de risco. Se sim: obesidade clínica.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Obesidade pré-clínica ou clínica?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Proposta da comissão do Lancet Diabetes &amp; Endocrinology (2025)</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<rect x="36" y="108" width="648" height="118" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="60.0" y="138.0" font-size="13" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1.5">1. CONFIRMAR O EXCESSO DE GORDURA</text>
+<text x="60.0" y="165.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">IMC + pelo menos uma medida corporal (cintura, cintura-quadril</text>
+<text x="60.0" y="187.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">ou cintura-altura), ou medida direta, como o DEXA.</text>
+<text x="60.0" y="209.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Com IMC acima de 40, o excesso pode ser presumido.</text>
+<line x1="360" y1="230" x2="360" y2="254" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="360.0" y="280.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="middle">2. Os órgãos já mostram sinais de doença ou há limitação no dia a dia?</text>
+<line x1="300" y1="292" x2="206" y2="320" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="420" y1="292" x2="514" y2="320" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="36" y="326" width="312" height="150" rx="16" fill="#FCF1DA" stroke="#B7791F" stroke-width="1.5"/>
+<text x="60.0" y="354.0" font-size="13" font-weight="700" fill="#B7791F" text-anchor="start" letter-spacing="1.5">NÃO</text>
+<text x="60.0" y="382.0" font-size="19" font-weight="700" fill="#B7791F" text-anchor="start">Obesidade pré-clínica</text>
+<text x="60.0" y="412.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Excesso de gordura com órgãos</text>
+<text x="60.0" y="434.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">ainda funcionando bem.</text>
+<text x="60.0" y="456.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">É um estado de risco.</text>
+<rect x="372" y="326" width="312" height="150" rx="16" fill="#FBE9E1" stroke="#C2410C" stroke-width="1.5"/>
+<text x="396.0" y="354.0" font-size="13" font-weight="700" fill="#C2410C" text-anchor="start" letter-spacing="1.5">SIM</text>
+<text x="396.0" y="382.0" font-size="19" font-weight="700" fill="#C2410C" text-anchor="start">Obesidade clínica</text>
+<text x="396.0" y="412.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">O excesso de gordura já causa</text>
+<text x="396.0" y="434.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">sinais de doença em órgãos ou</text>
+<text x="396.0" y="456.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">limita atividades do dia a dia.</text>
+<text x="36.0" y="496.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Rubino et al., Lancet Diabetes Endocrinol, 2025.</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo em duas colunas. Lesão degenerativa, após os 35 anos e sem trauma importante: primeiro, tratamento conservador com ajuste de carga, fisioterapia e fortalecimento por cerca de 3 meses; se a dor persistir após 3 a 6 meses bem conduzidos, a cirurgia pode ser considerada; com artrose avançada na radiografia, a artroscopia não é recomendada. Lesão traumática, por torção, em pessoa jovem e ativa: se for reparável, preservar o menisco com sutura, de preferência cedo; a recuperação é mais longa, mas protege a articulação no futuro; joelho travado por alça de balde pede avaliação ortopédica rápida.">
+<rect width="720" height="580" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Lesão de menisco precisa operar?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Depende, antes de tudo, do tipo de lesão</text>
+<defs><marker id="seta-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker><marker id="seta-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#6D5BD0"/></marker></defs>
+<rect x="36" y="104" width="312" height="74" rx="16" fill="#157875"/>
+<text x="192.0" y="136.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Lesão degenerativa</text>
+<text x="192.0" y="161.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="middle">após os 35, sem trauma importante</text>
+<rect x="36" y="198" width="312" height="86" rx="14" fill="#fff" stroke="#157875" stroke-width="1.8"/>
+<text x="192.0" y="226.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">1º passo: tratamento conservador</text>
+<text x="192.0" y="246.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">(carga, fisioterapia, força)</text>
+<text x="192.0" y="266.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">por cerca de 3 meses ou mais</text>
+<rect x="36" y="308" width="312" height="86" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="1.8"/>
+<text x="192.0" y="336.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">Dor persiste após 3 a 6</text>
+<text x="192.0" y="356.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">meses bem conduzidos?</text>
+<text x="192.0" y="376.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">Cirurgia pode ser considerada</text>
+<rect x="36" y="418" width="312" height="86" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="1.8"/>
+<text x="192.0" y="446.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">Artrose avançada no raio X:</text>
+<text x="192.0" y="466.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">artroscopia não é</text>
+<text x="192.0" y="486.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">recomendada</text>
+<line x1="192.0" y1="287" x2="192.0" y2="303" stroke="#157875" stroke-width="2.5" marker-end="url(#seta-t)"/>
+<rect x="372" y="104" width="312" height="74" rx="16" fill="#6D5BD0"/>
+<text x="528.0" y="136.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Lesão traumática</text>
+<text x="528.0" y="161.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="middle">torção, pessoa jovem e ativa</text>
+<rect x="372" y="198" width="312" height="86" rx="14" fill="#fff" stroke="#6D5BD0" stroke-width="1.8"/>
+<text x="528.0" y="226.0" font-size="14.5" font-weight="700" fill="#6D5BD0" text-anchor="middle">Lesão reparável?</text>
+<text x="528.0" y="246.0" font-size="14.5" font-weight="700" fill="#6D5BD0" text-anchor="middle">Preservar o menisco:</text>
+<text x="528.0" y="266.0" font-size="14.5" font-weight="700" fill="#6D5BD0" text-anchor="middle">sutura, de preferência cedo</text>
+<rect x="372" y="308" width="312" height="86" rx="14" fill="#ECE9FB" stroke="#6D5BD0" stroke-width="1.8"/>
+<text x="528.0" y="336.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Recuperação mais longa,</text>
+<text x="528.0" y="356.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">mas protege a articulação</text>
+<text x="528.0" y="376.0" font-size="14.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">no futuro</text>
+<rect x="372" y="418" width="312" height="86" rx="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="1.8"/>
+<text x="528.0" y="446.0" font-size="14.5" font-weight="600" fill="#C2410C" text-anchor="middle">Joelho travado</text>
+<text x="528.0" y="466.0" font-size="14.5" font-weight="600" fill="#C2410C" text-anchor="middle">(alça de balde): avaliação</text>
+<text x="528.0" y="486.0" font-size="14.5" font-weight="600" fill="#C2410C" text-anchor="middle">ortopédica rápida</text>
+<line x1="528.0" y1="287" x2="528.0" y2="303" stroke="#6D5BD0" stroke-width="2.5" marker-end="url(#seta-p)"/>
+<text x="36.0" y="536.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Baseado nos consensos da ESSKA (2016 e 2019).</text>
+<text x="684.0" y="560.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

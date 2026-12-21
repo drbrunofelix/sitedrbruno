@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação no tornozelo: o ultrassom, como um filme, mostra a estrutura em movimento e avalia bem o ligamento talofibular anterior, os tendões fibulares, o tendão de Aquiles e a fáscia plantar, com exame em movimento e comparação dos dois lados; a ressonância, como uma foto, mostra a estrutura parada e é superior para lesão osteocondral do tálus, edema ósseo e fratura por estresse, lesões dentro da articulação, cartilagem, planejamento cirúrgico e ultrassom inconclusivo. Na suspeita de fratura, o raio-X vem primeiro, pelas regras de Ottawa.">
+<rect width="720" height="600" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Tornozelo: foto ou filme?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Cada exame responde a uma pergunta diferente</text>
+<rect x="36" y="108" width="312" height="388" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="74" rx="18" fill="#157875"/>
+<rect x="36" y="164" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Ultrassom: o filme</text>
+<text x="60.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">estrutura em movimento, ao vivo</text>
+<circle cx="66" cy="215" r="5" fill="#157875"/>
+<text x="82.0" y="220.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Ligamento talofibular</text>
+<text x="82.0" y="242.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">anterior</text>
+<circle cx="66" cy="275" r="5" fill="#157875"/>
+<text x="82.0" y="280.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Tendões fibulares</text>
+<circle cx="66" cy="313" r="5" fill="#157875"/>
+<text x="82.0" y="318.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Tendão de Aquiles</text>
+<circle cx="66" cy="351" r="5" fill="#157875"/>
+<text x="82.0" y="356.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Fáscia plantar</text>
+<circle cx="66" cy="389" r="5" fill="#157875"/>
+<text x="82.0" y="394.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Exame em movimento</text>
+<circle cx="66" cy="427" r="5" fill="#157875"/>
+<text x="82.0" y="432.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Compara os dois lados</text>
+<rect x="372" y="108" width="312" height="388" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="74" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="164" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Ressonância: a foto</text>
+<text x="396.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">estrutura parada, em uma posição</text>
+<circle cx="402" cy="215" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="220.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Lesão osteocondral do tálus</text>
+<circle cx="402" cy="253" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="258.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Edema ósseo e</text>
+<text x="418.0" y="280.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">fratura por estresse</text>
+<circle cx="402" cy="313" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="318.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Lesões dentro da articulação</text>
+<circle cx="402" cy="351" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="356.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Cartilagem</text>
+<circle cx="402" cy="389" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="394.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Planejamento cirúrgico</text>
+<circle cx="402" cy="427" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="432.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Ultrassom inconclusivo</text>
+<rect x="36" y="512" width="648" height="46" rx="12" fill="#FBE9E1"/>
+<text x="360.0" y="541.0" font-size="15" font-weight="600" fill="#C2410C" text-anchor="middle">Suspeita de fratura? O raio-X vem primeiro (regras de Ottawa).</text>
+<text x="684.0" y="580.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

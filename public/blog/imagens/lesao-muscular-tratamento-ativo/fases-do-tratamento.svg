@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" width="720" height="660" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Cinco fases do tratamento ativo da lesão muscular, com a carga aumentando a cada uma: 1, proteção, de 0 a 3 dias, com controle da dor e do inchaço e caminhada conforme tolerância; 2, ativação, a partir do 3º dia, com isometria e mobilidade sem dor; 3, força, a partir da 1ª ou 2ª semana, com exercícios com carga, incluindo os excêntricos; 4, gesto esportivo, com corrida progressiva, acelerações, mudanças de direção e saltos; 5, retorno ao grupo, primeiro parcial e depois completo. Regra da dor: desconforto leve que passa logo permite seguir; dor que aumenta no treino ou piora no dia seguinte pede ajuste da carga.">
+<rect width="720" height="660" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Tratamento ativo, degrau por degrau</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Avança por critério, não pelo calendário</text>
+<text x="100.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">FASE</text>
+<text x="316.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">O QUE ENTRA</text>
+<text x="640.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">CARGA</text>
+<rect x="36" y="140" width="648" height="64" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="68" cy="172" r="16" fill="#157875"/>
+<text x="68.0" y="177.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="100.0" y="168.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Proteção</text>
+<text x="100.0" y="188.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="start">0 a 3 dias</text>
+<text x="316.0" y="168.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">Controle da dor e do inchaço;</text>
+<text x="316.0" y="187.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">caminhada conforme tolerância</text>
+<rect x="612" y="178" width="8" height="8" rx="2" fill="#157875"/>
+<rect x="624" y="174" width="8" height="12" rx="2" fill="#D5E3E2"/>
+<rect x="636" y="170" width="8" height="16" rx="2" fill="#D5E3E2"/>
+<rect x="648" y="166" width="8" height="20" rx="2" fill="#D5E3E2"/>
+<rect x="660" y="162" width="8" height="24" rx="2" fill="#D5E3E2"/>
+<rect x="36" y="216" width="648" height="64" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="68" cy="248" r="16" fill="#157875"/>
+<text x="68.0" y="253.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="100.0" y="244.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Ativação</text>
+<text x="100.0" y="264.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="start">a partir do 3º dia</text>
+<text x="316.0" y="244.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">Isometria (contração sem</text>
+<text x="316.0" y="263.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">movimento) e mobilidade sem dor</text>
+<rect x="612" y="254" width="8" height="8" rx="2" fill="#157875"/>
+<rect x="624" y="250" width="8" height="12" rx="2" fill="#157875"/>
+<rect x="636" y="246" width="8" height="16" rx="2" fill="#D5E3E2"/>
+<rect x="648" y="242" width="8" height="20" rx="2" fill="#D5E3E2"/>
+<rect x="660" y="238" width="8" height="24" rx="2" fill="#D5E3E2"/>
+<rect x="36" y="292" width="648" height="64" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="68" cy="324" r="16" fill="#157875"/>
+<text x="68.0" y="329.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="100.0" y="320.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Força</text>
+<text x="100.0" y="340.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="start">a partir da 1ª ou 2ª semana</text>
+<text x="316.0" y="320.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">Exercícios com carga, incluindo</text>
+<text x="316.0" y="339.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">os excêntricos</text>
+<rect x="612" y="330" width="8" height="8" rx="2" fill="#157875"/>
+<rect x="624" y="326" width="8" height="12" rx="2" fill="#157875"/>
+<rect x="636" y="322" width="8" height="16" rx="2" fill="#157875"/>
+<rect x="648" y="318" width="8" height="20" rx="2" fill="#D5E3E2"/>
+<rect x="660" y="314" width="8" height="24" rx="2" fill="#D5E3E2"/>
+<rect x="36" y="368" width="648" height="64" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="68" cy="400" r="16" fill="#157875"/>
+<text x="68.0" y="405.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+<text x="100.0" y="396.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Gesto esportivo</text>
+<text x="100.0" y="416.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="start">por critério</text>
+<text x="316.0" y="396.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">Corrida progressiva, acelerações,</text>
+<text x="316.0" y="415.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">mudanças de direção e saltos</text>
+<rect x="612" y="406" width="8" height="8" rx="2" fill="#157875"/>
+<rect x="624" y="402" width="8" height="12" rx="2" fill="#157875"/>
+<rect x="636" y="398" width="8" height="16" rx="2" fill="#157875"/>
+<rect x="648" y="394" width="8" height="20" rx="2" fill="#157875"/>
+<rect x="660" y="390" width="8" height="24" rx="2" fill="#D5E3E2"/>
+<rect x="36" y="444" width="648" height="64" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="68" cy="476" r="16" fill="#157875"/>
+<text x="68.0" y="481.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+<text x="100.0" y="472.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Retorno ao grupo</text>
+<text x="100.0" y="492.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="start">por critério</text>
+<text x="316.0" y="472.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">Treino com o grupo: primeiro</text>
+<text x="316.0" y="491.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">parcial, depois completo</text>
+<rect x="612" y="482" width="8" height="8" rx="2" fill="#157875"/>
+<rect x="624" y="478" width="8" height="12" rx="2" fill="#157875"/>
+<rect x="636" y="474" width="8" height="16" rx="2" fill="#157875"/>
+<rect x="648" y="470" width="8" height="20" rx="2" fill="#157875"/>
+<rect x="660" y="466" width="8" height="24" rx="2" fill="#157875"/>
+<rect x="36" y="524" width="648" height="72" rx="14" fill="#E3F1F0"/>
+<circle cx="58" cy="549" r="6" fill="#157875"/>
+<text x="74.0" y="554.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="start">Desconforto leve que passa logo: pode seguir.</text>
+<circle cx="58" cy="575" r="6" fill="#B7791F"/>
+<text x="74.0" y="580.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="start">Dor que aumenta no treino ou piora no dia seguinte: ajustar a carga.</text>
+<text x="36.0" y="616.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Prazos aproximados: mudam conforme o tipo e o local da lesão.</text>
+<text x="684.0" y="640.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

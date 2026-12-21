@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Esquema do ensaio MILES: 480 pessoas de 40 a 70 anos com artrose de joelho divididas em quatro grupos: concentrado de medula óssea, fração vascular da gordura, células de cordão umbilical de doador e corticoide como grupo de comparação. Depois de 12 meses, nenhuma terapia com células superou o corticoide na dor e na função, a ressonância não mostrou diferença na evolução da artrose e não houve eventos graves relacionados. Área promissora, mas ainda não é uma solução pronta.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O que mostrou o maior estudo</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Ensaio MILES: células × corticoide na artrose de joelho</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<rect x="36" y="154" width="150" height="200" rx="16" fill="#E3F1F0"/>
+<text x="111.0" y="222.0" font-size="36" font-weight="800" fill="#157875" text-anchor="middle">480</text>
+<text x="111.0" y="246.0" font-size="15" font-weight="600" fill="#157875" text-anchor="middle">pessoas</text>
+<text x="111.0" y="282.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">40 a 70 anos,</text>
+<text x="111.0" y="301.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">com artrose</text>
+<text x="111.0" y="320.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">de joelho</text>
+<line x1="186" y1="254" x2="226" y2="137" stroke="#6b7f82" stroke-width="2"/>
+<rect x="226" y="108" width="200" height="58" rx="12" fill="#ECE9FB"/>
+<text x="242.0" y="133.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="start">Medula óssea</text>
+<text x="242.0" y="153.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">concentrado (BMAC)</text>
+<line x1="186" y1="254" x2="226" y2="215" stroke="#6b7f82" stroke-width="2"/>
+<rect x="226" y="186" width="200" height="58" rx="12" fill="#ECE9FB"/>
+<text x="242.0" y="211.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="start">Gordura</text>
+<text x="242.0" y="231.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">fração vascular (SVF)</text>
+<line x1="186" y1="254" x2="226" y2="293" stroke="#6b7f82" stroke-width="2"/>
+<rect x="226" y="264" width="200" height="58" rx="12" fill="#ECE9FB"/>
+<text x="242.0" y="289.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="start">Cordão umbilical</text>
+<text x="242.0" y="309.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">células de doador</text>
+<line x1="186" y1="254" x2="226" y2="371" stroke="#6b7f82" stroke-width="2"/>
+<rect x="226" y="342" width="200" height="58" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="242.0" y="367.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Corticoide</text>
+<text x="242.0" y="387.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">grupo de comparação</text>
+<line x1="432" y1="254" x2="460" y2="254" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="466" y="108" width="218" height="292" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="482.0" y="138.0" font-size="13" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1">DEPOIS DE 12 MESES</text>
+<text x="482.0" y="170.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Dor e função</text>
+<text x="482.0" y="190.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">nenhuma terapia com</text>
+<text x="482.0" y="208.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">células superou o</text>
+<text x="482.0" y="226.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">corticoide</text>
+<text x="482.0" y="258.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Ressonância</text>
+<text x="482.0" y="278.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">sem diferença na</text>
+<text x="482.0" y="296.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">evolução da artrose</text>
+<text x="482.0" y="328.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Segurança</text>
+<text x="482.0" y="348.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">sem eventos graves</text>
+<text x="482.0" y="366.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">relacionados</text>
+<rect x="36" y="422" width="648" height="48" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="452.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">Área promissora, mas ainda não é uma solução pronta.</text>
+<text x="36.0" y="496.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Mautner et al., Nature Medicine, 2023 (ensaio MILES).</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

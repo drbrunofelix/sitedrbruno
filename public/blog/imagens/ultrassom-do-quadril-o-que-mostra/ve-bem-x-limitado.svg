@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação: o ultrassom do quadril vê bem tendões superficiais, lesões musculares, ressalto ou estalo, derrame e sinovite, bursas e serve de guia para infiltrações; é limitado para labrum, cartilagem profunda, interior do osso, como edema e fratura por estresse, osteonecrose inicial e para o diagnóstico isolado do impacto femoroacetabular.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O que o ultrassom do quadril vê</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Ótimo na superfície, limitado no fundo</text>
+<rect x="36" y="108" width="312" height="388" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="74" rx="18" fill="#157875"/>
+<rect x="36" y="164" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Ultrassom vê bem</text>
+<text x="60.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">superfície e movimento</text>
+<circle cx="66" cy="215" r="5" fill="#157875"/>
+<text x="82.0" y="220.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Tendões superficiais</text>
+<circle cx="66" cy="253" r="5" fill="#157875"/>
+<text x="82.0" y="258.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Lesões musculares</text>
+<circle cx="66" cy="291" r="5" fill="#157875"/>
+<text x="82.0" y="296.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Ressalto (o estalo)</text>
+<circle cx="66" cy="329" r="5" fill="#157875"/>
+<text x="82.0" y="334.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Derrame e sinovite</text>
+<circle cx="66" cy="367" r="5" fill="#157875"/>
+<text x="82.0" y="372.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Bursas</text>
+<circle cx="66" cy="405" r="5" fill="#157875"/>
+<text x="82.0" y="410.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Guia de infiltrações</text>
+<rect x="372" y="108" width="312" height="388" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="74" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="164" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Ultrassom é limitado</text>
+<text x="396.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">o que fica fundo ou dentro do osso</text>
+<circle cx="402" cy="215" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="220.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Labrum</text>
+<circle cx="402" cy="253" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="258.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Cartilagem profunda</text>
+<circle cx="402" cy="291" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="296.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Interior do osso (edema,</text>
+<text x="418.0" y="318.0" font-size="15.5" font-weight="600" fill="#4a6267" text-anchor="start">fratura por estresse)</text>
+<circle cx="402" cy="351" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="356.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Osteonecrose inicial</text>
+<circle cx="402" cy="389" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="394.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Impacto femoroacetabular</text>
+<text x="418.0" y="416.0" font-size="15.5" font-weight="600" fill="#4a6267" text-anchor="start">(diagnóstico isolado)</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

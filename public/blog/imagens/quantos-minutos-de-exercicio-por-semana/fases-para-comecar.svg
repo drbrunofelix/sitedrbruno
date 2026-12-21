@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 592" width="720" height="592" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Três degraus para começar do zero: semanas 1 a 6, criar o hábito, com exercício leve e pouco volume, por exemplo caminhar 15 a 20 minutos, 3 a 4 vezes por semana; semanas 7 a 20, progredir, aumentando duração, frequência ou carga, uma de cada vez; após 20 semanas, manter e ajustar, quando a pessoa reconhece a fadiga, entende a intensidade e ganha autonomia. Blocos curtos contam: 10 mais 10 mais 10 minutos somam 30. A progressão respeita dor, cansaço, sono e rotina.">
+<rect width="720" height="592" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como começar do zero</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Três fases, aumentando uma coisa de cada vez</text>
+<rect x="36" y="300" width="200" height="170" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="300" width="200" height="40" rx="16" fill="#E3F1F0"/>
+<rect x="36" y="324" width="200" height="16" fill="#E3F1F0"/>
+<text x="52.0" y="326.0" font-size="12.5" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1">SEMANAS 1 A 6</text>
+<text x="52.0" y="368.0" font-size="17" font-weight="700" fill="#157875" text-anchor="start">Criar o hábito</text>
+<text x="52.0" y="394.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Leve e pouco volume</text>
+<text x="52.0" y="413.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Ex.: caminhar 15 a 20</text>
+<text x="52.0" y="432.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">min, 3 a 4 vezes</text>
+<text x="52.0" y="451.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">por semana</text>
+<rect x="260" y="240" width="200" height="230" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="260" y="240" width="200" height="40" rx="16" fill="#E3F1F0"/>
+<rect x="260" y="264" width="200" height="16" fill="#E3F1F0"/>
+<text x="276.0" y="266.0" font-size="12.5" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1">SEMANAS 7 A 20</text>
+<text x="276.0" y="308.0" font-size="17" font-weight="700" fill="#157875" text-anchor="start">Progredir</text>
+<text x="276.0" y="334.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Aumentar duração,</text>
+<text x="276.0" y="353.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">frequência ou carga,</text>
+<text x="276.0" y="372.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">uma de cada vez</text>
+<rect x="484" y="180" width="200" height="290" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="484" y="180" width="200" height="40" rx="16" fill="#157875"/>
+<rect x="484" y="204" width="200" height="16" fill="#157875"/>
+<text x="500.0" y="206.0" font-size="12.5" font-weight="700" fill="#fff" text-anchor="start" letter-spacing="1">APÓS 20 SEMANAS</text>
+<text x="500.0" y="248.0" font-size="17" font-weight="700" fill="#157875" text-anchor="start">Manter e ajustar</text>
+<text x="500.0" y="274.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Reconhece a fadiga,</text>
+<text x="500.0" y="293.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">entende a intensidade</text>
+<text x="500.0" y="312.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">e ganha autonomia</text>
+<rect x="36" y="494" width="648" height="58" rx="12" fill="#FCF1DA"/>
+<text x="56.0" y="518.0" font-size="15.5" font-weight="700" fill="#B7791F" text-anchor="start">Blocos curtos contam: 10 + 10 + 10 min = 30 min</text>
+<text x="56.0" y="539.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">A progressão respeita dor, cansaço, sono e rotina.</text>
+<text x="684.0" y="572.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

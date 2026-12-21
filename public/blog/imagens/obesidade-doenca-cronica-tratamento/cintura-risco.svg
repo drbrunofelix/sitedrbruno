@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Circunferência da cintura segundo a OMS: em homens, risco aumentado a partir de 94 cm e risco muito aumentado a partir de 102 cm; em mulheres, risco aumentado a partir de 80 cm e muito aumentado a partir de 88 cm. Como medir: fita no ponto médio entre a última costela e o topo do osso do quadril, ao final de uma expiração normal. Regra prática do NICE: cintura menor que a metade da altura.">
+<rect width="720" height="600" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Cintura e risco</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Pontos de corte da Organização Mundial da Saúde</text>
+<rect x="188" y="108" width="240" height="56" rx="12" fill="#B7791F"/>
+<rect x="444" y="108" width="240" height="56" rx="12" fill="#C2410C"/>
+<text x="308.0" y="142.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Risco aumentado</text>
+<text x="564.0" y="142.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Risco muito aumentado</text>
+<rect x="36" y="176" width="140" height="70" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="106.0" y="217.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="middle">Homens</text>
+<rect x="188" y="176" width="240" height="70" rx="12" fill="#FCF1DA"/>
+<rect x="444" y="176" width="240" height="70" rx="12" fill="#FBE9E1"/>
+<text x="308.0" y="219.0" font-size="22" font-weight="800" fill="#B7791F" text-anchor="middle">94 cm ou mais</text>
+<text x="564.0" y="219.0" font-size="22" font-weight="800" fill="#C2410C" text-anchor="middle">102 cm ou mais</text>
+<rect x="36" y="258" width="140" height="70" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="106.0" y="299.0" font-size="18" font-weight="700" fill="#0d1a18" text-anchor="middle">Mulheres</text>
+<rect x="188" y="258" width="240" height="70" rx="12" fill="#FCF1DA"/>
+<rect x="444" y="258" width="240" height="70" rx="12" fill="#FBE9E1"/>
+<text x="308.0" y="301.0" font-size="22" font-weight="800" fill="#B7791F" text-anchor="middle">80 cm ou mais</text>
+<text x="564.0" y="301.0" font-size="22" font-weight="800" fill="#C2410C" text-anchor="middle">88 cm ou mais</text>
+<rect x="36" y="348" width="648" height="104" rx="14" fill="#E3F1F0"/>
+<text x="60.0" y="378.0" font-size="13" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1.5">COMO MEDIR</text>
+<text x="60.0" y="404.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Fita no ponto médio entre a última costela e o topo do osso do quadril,</text>
+<text x="60.0" y="426.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">ao final de uma expiração normal.</text>
+<rect x="36" y="468" width="648" height="60" rx="14" fill="#fff" stroke="#157875" stroke-width="1.5"/>
+<text x="60.0" y="504.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Regra prática (NICE): cintura menor que a metade da altura.</text>
+<text x="36.0" y="556.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: OMS, 2011 (pontos de corte); NICE, Reino Unido (cintura e altura).</text>
+<text x="684.0" y="580.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

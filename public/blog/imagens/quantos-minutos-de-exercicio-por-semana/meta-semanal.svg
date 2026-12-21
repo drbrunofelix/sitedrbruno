@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" width="720" height="590" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Exemplo de semana que cumpre a meta mínima da OMS para adultos: caminhada rápida de 30 minutos de segunda a sexta, somando 150 minutos de aeróbico moderado, e treino de força na terça e na quinta, com sábado e domingo livres. A meta da OMS é de 150 a 300 minutos por semana, com força em 2 dias ou mais. Troca: 1 minuto vigoroso equivale a cerca de 2 minutos moderados, então 75 minutos de corrida valem o mesmo que 150 minutos de caminhada rápida.">
+<rect width="720" height="590" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">A meta mínima da semana</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Exemplo de semana que cumpre a meta para adultos</text>
+<text x="78.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">SEG</text>
+<rect x="36" y="136" width="84" height="92" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="78.0" y="166.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">Caminhada</text>
+<text x="78.0" y="184.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">rápida</text>
+<text x="78.0" y="212.0" font-size="16" font-weight="800" fill="#157875" text-anchor="middle">30 min</text>
+<text x="172.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">TER</text>
+<rect x="130" y="136" width="84" height="92" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="172.0" y="166.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">Caminhada</text>
+<text x="172.0" y="184.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">rápida</text>
+<text x="172.0" y="212.0" font-size="16" font-weight="800" fill="#157875" text-anchor="middle">30 min</text>
+<rect x="130" y="240" width="84" height="64" rx="12" fill="#ECE9FB" stroke="#6D5BD0" stroke-width="1.5"/>
+<text x="172.0" y="267.0" font-size="13.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Treino de</text>
+<text x="172.0" y="286.0" font-size="13.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">força</text>
+<text x="266.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">QUA</text>
+<rect x="224" y="136" width="84" height="92" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="266.0" y="166.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">Caminhada</text>
+<text x="266.0" y="184.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">rápida</text>
+<text x="266.0" y="212.0" font-size="16" font-weight="800" fill="#157875" text-anchor="middle">30 min</text>
+<text x="360.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">QUI</text>
+<rect x="318" y="136" width="84" height="92" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="360.0" y="166.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">Caminhada</text>
+<text x="360.0" y="184.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">rápida</text>
+<text x="360.0" y="212.0" font-size="16" font-weight="800" fill="#157875" text-anchor="middle">30 min</text>
+<rect x="318" y="240" width="84" height="64" rx="12" fill="#ECE9FB" stroke="#6D5BD0" stroke-width="1.5"/>
+<text x="360.0" y="267.0" font-size="13.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">Treino de</text>
+<text x="360.0" y="286.0" font-size="13.5" font-weight="600" fill="#6D5BD0" text-anchor="middle">força</text>
+<text x="454.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">SEX</text>
+<rect x="412" y="136" width="84" height="92" rx="12" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="454.0" y="166.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">Caminhada</text>
+<text x="454.0" y="184.0" font-size="13.5" font-weight="600" fill="#157875" text-anchor="middle">rápida</text>
+<text x="454.0" y="212.0" font-size="16" font-weight="800" fill="#157875" text-anchor="middle">30 min</text>
+<text x="548.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">SÁB</text>
+<rect x="506" y="136" width="84" height="92" rx="12" fill="none" stroke="#C9D6D5" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="548.0" y="187.0" font-size="13.5" font-weight="500" fill="#6b7f82" text-anchor="middle">livre</text>
+<text x="642.0" y="124.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1">DOM</text>
+<rect x="600" y="136" width="84" height="92" rx="12" fill="none" stroke="#C9D6D5" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="642.0" y="187.0" font-size="13.5" font-weight="500" fill="#6b7f82" text-anchor="middle">livre</text>
+<rect x="36" y="328" width="648" height="56" rx="12" fill="#E3F1F0"/>
+<text x="56.0" y="352.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Aeróbico moderado: 5 × 30 min = 150 min</text>
+<text x="56.0" y="372.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">Meta da OMS: 150 a 300 min por semana</text>
+<rect x="36" y="396" width="648" height="56" rx="12" fill="#ECE9FB"/>
+<text x="56.0" y="420.0" font-size="16" font-weight="700" fill="#6D5BD0" text-anchor="start">Força: 2 dias ou mais por semana</text>
+<text x="56.0" y="440.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">Grandes grupos musculares</text>
+<rect x="36" y="464" width="648" height="56" rx="12" fill="#FCF1DA"/>
+<text x="56.0" y="488.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="start">Troca: 1 min vigoroso ≈ 2 min moderado</text>
+<text x="56.0" y="508.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">75 min de corrida valem o mesmo que 150 min de caminhada rápida</text>
+<text x="36.0" y="546.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: diretrizes de atividade física da OMS, 2020.</text>
+<text x="684.0" y="570.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

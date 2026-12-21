@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" width="720" height="590" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo do tratamento da lesão parcial do manguito rotador: em qualquer grau, começa pelo tratamento conservador, com ajuste de carga, exercícios progressivos e controle da dor. Se houver melhora com a reabilitação, segue com exercícios e acompanhamento clínico e de imagem. Se a dor e a perda de função persistirem apesar de uma reabilitação bem feita, entra a avaliação cirúrgica; em geral, lesões com menos de 50% da espessura recebem limpeza e as com mais de 50% são suturadas. À parte, rotura completa após trauma, com perda de força, em pessoa ativa pede avaliação ortopédica precoce.">
+<rect width="720" height="590" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Qual é o caminho do tratamento?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A dor e a função decidem, não só o grau do laudo</text>
+<defs><marker id="seta-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker><marker id="seta-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#B7791F"/></marker></defs>
+<rect x="36" y="104" width="648" height="76" rx="16" fill="#157875"/>
+<text x="360.0" y="134.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Qualquer grau: começa pelo tratamento conservador</text>
+<text x="360.0" y="160.0" font-size="14" font-weight="500" fill="#fff" text-anchor="middle">ajuste de carga, exercícios progressivos, controle da dor</text>
+<line x1="192.0" y1="183" x2="192.0" y2="217" stroke="#157875" stroke-width="2.5" marker-end="url(#seta-t)"/>
+<rect x="36" y="222" width="312" height="84" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="1.8"/>
+<text x="192.0" y="259.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">Melhora com a</text>
+<text x="192.0" y="279.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">reabilitação</text>
+<line x1="192.0" y1="309" x2="192.0" y2="341" stroke="#157875" stroke-width="2.5" marker-end="url(#seta-t)"/>
+<rect x="36" y="346" width="312" height="84" rx="14" fill="#fff" stroke="#157875" stroke-width="1.8"/>
+<text x="192.0" y="373.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">Segue com exercícios</text>
+<text x="192.0" y="393.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">e acompanhamento</text>
+<text x="192.0" y="413.0" font-size="14.5" font-weight="600" fill="#157875" text-anchor="middle">clínico e de imagem</text>
+<line x1="528.0" y1="183" x2="528.0" y2="217" stroke="#B7791F" stroke-width="2.5" marker-end="url(#seta-a)"/>
+<rect x="372" y="222" width="312" height="84" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="1.8"/>
+<text x="528.0" y="249.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Dor e perda de função</text>
+<text x="528.0" y="269.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">persistem apesar de uma</text>
+<text x="528.0" y="289.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">reabilitação bem feita</text>
+<line x1="528.0" y1="309" x2="528.0" y2="341" stroke="#B7791F" stroke-width="2.5" marker-end="url(#seta-a)"/>
+<rect x="372" y="346" width="312" height="84" rx="14" fill="#fff" stroke="#B7791F" stroke-width="1.8"/>
+<text x="528.0" y="373.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">Avaliação cirúrgica.</text>
+<text x="528.0" y="393.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">Em geral: menos de 50%, limpeza;</text>
+<text x="528.0" y="413.0" font-size="14.5" font-weight="600" fill="#B7791F" text-anchor="middle">mais de 50%, sutura</text>
+<rect x="36" y="452" width="648" height="68" rx="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="1.5"/>
+<text x="360.0" y="480.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="middle">À parte: rotura completa após trauma, com perda de força, em pessoa ativa</text>
+<text x="360.0" y="504.0" font-size="15" font-weight="700" fill="#C2410C" text-anchor="middle">avaliação ortopédica precoce</text>
+<text x="36.0" y="546.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Regra dos 50%: Bollier e Shea, 2012 (baseada em estudos de qualidade limitada).</text>
+<text x="684.0" y="570.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

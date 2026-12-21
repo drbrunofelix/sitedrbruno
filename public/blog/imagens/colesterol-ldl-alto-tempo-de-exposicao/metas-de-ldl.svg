@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico de barras descendo da esquerda para a direita com a meta de LDL-colesterol por categoria de risco: baixo, menos de 115 mg/dL; intermediário, menos de 100; alto, menos de 70; muito alto, menos de 50; extremo, menos de 40. Quanto maior o risco cardiovascular, mais baixa a meta.">
+<rect width="720" height="570" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Qual é a meta de LDL?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Meta de LDL-colesterol por categoria de risco</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#6b7f82"/></marker></defs>
+<rect x="50" y="190" width="100" height="230" rx="8" fill="#157875"/>
+<text x="100.0" y="220.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">&lt; 115</text>
+<text x="100.0" y="240.0" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">mg/dL</text>
+<text x="100.0" y="444.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Baixo</text>
+<rect x="180" y="220" width="100" height="200" rx="8" fill="#1a9e9a"/>
+<text x="230.0" y="250.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">&lt; 100</text>
+<text x="230.0" y="270.0" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">mg/dL</text>
+<text x="230.0" y="444.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Intermediário</text>
+<rect x="310" y="280" width="100" height="140" rx="8" fill="#B7791F"/>
+<text x="360.0" y="310.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">&lt; 70</text>
+<text x="360.0" y="330.0" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">mg/dL</text>
+<text x="360.0" y="444.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Alto</text>
+<rect x="440" y="320" width="100" height="100" rx="8" fill="#C2410C"/>
+<text x="490.0" y="350.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">&lt; 50</text>
+<text x="490.0" y="370.0" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">mg/dL</text>
+<text x="490.0" y="444.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Muito alto</text>
+<rect x="570" y="340" width="100" height="80" rx="8" fill="#C2410C"/>
+<text x="620.0" y="370.0" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">&lt; 40</text>
+<text x="620.0" y="390.0" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">mg/dL</text>
+<text x="620.0" y="444.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Extremo</text>
+<line x1="36" y1="420" x2="684" y2="420" stroke="#D5E3E2" stroke-width="2"/>
+<line x1="60" y1="470" x2="660" y2="470" stroke="#6b7f82" stroke-width="2" marker-end="url(#seta)"/>
+<text x="360.0" y="494.0" font-size="14" font-weight="600" fill="#6b7f82" text-anchor="middle">Quanto maior o risco cardiovascular, mais baixa a meta</text>
+<text x="36.0" y="526.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (SBC, 2025).</text>
+<text x="684.0" y="550.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação em esquema. O LDL, o colesterol ruim, é um núcleo de gordura envolto pela proteína apoB100: leva colesterol no sangue, favorece placas nas artérias, aparece no exame de rotina e muda com hábitos e remédios. A Lp(a) tem a mesma base, com uma proteína extra presa, a apolipoproteína(a): está ligada a placa, inflamação e coágulo, é medida em exame separado e tem nível definido pela genética.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">LDL e Lp(a): parecidas, não iguais</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Esquema simplificado das duas partículas</text>
+<rect x="36" y="108" width="312" height="412" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="74" rx="18" fill="#157875"/>
+<rect x="36" y="164" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="142.0" font-size="22" font-weight="800" fill="#fff" text-anchor="start">LDL</text>
+<text x="60.0" y="167.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">o &quot;colesterol ruim&quot;</text>
+<circle cx="192" cy="276" r="48" fill="none" stroke="#157875" stroke-width="6"/>
+<circle cx="192" cy="276" r="40" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="192.0" y="281.0" font-size="13" font-weight="600" fill="#B7791F" text-anchor="middle">gordura</text>
+<text x="192.0" y="348.0" font-size="13" font-weight="600" fill="#157875" text-anchor="middle">apoB100</text>
+<circle cx="66" cy="379" r="5" fill="#157875"/>
+<text x="82.0" y="384.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Leva colesterol no sangue</text>
+<circle cx="66" cy="411" r="5" fill="#157875"/>
+<text x="82.0" y="416.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Favorece placas nas artérias</text>
+<circle cx="66" cy="443" r="5" fill="#157875"/>
+<text x="82.0" y="448.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Aparece no exame de rotina</text>
+<circle cx="66" cy="475" r="5" fill="#157875"/>
+<text x="82.0" y="480.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Muda com hábitos e remédios</text>
+<rect x="372" y="108" width="312" height="412" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="74" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="164" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="142.0" font-size="22" font-weight="800" fill="#fff" text-anchor="start">Lp(a)</text>
+<text x="396.0" y="167.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">o mesmo carro, com adesivo extra</text>
+<line x1="544" y1="252" x2="600" y2="206" stroke="#6D5BD0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="558" cy="242" r="8" fill="#6D5BD0"/>
+<circle cx="572" cy="230" r="8" fill="#6D5BD0"/>
+<circle cx="586" cy="218" r="8" fill="#6D5BD0"/>
+<circle cx="600" cy="206" r="8" fill="#6D5BD0"/>
+<text x="602.0" y="252.0" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="start">apo(a):</text>
+<text x="602.0" y="270.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">proteína</text>
+<text x="602.0" y="286.0" font-size="13" font-weight="500" fill="#4a6267" text-anchor="start">extra</text>
+<circle cx="502" cy="276" r="48" fill="none" stroke="#157875" stroke-width="6"/>
+<circle cx="502" cy="276" r="40" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="502.0" y="281.0" font-size="13" font-weight="600" fill="#B7791F" text-anchor="middle">gordura</text>
+<text x="502.0" y="348.0" font-size="13" font-weight="600" fill="#157875" text-anchor="middle">apoB100</text>
+<circle cx="402" cy="379" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="384.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Mesma base do LDL</text>
+<circle cx="402" cy="411" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="416.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Placa, inflamação e coágulo</text>
+<circle cx="402" cy="443" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="448.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Exame separado, pedido à parte</text>
+<circle cx="402" cy="475" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="480.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Nível definido pela genética</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

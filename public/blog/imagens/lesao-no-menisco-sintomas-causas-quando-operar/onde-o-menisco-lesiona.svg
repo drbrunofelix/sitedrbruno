@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Esquema do joelho direito visto de cima, com a frente em cima: o menisco medial, em forma de C, fica do lado de dentro, e o menisco lateral, mais fechado, do lado de fora. A parte de trás do menisco medial, o corno posterior, está destacada como o local mais comum de lesão. A borda de fora de cada menisco é a zona vermelha, com boa irrigação, que pode cicatrizar; a parte de dentro é a zona branca, quase sem vasos, que tende a não cicatrizar.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Onde o menisco mais lesiona</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Joelho direito visto de cima (esquema)</text>
+<ellipse cx="213" cy="320" rx="172" ry="118" fill="#EFE9DC" stroke="#BFB49C" stroke-width="2.5"/>
+<path d="M177.0 390.4 A68 86 0 1 1 177.0 249.6" fill="none" stroke="#E9A58F" stroke-width="12"/>
+<path d="M170.1 380.6 A56 74 0 1 1 170.1 259.4" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M180.4 395.4 A74 92 0 1 1 180.4 244.6" fill="none" stroke="#BFB49C" stroke-width="1.2"/>
+<path d="M166.7 375.7 A50 68 0 1 1 166.7 264.3" fill="none" stroke="#BFB49C" stroke-width="1.2"/>
+<path d="M253.6 277.6 A58 66 0 1 1 253.6 362.4" fill="none" stroke="#E9A58F" stroke-width="12"/>
+<path d="M262.8 285.3 A46 54 0 1 1 262.8 354.7" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M249.0 273.7 A64 72 0 1 1 249.0 366.3" fill="none" stroke="#BFB49C" stroke-width="1.2"/>
+<path d="M267.4 289.1 A40 48 0 1 1 267.4 350.9" fill="none" stroke="#BFB49C" stroke-width="1.2"/>
+<ellipse cx="133" cy="400" rx="54" ry="27" fill="#C2410C" fill-opacity=".12" stroke="#C2410C" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="138.0" y="314.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Menisco</text>
+<text x="138.0" y="332.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">medial</text>
+<text x="298.0" y="314.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">Menisco</text>
+<text x="298.0" y="332.0" font-size="14" font-weight="700" fill="#0d1a18" text-anchor="middle">lateral</text>
+<text x="213.0" y="196.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">FRENTE</text>
+<text x="213.0" y="456.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">TRÁS</text>
+<text x="96.0" y="456.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="middle">lado de dentro</text>
+<text x="334.0" y="456.0" font-size="13" font-weight="600" fill="#6b7f82" text-anchor="middle">lado de fora</text>
+<ellipse cx="436" cy="144" rx="18" ry="10" fill="#C2410C" fill-opacity=".12" stroke="#C2410C" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="466.0" y="150.0" font-size="16" font-weight="700" fill="#C2410C" text-anchor="start">Onde mais lesiona</text>
+<text x="466.0" y="174.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">corno posterior do</text>
+<text x="466.0" y="193.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">menisco medial (parte de</text>
+<text x="466.0" y="212.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">trás, lado de dentro)</text>
+<rect x="418" y="246" width="36" height="14" rx="4" fill="#E9A58F"/>
+<text x="466.0" y="260.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Zona vermelha</text>
+<text x="466.0" y="284.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">borda de fora, com boa</text>
+<text x="466.0" y="303.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">irrigação: pode cicatrizar</text>
+<rect x="418" y="336" width="36" height="14" rx="4" fill="#ffffff" stroke="#BFB49C" stroke-width="1.5"/>
+<text x="466.0" y="350.0" font-size="16" font-weight="700" fill="#0d1a18" text-anchor="start">Zona branca</text>
+<text x="466.0" y="374.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">parte de dentro, quase</text>
+<text x="466.0" y="393.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">sem vasos: tende a</text>
+<text x="466.0" y="412.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">não cicatrizar</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

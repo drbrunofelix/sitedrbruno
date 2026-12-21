@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo depois de uma entorse de tornozelo: começa com história e exame físico. Se as regras de Ottawa forem positivas (dor ao apertar a borda de trás ou a ponta dos maléolos, a base do quinto metatarso ou o navicular, ou incapacidade de dar quatro passos), o raio-X vem primeiro, porque o ultrassom não substitui o raio-X na suspeita de fratura. Se forem negativas, reavaliar em 4 a 5 dias, quando o exame físico define melhor a gravidade. Na suspeita de lesão de tendão ou ligamento, o ultrassom; na entorse que não melhora, com dor profunda, inchaço que volta ou travamento, a ressonância, para osso e cartilagem.">
+<rect width="720" height="640" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Torceu o tornozelo: qual o caminho?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A consulta vem antes do exame</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<rect x="36" y="108" width="648" height="56" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="360.0" y="142.0" font-size="17" font-weight="700" fill="#0d1a18" text-anchor="middle">Entorse: história e exame físico</text>
+<line x1="360" y1="166" x2="360" y2="192" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="36" y="196" width="648" height="96" rx="14" fill="#FCF1DA" stroke="#B7791F" stroke-width="1.5"/>
+<text x="360.0" y="222.0" font-size="13" font-weight="700" fill="#B7791F" text-anchor="middle" letter-spacing="1.5">REGRAS DE OTTAWA</text>
+<text x="360.0" y="248.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="middle">Dor ao apertar a borda de trás ou a ponta dos maléolos, a base</text>
+<text x="360.0" y="270.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="middle">do 5º metatarso ou o navicular, ou não consegue dar 4 passos?</text>
+<line x1="300" y1="294" x2="216" y2="330" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="420" y1="294" x2="504" y2="330" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="242.0" y="312.0" font-size="14" font-weight="700" fill="#C2410C" text-anchor="end">Sim</text>
+<text x="478.0" y="312.0" font-size="14" font-weight="700" fill="#157875" text-anchor="start">Não</text>
+<rect x="36" y="334" width="312" height="96" rx="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="1.5"/>
+<text x="60.0" y="366.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="start">Raio-X primeiro</text>
+<text x="60.0" y="392.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">O ultrassom não substitui</text>
+<text x="60.0" y="411.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">o raio-X na suspeita de fratura</text>
+<rect x="372" y="334" width="312" height="96" rx="14" fill="#E3F1F0" stroke="#157875" stroke-width="1.5"/>
+<text x="396.0" y="366.0" font-size="18" font-weight="700" fill="#157875" text-anchor="start">Reavaliar em 4 a 5 dias</text>
+<text x="396.0" y="392.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Com menos inchaço e dor, o exame</text>
+<text x="396.0" y="411.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">físico define melhor a gravidade</text>
+<line x1="500" y1="432" x2="222" y2="462" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<line x1="528" y1="432" x2="528" y2="462" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="36" y="466" width="312" height="112" rx="14" fill="#fff" stroke="#157875" stroke-width="1.5"/>
+<text x="60.0" y="492.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">TENDÃO OU LIGAMENTO</text>
+<text x="60.0" y="522.0" font-size="20" font-weight="700" fill="#157875" text-anchor="start">Ultrassom</text>
+<text x="60.0" y="547.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">exame em movimento e</text>
+<text x="60.0" y="566.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">comparação com o outro lado</text>
+<rect x="372" y="466" width="312" height="112" rx="14" fill="#fff" stroke="#6D5BD0" stroke-width="1.5"/>
+<text x="396.0" y="492.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">ENTORSE QUE NÃO MELHORA</text>
+<text x="396.0" y="522.0" font-size="20" font-weight="700" fill="#6D5BD0" text-anchor="start">Ressonância</text>
+<text x="396.0" y="547.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">dor profunda, inchaço que volta</text>
+<text x="396.0" y="566.0" font-size="14" font-weight="500" fill="#4a6267" text-anchor="start">ou travamento (osso e cartilagem)</text>
+<text x="36.0" y="596.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Baseado na diretriz holandesa (Br J Sports Med, 2018) e nas regras de Ottawa (BMJ, 2003).</text>
+<text x="684.0" y="620.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

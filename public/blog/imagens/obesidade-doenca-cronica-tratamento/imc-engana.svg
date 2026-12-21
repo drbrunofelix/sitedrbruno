@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 524" width="720" height="524" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Dois casos em que o IMC engana: um jogador de futebol ou praticante de CrossFit com IMC 28, classificado como sobrepeso, mas com muito músculo e pouca gordura; e uma pessoa sedentária, com pouca massa muscular, IMC normal e muita gordura abdominal. O IMC não separa músculo de gordura nem mostra onde ela está; por isso vale medir a cintura e, quando possível, a composição corporal.">
+<rect width="720" height="524" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">O IMC engana nos dois sentidos</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Dois exemplos do texto</text>
+<rect x="36" y="108" width="312" height="290" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="96" rx="18" fill="#157875"/>
+<rect x="36" y="186" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="148.0" font-size="30" font-weight="800" fill="#fff" text-anchor="start">IMC 28</text>
+<text x="60.0" y="180.0" font-size="15" font-weight="500" fill="#fff" text-anchor="start">pelo IMC: sobrepeso</text>
+<text x="60.0" y="238.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">QUEM É</text>
+<text x="60.0" y="262.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Jogador de futebol ou</text>
+<text x="60.0" y="284.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">praticante de CrossFit</text>
+<text x="60.0" y="318.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">NA VERDADE</text>
+<text x="60.0" y="344.0" font-size="18" font-weight="700" fill="#157875" text-anchor="start">Muito músculo,</text>
+<text x="60.0" y="368.0" font-size="18" font-weight="700" fill="#157875" text-anchor="start">pouca gordura</text>
+<rect x="372" y="108" width="312" height="290" rx="18" fill="#FBE9E1"/>
+<rect x="372" y="108" width="312" height="96" rx="18" fill="#C2410C"/>
+<rect x="372" y="186" width="312" height="18" fill="#C2410C"/>
+<text x="396.0" y="148.0" font-size="30" font-weight="800" fill="#fff" text-anchor="start">IMC normal</text>
+<text x="396.0" y="180.0" font-size="15" font-weight="500" fill="#fff" text-anchor="start">pelo IMC: peso adequado</text>
+<text x="396.0" y="238.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">QUEM É</text>
+<text x="396.0" y="262.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Pessoa sedentária, com</text>
+<text x="396.0" y="284.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">pouca massa muscular</text>
+<text x="396.0" y="318.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">NA VERDADE</text>
+<text x="396.0" y="344.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="start">Muita gordura</text>
+<text x="396.0" y="368.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="start">abdominal</text>
+<rect x="36" y="416" width="648" height="68" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="360.0" y="444.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="middle">O IMC não separa músculo de gordura nem mostra onde ela está.</text>
+<text x="360.0" y="469.0" font-size="14.5" font-weight="500" fill="#157875" text-anchor="middle">Por isso: medir a cintura e, quando possível, a composição corporal.</text>
+<text x="684.0" y="504.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

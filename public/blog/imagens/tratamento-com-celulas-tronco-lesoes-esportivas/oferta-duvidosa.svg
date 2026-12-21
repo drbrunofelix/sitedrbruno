@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Lista de quatro sinais de alerta de uma oferta duvidosa de tratamento com células-tronco: promessa de regenerar a cartilagem ou de evitar a cirurgia com certeza; tratamento cobrado sem um protocolo de pesquisa aprovado; o mesmo procedimento oferecido para doenças muito diferentes entre si; falta de explicação clara sobre riscos, alternativas e o que a ciência ainda não sabe.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Sinais de uma oferta duvidosa</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Quando desconfiar de um “tratamento com células-tronco”</text>
+<rect x="36" y="112" width="648" height="70" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="72" cy="147" r="16" fill="#C2410C"/>
+<text x="72.0" y="153.0" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">!</text>
+<text x="108.0" y="142.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Promessa de “regenerar a cartilagem”</text>
+<text x="108.0" y="164.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">ou de evitar a cirurgia com certeza</text>
+<rect x="36" y="196" width="648" height="70" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="72" cy="231" r="16" fill="#C2410C"/>
+<text x="72.0" y="237.0" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">!</text>
+<text x="108.0" y="226.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Tratamento cobrado sem um protocolo</text>
+<text x="108.0" y="248.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">de pesquisa aprovado</text>
+<rect x="36" y="280" width="648" height="70" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="72" cy="315" r="16" fill="#C2410C"/>
+<text x="72.0" y="321.0" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">!</text>
+<text x="108.0" y="310.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">O mesmo procedimento oferecido para</text>
+<text x="108.0" y="332.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">doenças muito diferentes entre si</text>
+<rect x="36" y="364" width="648" height="70" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="72" cy="399" r="16" fill="#C2410C"/>
+<text x="72.0" y="405.0" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">!</text>
+<text x="108.0" y="394.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Sem explicação clara sobre riscos, alternativas</text>
+<text x="108.0" y="416.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">e o que a ciência ainda não sabe</text>
+<text x="36.0" y="456.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: diretrizes da ISSCR (Lovell-Badge et al., 2021).</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" width="720" height="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Lista de verificação para voltar ao esporte depois de uma lesão muscular: sem dor nos testes de força e de alongamento; mobilidade igual à do lado não lesionado; força semelhante entre os dois lados; corrida em velocidade máxima e gestos do esporte sem dor nem compensação; confiança para voltar a competir. Voltar antes disso é uma das principais causas de nova lesão.">
+<rect width="720" height="530" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Pronto para voltar ao esporte?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Os critérios valem mais que o prazo</text>
+<rect x="36" y="112" width="648" height="50" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="66" cy="137" r="13" fill="#157875"/>
+<path d="M59 137 L64 142 L73 131" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="143.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Sem dor nos testes de força e de alongamento</text>
+<rect x="36" y="174" width="648" height="50" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="66" cy="199" r="13" fill="#157875"/>
+<path d="M59 199 L64 204 L73 193" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="205.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Mobilidade igual à do lado não lesionado</text>
+<rect x="36" y="236" width="648" height="50" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="66" cy="261" r="13" fill="#157875"/>
+<path d="M59 261 L64 266 L73 255" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="267.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Força semelhante entre os dois lados</text>
+<rect x="36" y="298" width="648" height="50" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="66" cy="323" r="13" fill="#157875"/>
+<path d="M59 323 L64 328 L73 317" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="329.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Corrida em velocidade máxima e gestos do esporte sem dor</text>
+<rect x="36" y="360" width="648" height="50" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<circle cx="66" cy="385" r="13" fill="#157875"/>
+<path d="M59 385 L64 390 L73 379" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="391.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Confiança para voltar a competir</text>
+<rect x="36" y="430" width="648" height="50" rx="14" fill="#FCF1DA"/>
+<text x="360.0" y="461.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Voltar antes disso é uma das principais causas de nova lesão.</text>
+<text x="684.0" y="510.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
