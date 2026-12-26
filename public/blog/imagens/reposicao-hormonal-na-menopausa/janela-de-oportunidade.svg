@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 556" width="720" height="556" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Linha do tempo da janela de oportunidade da reposição hormonal: da última menstruação até 10 anos depois, ou antes dos 60 anos, sem contraindicação, a relação entre benefício e risco é favorável para tratar sintomas e prevenir perda óssea; depois dos 60 anos ou de 10 anos da menopausa, a balança fica menos favorável, com riscos absolutos maiores de doença coronariana, AVC, trombose e demência. Na menopausa precoce, em geral a reposição é recomendada pelo menos até a idade média da menopausa, salvo contraindicação.">
+<rect width="720" height="556" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">A janela de oportunidade</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">O momento de começar muda a balança</text>
+<rect x="60" y="150" width="300" height="26" rx="13" fill="#157875"/>
+<rect x="340" y="150" width="20" height="26" fill="#157875"/>
+<rect x="360" y="150" width="300" height="26" rx="13" fill="#B7791F"/>
+<rect x="360" y="150" width="20" height="26" fill="#B7791F"/>
+<line x1="60" y1="138" x2="60" y2="188" stroke="#0d1a18" stroke-width="2.5"/>
+<line x1="360" y1="138" x2="360" y2="188" stroke="#0d1a18" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="36.0" y="128.0" font-size="13.5" font-weight="700" fill="#0d1a18" text-anchor="start">Última menstruação</text>
+<text x="360.0" y="128.0" font-size="13.5" font-weight="700" fill="#0d1a18" text-anchor="middle">10 anos depois ou 60 anos</text>
+<text x="360.0" y="208.0" font-size="13" font-weight="500" fill="#6b7f82" text-anchor="middle">tempo desde a menopausa →</text>
+<rect x="36" y="226" width="318" height="150" rx="16" fill="#E3F1F0"/>
+<text x="56.0" y="258.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Até 10 anos ou antes dos 60</text>
+<text x="56.0" y="286.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Sem contraindicação, a relação</text>
+<text x="56.0" y="307.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">benefício e risco é favorável</text>
+<text x="56.0" y="328.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">para tratar sintomas e</text>
+<text x="56.0" y="349.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">prevenir perda óssea.</text>
+<rect x="366" y="226" width="318" height="150" rx="16" fill="#FCF1DA"/>
+<text x="386.0" y="258.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="start">Depois dos 60 ou de 10 anos</text>
+<text x="386.0" y="286.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">A balança fica menos favorável:</text>
+<text x="386.0" y="307.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">riscos absolutos maiores de</text>
+<text x="386.0" y="328.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">doença coronariana, AVC,</text>
+<text x="386.0" y="349.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">trombose e demência.</text>
+<rect x="36" y="392" width="648" height="84" rx="16" fill="#ECE9FB"/>
+<text x="56.0" y="420.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="start">Menopausa precoce: um caso à parte</text>
+<text x="56.0" y="444.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Em geral, a reposição é recomendada pelo menos até a idade</text>
+<text x="56.0" y="464.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">média da menopausa, salvo contraindicação.</text>
+<text x="36.0" y="512.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: The Menopause Society, posicionamento de 2022.</text>
+<text x="684.0" y="536.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

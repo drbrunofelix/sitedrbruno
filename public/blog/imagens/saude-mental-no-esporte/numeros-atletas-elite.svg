@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico de barras com a frequência aproximada de quadros em atletas de elite em atividade: ansiedade ou depressão, cerca de 34%; distúrbios do sono, cerca de 26%; sofrimento psicológico, cerca de 20%; uso problemático de álcool, cerca de 19%. Abaixo, dado da OMS de 2017 sobre o Brasil: 9,3% da população com transtornos de ansiedade, a maior proporção do mundo, e 5,8% com depressão.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Atleta também adoece</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Atletas de elite em atividade com cada quadro (cerca de)</text>
+<text x="36.0" y="149.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Ansiedade ou depressão</text>
+<rect x="280" y="126" width="340" height="34" rx="8" fill="#E6EEEE"/>
+<rect x="280" y="126" width="289" height="34" rx="8" fill="#157875"/>
+<text x="632.0" y="150.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">~34%</text>
+<text x="36.0" y="209.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Distúrbios do sono</text>
+<rect x="280" y="186" width="340" height="34" rx="8" fill="#E6EEEE"/>
+<rect x="280" y="186" width="221" height="34" rx="8" fill="#157875"/>
+<text x="632.0" y="210.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">~26%</text>
+<text x="36.0" y="269.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Sofrimento psicológico</text>
+<rect x="280" y="246" width="340" height="34" rx="8" fill="#E6EEEE"/>
+<rect x="280" y="246" width="170" height="34" rx="8" fill="#157875"/>
+<text x="632.0" y="270.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">~20%</text>
+<text x="36.0" y="329.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">Uso problemático de álcool</text>
+<rect x="280" y="306" width="340" height="34" rx="8" fill="#E6EEEE"/>
+<rect x="280" y="306" width="162" height="34" rx="8" fill="#157875"/>
+<text x="632.0" y="330.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">~19%</text>
+<rect x="36" y="370" width="648" height="96" rx="14" fill="#E3F1F0"/>
+<text x="56.0" y="398.0" font-size="13" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1.5">BRASIL (OMS, 2017)</text>
+<text x="56.0" y="424.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">9,3% da população com transtornos de ansiedade (a maior</text>
+<text x="56.0" y="446.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">proporção do mundo) e 5,8% com depressão.</text>
+<text x="36.0" y="496.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: Gouttebarge et al., Br J Sports Med, 2019; OMS, 2017.</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

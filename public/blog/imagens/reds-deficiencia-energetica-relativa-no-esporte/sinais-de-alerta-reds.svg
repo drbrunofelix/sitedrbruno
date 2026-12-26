@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 544" width="720" height="544" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Sinais de alerta do REDs em seis quadros: hormonais, menstruação irregular ou ausente e, nos homens, menos libido e menos ereções matinais; ósseos, fraturas por estresse, principalmente repetidas, e baixa densidade óssea; desempenho, menos força, resistência e potência, recuperação lenta, mais lesões e doenças; humor e sono, irritabilidade, ansiedade, sintomas depressivos e sono pior; outros, falta de ferro, infecções frequentes, dor, cólica e distensão abdominal, alterações de pulso e pressão; atenção, o anticoncepcional hormonal provoca sangramentos regulares e pode esconder a falta de menstruação.">
+<rect width="720" height="544" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">REDs: sinais de alerta</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A falta de energia afeta quase todo o corpo</text>
+<rect x="36" y="108" width="318" height="112" rx="14" fill="#ECE9FB"/>
+<rect x="36" y="122" width="6" height="26" rx="3" fill="#6D5BD0"/>
+<text x="56.0" y="141.0" font-size="16.5" font-weight="700" fill="#6D5BD0" text-anchor="start">Hormonais</text>
+<text x="56.0" y="168.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Menstruação irregular ou ausente</text>
+<text x="56.0" y="188.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Homens: menos libido e</text>
+<text x="56.0" y="208.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">menos ereções matinais</text>
+<rect x="366" y="108" width="318" height="112" rx="14" fill="#FBE9E1"/>
+<rect x="366" y="122" width="6" height="26" rx="3" fill="#C2410C"/>
+<text x="386.0" y="141.0" font-size="16.5" font-weight="700" fill="#C2410C" text-anchor="start">Ósseos</text>
+<text x="386.0" y="168.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Fraturas por estresse,</text>
+<text x="386.0" y="188.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">principalmente se repetidas</text>
+<text x="386.0" y="208.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Baixa densidade óssea</text>
+<rect x="36" y="232" width="318" height="112" rx="14" fill="#E3F1F0"/>
+<rect x="36" y="246" width="6" height="26" rx="3" fill="#157875"/>
+<text x="56.0" y="265.0" font-size="16.5" font-weight="700" fill="#157875" text-anchor="start">Desempenho</text>
+<text x="56.0" y="292.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Menos força, resistência e potência</text>
+<text x="56.0" y="312.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Recuperação lenta</text>
+<text x="56.0" y="332.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Mais lesões e doenças</text>
+<rect x="366" y="232" width="318" height="112" rx="14" fill="#FCF1DA"/>
+<rect x="366" y="246" width="6" height="26" rx="3" fill="#B7791F"/>
+<text x="386.0" y="265.0" font-size="16.5" font-weight="700" fill="#B7791F" text-anchor="start">Humor e sono</text>
+<text x="386.0" y="292.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Irritabilidade, ansiedade,</text>
+<text x="386.0" y="312.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">sintomas depressivos</text>
+<text x="386.0" y="332.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Sono pior</text>
+<rect x="36" y="356" width="318" height="112" rx="14" fill="#EAF0F0"/>
+<rect x="36" y="370" width="6" height="26" rx="3" fill="#4a6267"/>
+<text x="56.0" y="389.0" font-size="16.5" font-weight="700" fill="#4a6267" text-anchor="start">Outros</text>
+<text x="56.0" y="416.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Falta de ferro; infecções frequentes</text>
+<text x="56.0" y="436.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Dor, cólica e distensão abdominal</text>
+<text x="56.0" y="456.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Alterações de pulso e pressão</text>
+<rect x="366" y="356" width="318" height="112" rx="14" fill="#fff" stroke="#A61B1B" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="366" y="370" width="6" height="26" rx="3" fill="#A61B1B"/>
+<text x="386.0" y="389.0" font-size="16.5" font-weight="700" fill="#A61B1B" text-anchor="start">Atenção</text>
+<text x="386.0" y="416.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">O anticoncepcional hormonal provoca</text>
+<text x="386.0" y="436.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">sangramentos regulares e pode</text>
+<text x="386.0" y="456.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">esconder a falta de menstruação.</text>
+<text x="36.0" y="500.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Frequência estimada de 15% a 80%, conforme o esporte (consenso do COI, 2023).</text>
+<text x="684.0" y="524.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

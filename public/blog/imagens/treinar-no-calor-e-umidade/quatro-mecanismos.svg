@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" width="720" height="630" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quatro caminhos de perda de calor: radiação, troca por ondas com o sol, ajudada por sombra, horário sem sol forte e roupa clara; convecção, troca com o ar ou a água em movimento, ajudada por vento, ventilador e ambiente arejado; condução, troca direta entre superfícies, ajudada por água fria na pele e toalha gelada; evaporação do suor, a principal no exercício, ajudada por ar seco, vento e roupa que deixa o suor evaporar. Acima de cerca de 35 graus no ar, radiação e convecção passam a aquecer o corpo e sobra quase só a evaporação.">
+<rect width="720" height="630" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como o corpo perde calor</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Os 4 caminhos, e qual pesa mais no exercício</text>
+<rect x="36" y="108" width="316" height="170" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="142.0" font-size="19" font-weight="700" fill="#157875" text-anchor="start">Radiação</text>
+<text x="56.0" y="168.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Troca por ondas, principalmente</text>
+<text x="56.0" y="188.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">com o sol</text>
+<text x="56.0" y="218.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">O QUE AJUDA</text>
+<text x="56.0" y="240.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">Sombra, horário sem sol forte,</text>
+<text x="56.0" y="260.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">roupa clara</text>
+<rect x="368" y="108" width="316" height="170" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="388.0" y="142.0" font-size="19" font-weight="700" fill="#157875" text-anchor="start">Convecção</text>
+<text x="388.0" y="168.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Troca com o ar ou a água</text>
+<text x="388.0" y="188.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">em movimento</text>
+<text x="388.0" y="218.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">O QUE AJUDA</text>
+<text x="388.0" y="240.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">Vento, ventilador,</text>
+<text x="388.0" y="260.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">ambiente arejado</text>
+<rect x="36" y="294" width="316" height="170" rx="16" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="328.0" font-size="19" font-weight="700" fill="#157875" text-anchor="start">Condução</text>
+<text x="56.0" y="354.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Troca direta entre superfícies</text>
+<text x="56.0" y="374.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">que se tocam</text>
+<text x="56.0" y="404.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">O QUE AJUDA</text>
+<text x="56.0" y="426.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">Água fria na pele,</text>
+<text x="56.0" y="446.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">toalha gelada</text>
+<rect x="368" y="294" width="316" height="170" rx="16" fill="#E3F1F0" stroke="#157875" stroke-width="2.5"/>
+<text x="388.0" y="328.0" font-size="19" font-weight="700" fill="#157875" text-anchor="start">Evaporação</text>
+<rect x="560" y="309" width="104" height="26" rx="13" fill="#157875"/>
+<text x="612.0" y="327.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="1">PRINCIPAL</text>
+<text x="388.0" y="354.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">O suor, ao virar vapor,</text>
+<text x="388.0" y="374.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">leva calor da pele</text>
+<text x="388.0" y="404.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">O QUE AJUDA</text>
+<text x="388.0" y="426.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">Ar seco, vento, roupa que</text>
+<text x="388.0" y="446.0" font-size="14.5" font-weight="600" fill="#4a6267" text-anchor="start">deixa o suor evaporar</text>
+<rect x="36" y="484" width="648" height="70" rx="14" fill="#FCF1DA"/>
+<text x="60.0" y="512.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Acima de ~35 °C no ar, radiação e convecção passam a</text>
+<text x="60.0" y="534.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">aquecer o corpo: sobra quase só a evaporação do suor.</text>
+<text x="36.0" y="586.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Racinais et al., 2023 (consenso do Comitê Olímpico Internacional).</text>
+<text x="684.0" y="610.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

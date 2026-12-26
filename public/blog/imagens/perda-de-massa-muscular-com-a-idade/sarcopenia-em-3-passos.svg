@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" width="720" height="610" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Escada do diagnóstico da sarcopenia: força baixa indica sarcopenia provável; força baixa com massa ou qualidade muscular baixa, sarcopenia confirmada; tudo isso com baixa performance física, como caminhar devagar, sarcopenia grave. Alguns pontos de corte do consenso europeu: preensão da mão abaixo de 27 kg em homens e de 16 kg em mulheres; sentar e levantar 5 vezes, de braços cruzados, em mais de 15 segundos; velocidade de marcha de 0,8 metro por segundo ou menos.">
+<rect width="720" height="610" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Sarcopenia em 3 passos</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">A força baixa é o principal marcador</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<rect x="36" y="108" width="380" height="76" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="152.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Força baixa</text>
+<line x1="422" y1="146" x2="446" y2="146" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="452" y="108" width="232" height="76" rx="14" fill="#B7791F"/>
+<text x="568.0" y="152.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Sarcopenia provável</text>
+<rect x="36" y="196" width="380" height="76" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="230.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Força baixa + massa ou</text>
+<text x="56.0" y="251.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">qualidade muscular baixa</text>
+<line x1="422" y1="234" x2="446" y2="234" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="452" y="196" width="232" height="76" rx="14" fill="#C2410C"/>
+<text x="568.0" y="240.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Sarcopenia confirmada</text>
+<rect x="36" y="284" width="380" height="76" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="318.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Tudo isso + baixa performance</text>
+<text x="56.0" y="339.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">física (ex.: caminhar devagar)</text>
+<line x1="422" y1="322" x2="446" y2="322" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="452" y="284" width="232" height="76" rx="14" fill="#A61B1B"/>
+<text x="568.0" y="328.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Sarcopenia grave</text>
+<rect x="36" y="384" width="648" height="150" rx="16" fill="#E3F1F0"/>
+<text x="60.0" y="414.0" font-size="13" font-weight="700" fill="#157875" text-anchor="start" letter-spacing="1.5">ALGUNS PONTOS DE CORTE (EWGSOP2)</text>
+<circle cx="66" cy="441" r="5" fill="#157875"/>
+<text x="82.0" y="446.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Preensão da mão: menos de 27 kg (homens) e 16 kg (mulheres)</text>
+<circle cx="66" cy="471" r="5" fill="#157875"/>
+<text x="82.0" y="476.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Sentar e levantar 5 vezes, braços cruzados: mais de 15 segundos</text>
+<circle cx="66" cy="501" r="5" fill="#157875"/>
+<text x="82.0" y="506.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Velocidade de marcha: 0,8 metro por segundo ou menos</text>
+<text x="36.0" y="566.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: consenso europeu EWGSOP2 (Cruz-Jentoft et al., 2019).</text>
+<text x="684.0" y="590.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

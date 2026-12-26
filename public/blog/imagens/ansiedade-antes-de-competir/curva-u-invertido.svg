@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico em U invertido de desempenho conforme o nível de ativação: com ativação muito baixa, o atleta fica relaxado demais e pouco alerta; com ativação moderada, tem foco, energia e prontidão, no topo da curva; com ativação muito alta, surgem tensão, decisões piores e travamento.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Ansiedade: a dose faz diferença</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Ativação e desempenho na curva em U invertido</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#6b7f82"/></marker></defs>
+<rect x="92.0" y="110" width="196.0" height="270" fill="#FCF1DA"/>
+<text x="190.0" y="436.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Muito baixa</text>
+<text x="190.0" y="460.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Relaxado demais,</text>
+<text x="190.0" y="479.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">pouco alerta</text>
+<rect x="288.0" y="110" width="196.0" height="270" fill="#E3F1F0"/>
+<text x="386.0" y="436.0" font-size="16" font-weight="700" fill="#157875" text-anchor="middle">Moderada</text>
+<text x="386.0" y="460.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Foco, energia</text>
+<text x="386.0" y="479.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">e prontidão</text>
+<rect x="484.0" y="110" width="196.0" height="270" fill="#FBE9E1"/>
+<text x="582.0" y="436.0" font-size="16" font-weight="700" fill="#C2410C" text-anchor="middle">Muito alta</text>
+<text x="582.0" y="460.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Tensão, decisões</text>
+<text x="582.0" y="479.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">piores, travamento</text>
+<path d="M110 360 C 250 360 290 142 386 142 C 482 142 522 360 662 360" fill="none" stroke="#157875" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="386" cy="142" r="7" fill="#157875"/>
+<line x1="92" y1="380" x2="92" y2="106" stroke="#6b7f82" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="92" y1="380" x2="686" y2="380" stroke="#6b7f82" stroke-width="2" marker-end="url(#seta)"/>
+<text x="62.0" y="245.0" font-size="14" font-weight="600" fill="#6b7f82" text-anchor="middle" transform="rotate(-90 62 245)">Desempenho</text>
+<text x="386.0" y="404.0" font-size="14" font-weight="600" fill="#6b7f82" text-anchor="middle">Nível de ativação</text>
+<text x="36.0" y="516.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Modelo didático: o ponto ideal é individual e muda conforme a situação.</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação em duas colunas: o suplemento alimentar, pelas regras da RDC 243/2018 da Anvisa, complementa a alimentação, é para pessoas saudáveis, é vendido sem receita, não trata nem previne doença e não pode prometer cura; o medicamento trata, previne ou cura doenças, tem registro próprio na Anvisa, precisa provar eficácia e muitos exigem receita. Embaixo: a mesma substância pode ser suplemento num país e remédio em outro, como a melatonina.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Suplemento não é remédio</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">O que muda na regra brasileira</text>
+<rect x="36" y="108" width="312" height="300" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="74" rx="18" fill="#157875"/>
+<rect x="36" y="164" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Suplemento alimentar</text>
+<text x="60.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">regras da RDC 243/2018 da Anvisa</text>
+<circle cx="66" cy="217" r="5" fill="#157875"/>
+<text x="82.0" y="222.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Complementa a alimentação</text>
+<circle cx="66" cy="255" r="5" fill="#157875"/>
+<text x="82.0" y="260.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Para pessoas saudáveis</text>
+<circle cx="66" cy="293" r="5" fill="#157875"/>
+<text x="82.0" y="298.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Vendido sem receita</text>
+<circle cx="66" cy="331" r="5" fill="#157875"/>
+<text x="82.0" y="336.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Não trata nem previne doença</text>
+<circle cx="66" cy="369" r="5" fill="#157875"/>
+<text x="82.0" y="374.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Não pode prometer cura</text>
+<rect x="372" y="108" width="312" height="300" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="74" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="164" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Medicamento</text>
+<text x="396.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">registro e regras próprios</text>
+<circle cx="402" cy="217" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="222.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Trata, previne ou cura doenças</text>
+<circle cx="402" cy="255" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="260.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Registro próprio na Anvisa</text>
+<circle cx="402" cy="293" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="298.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Precisa provar eficácia</text>
+<circle cx="402" cy="331" r="5" fill="#6D5BD0"/>
+<text x="418.0" y="336.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Muitos exigem receita</text>
+<rect x="36" y="428" width="648" height="66" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="360.0" y="455.0" font-size="15" font-weight="600" fill="#4a6267" text-anchor="middle">A mesma substância pode ser suplemento num país</text>
+<text x="360.0" y="476.0" font-size="15" font-weight="600" fill="#4a6267" text-anchor="middle">e remédio em outro, como a melatonina.</text>
+<text x="36.0" y="516.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Anvisa, RDC 243/2018.</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

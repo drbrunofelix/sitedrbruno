@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação dos três sistemas energéticos. ATP-CP, ou fosfagênio, sem oxigênio: predomina até cerca de 10 segundos, usa fosfocreatina, velocidade muito alta, capacidade muito baixa; exemplos: sprint, salto, levantamento máximo. Glicolítico, anaeróbio, sem oxigênio: predomina de cerca de 10 segundos a 2 minutos, usa glicose e glicogênio, velocidade alta, capacidade baixa a moderada; exemplos: 400 metros, WOD curto, série até a falha. Aeróbio, oxidativo, com oxigênio: predomina acima de 1 a 2 minutos, usa carboidrato e gordura, velocidade mais baixa, capacidade muito alta; exemplos: 5 km, maratona, ciclismo, futebol.">
+<rect width="720" height="580" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Os três sistemas energéticos</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Combustível, velocidade, capacidade e quando cada um predomina</text>
+<rect x="36" y="108" width="208" height="420" rx="16" fill="#ECE9FB"/>
+<rect x="36" y="108" width="208" height="68" rx="16" fill="#6D5BD0"/>
+<rect x="36" y="160" width="208" height="16" fill="#6D5BD0"/>
+<text x="52.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">ATP-CP</text>
+<text x="52.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">fosfagênio, sem oxigênio</text>
+<text x="52.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">PREDOMINA</text>
+<text x="52.0" y="228.0" font-size="14.5" font-weight="700" fill="#6D5BD0" text-anchor="start">Até ~10 s</text>
+<text x="52.0" y="270.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">COMBUSTÍVEL</text>
+<text x="52.0" y="292.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Fosfocreatina</text>
+<text x="52.0" y="334.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">VELOCIDADE</text>
+<text x="52.0" y="356.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Muito alta</text>
+<text x="52.0" y="398.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">CAPACIDADE</text>
+<text x="52.0" y="420.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Muito baixa</text>
+<text x="52.0" y="462.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">EXEMPLOS</text>
+<text x="52.0" y="484.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Sprint, salto,</text>
+<text x="52.0" y="503.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">levantamento máximo</text>
+<rect x="256" y="108" width="208" height="420" rx="16" fill="#FCF1DA"/>
+<rect x="256" y="108" width="208" height="68" rx="16" fill="#B7791F"/>
+<rect x="256" y="160" width="208" height="16" fill="#B7791F"/>
+<text x="272.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Glicolítico</text>
+<text x="272.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">anaeróbio, sem oxigênio</text>
+<text x="272.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">PREDOMINA</text>
+<text x="272.0" y="228.0" font-size="14.5" font-weight="700" fill="#B7791F" text-anchor="start">~10 s a 2 min</text>
+<text x="272.0" y="270.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">COMBUSTÍVEL</text>
+<text x="272.0" y="292.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Glicose e glicogênio</text>
+<text x="272.0" y="334.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">VELOCIDADE</text>
+<text x="272.0" y="356.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Alta</text>
+<text x="272.0" y="398.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">CAPACIDADE</text>
+<text x="272.0" y="420.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Baixa a moderada</text>
+<text x="272.0" y="462.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">EXEMPLOS</text>
+<text x="272.0" y="484.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">400 m, WOD curto,</text>
+<text x="272.0" y="503.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">série até a falha</text>
+<rect x="476" y="108" width="208" height="420" rx="16" fill="#E3F1F0"/>
+<rect x="476" y="108" width="208" height="68" rx="16" fill="#157875"/>
+<rect x="476" y="160" width="208" height="16" fill="#157875"/>
+<text x="492.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Aeróbio</text>
+<text x="492.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">oxidativo, com oxigênio</text>
+<text x="492.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">PREDOMINA</text>
+<text x="492.0" y="228.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="start">Acima de 1 a 2 min</text>
+<text x="492.0" y="270.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">COMBUSTÍVEL</text>
+<text x="492.0" y="292.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Carboidrato e gordura</text>
+<text x="492.0" y="334.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">VELOCIDADE</text>
+<text x="492.0" y="356.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Mais baixa</text>
+<text x="492.0" y="398.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">CAPACIDADE</text>
+<text x="492.0" y="420.0" font-size="14.5" font-weight="700" fill="#0d1a18" text-anchor="start">Muito alta</text>
+<text x="492.0" y="462.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">EXEMPLOS</text>
+<text x="492.0" y="484.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">5 km, maratona,</text>
+<text x="492.0" y="503.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">ciclismo, futebol</text>
+<text x="684.0" y="560.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gráfico de barras com a frequência de edema pulmonar de altitude conforme o ritmo da subida. Destino de 4.000 a 5.000 metros: menos de 0,2 por cento com subida em 3 dias ou mais e até 7 por cento com subida em um único dia. Destino de 5.500 metros: 2,5 por cento no trekking de 4 a 6 dias e 15,5 por cento na chegada de avião. Quanto mais rápida a subida, maior o risco.">
+<rect width="720" height="500" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">A velocidade da subida pesa</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Frequência de edema pulmonar de altitude, conforme o ritmo da subida</text>
+<text x="36.0" y="128.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">DESTINO: 4.000 A 5.000 METROS</text>
+<text x="36.0" y="165.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Subida em 3 dias ou mais</text>
+<rect x="270" y="147" width="340" height="26" rx="6" fill="#E6EEEE"/>
+<rect x="270" y="147" width="6.0" height="26" rx="6" fill="#157875"/>
+<text x="286.0" y="166.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">&lt; 0,2%</text>
+<text x="36.0" y="207.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Subida em um único dia</text>
+<rect x="270" y="189" width="340" height="26" rx="6" fill="#E6EEEE"/>
+<rect x="270" y="189" width="153.5" height="26" rx="6" fill="#C2410C"/>
+<text x="433.5" y="208.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="start">até 7%</text>
+<text x="36.0" y="262.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">DESTINO: 5.500 METROS</text>
+<text x="36.0" y="299.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Trekking de 4 a 6 dias</text>
+<rect x="270" y="281" width="340" height="26" rx="6" fill="#E6EEEE"/>
+<rect x="270" y="281" width="54.8" height="26" rx="6" fill="#157875"/>
+<text x="334.8" y="300.0" font-size="16" font-weight="800" fill="#157875" text-anchor="start">2,5%</text>
+<text x="36.0" y="341.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Chegada de avião</text>
+<rect x="270" y="323" width="340" height="26" rx="6" fill="#E6EEEE"/>
+<rect x="270" y="323" width="340.0" height="26" rx="6" fill="#C2410C"/>
+<text x="620.0" y="342.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="start">15,5%</text>
+<rect x="36" y="380" width="648" height="56" rx="14" fill="#157875"/>
+<text x="360.0" y="414.0" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">Quanto mais rápida a subida, maior o risco de edema pulmonar.</text>
+<text x="36.0" y="456.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Luks, Swenson e Bärtsch, European Respiratory Review, 2017.</text>
+<text x="684.0" y="480.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

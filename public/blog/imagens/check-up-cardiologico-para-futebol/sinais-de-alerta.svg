@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Sinais para parar e procurar avaliação médica antes de voltar a jogar: desmaio durante ou logo depois do exercício; dor, aperto ou pressão no peito no esforço; palpitações fortes ou coração muito acelerado sem motivo; falta de ar ou cansaço muito maior que o habitual; morte súbita recente ou doença do coração hereditária na família. No campo também: plano de emergência, alguém treinado em reanimação e um DEA que chegue em poucos minutos.">
+<rect width="720" height="570" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Sinais para parar antes do próximo jogo</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Procure avaliação médica antes de voltar a jogar</text>
+<rect x="36" y="108" width="648" height="56" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="108" width="8" height="56" rx="4" fill="#C2410C"/>
+<circle cx="74" cy="136" r="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="2"/>
+<text x="74.0" y="142.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="100.0" y="142.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Desmaio durante ou logo depois do exercício</text>
+<rect x="36" y="174" width="648" height="56" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="174" width="8" height="56" rx="4" fill="#C2410C"/>
+<circle cx="74" cy="202" r="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="2"/>
+<text x="74.0" y="208.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="100.0" y="208.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Dor, aperto ou pressão no peito no esforço</text>
+<rect x="36" y="240" width="648" height="56" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="240" width="8" height="56" rx="4" fill="#C2410C"/>
+<circle cx="74" cy="268" r="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="2"/>
+<text x="74.0" y="274.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="100.0" y="274.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Palpitações fortes ou coração muito acelerado sem motivo</text>
+<rect x="36" y="306" width="648" height="56" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="306" width="8" height="56" rx="4" fill="#C2410C"/>
+<circle cx="74" cy="334" r="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="2"/>
+<text x="74.0" y="340.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="100.0" y="340.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Falta de ar ou cansaço muito maior que o habitual</text>
+<rect x="36" y="372" width="648" height="56" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<rect x="36" y="372" width="8" height="56" rx="4" fill="#C2410C"/>
+<circle cx="74" cy="400" r="14" fill="#FBE9E1" stroke="#C2410C" stroke-width="2"/>
+<text x="74.0" y="406.0" font-size="16" font-weight="800" fill="#C2410C" text-anchor="middle">!</text>
+<text x="100.0" y="406.0" font-size="15.5" font-weight="600" fill="#0d1a18" text-anchor="start">Morte súbita recente ou doença do coração hereditária na família</text>
+<rect x="36" y="448" width="648" height="68" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="476.0" font-size="15" font-weight="600" fill="#157875" text-anchor="middle">No campo também: plano de emergência, alguém treinado</text>
+<text x="360.0" y="498.0" font-size="15" font-weight="600" fill="#157875" text-anchor="middle">em reanimação e um DEA que chegue em poucos minutos</text>
+<text x="684.0" y="550.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

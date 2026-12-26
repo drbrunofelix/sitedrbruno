@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" width="720" height="550" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Checklist para dormir depois de treino ou jogo à noite. Antes: não chegar já com sono acumulado; cochilo planejado, se você tolera bem; cafeína e pré-treino sob controle no fim do dia; refeição leve para depois já pronta. Depois: comer e se hidratar bem; quarto escuro, silencioso e fresco; menos celular, redes sociais e notícias do jogo; evitar álcool, que fragmenta o sono; no dia seguinte, horário flexível e recuperação.">
+<rect width="720" height="550" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Treino ou jogo à noite: como dormir</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">O que ajuda antes e depois</text>
+<rect x="36" y="108" width="312" height="382" rx="18" fill="#E3F1F0"/>
+<rect x="36" y="108" width="312" height="64" rx="18" fill="#157875"/>
+<rect x="36" y="154" width="312" height="18" fill="#157875"/>
+<text x="60.0" y="148.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Antes</text>
+<circle cx="66" cy="207" r="10" fill="#157875"/>
+<path d="M61.5 207 L65 210.5 L71 203.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.0" y="212.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Não chegar já com</text>
+<text x="86.0" y="231.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">sono acumulado</text>
+<circle cx="66" cy="265" r="10" fill="#157875"/>
+<path d="M61.5 265 L65 268.5 L71 261.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.0" y="270.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Cochilo planejado,</text>
+<text x="86.0" y="289.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">se você tolera bem</text>
+<circle cx="66" cy="323" r="10" fill="#157875"/>
+<path d="M61.5 323 L65 326.5 L71 319.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.0" y="328.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Cafeína e pré-treino sob</text>
+<text x="86.0" y="347.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">controle no fim do dia</text>
+<circle cx="66" cy="381" r="10" fill="#157875"/>
+<path d="M61.5 381 L65 384.5 L71 377.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.0" y="386.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Refeição leve para depois</text>
+<text x="86.0" y="405.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">já pronta</text>
+<rect x="372" y="108" width="312" height="382" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="64" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="154" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="148.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Depois</text>
+<circle cx="402" cy="207" r="10" fill="#6D5BD0"/>
+<path d="M397.5 207 L401 210.5 L407 203.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422.0" y="212.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Comer e se hidratar bem</text>
+<circle cx="402" cy="265" r="10" fill="#6D5BD0"/>
+<path d="M397.5 265 L401 268.5 L407 261.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422.0" y="270.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Quarto escuro, silencioso</text>
+<text x="422.0" y="289.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">e fresco</text>
+<circle cx="402" cy="323" r="10" fill="#6D5BD0"/>
+<path d="M397.5 323 L401 326.5 L407 319.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422.0" y="328.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Menos celular, redes</text>
+<text x="422.0" y="347.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">sociais e notícias do jogo</text>
+<circle cx="402" cy="381" r="10" fill="#6D5BD0"/>
+<path d="M397.5 381 L401 384.5 L407 377.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422.0" y="386.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Evitar álcool, que</text>
+<text x="422.0" y="405.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">fragmenta o sono</text>
+<circle cx="402" cy="439" r="10" fill="#6D5BD0"/>
+<path d="M397.5 439 L401 442.5 L407 435.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422.0" y="444.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Dia seguinte: horário</text>
+<text x="422.0" y="463.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">flexível e recuperação</text>
+<text x="684.0" y="530.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

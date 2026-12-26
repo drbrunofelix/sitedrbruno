@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quem cuida de quê na saúde mental do atleta. Psicólogo, psicoterapia: preparação mental, ansiedade competitiva, respiração e visualização, volta depois de lesão. Psiquiatra, médico da saúde mental: diagnóstico de transtornos mentais, avaliação de risco, medicação quando indicada, de olho no antidoping. Médico do treino, porta de entrada: rastreia sono, humor, ansiedade, alimentação e substâncias, investiga causa física e encaminha quando necessário. Embaixo: o cuidado mais consistente une três frentes, mudança de hábitos, psicoterapia e medicação se indicada.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Quem cuida de quê</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Cada profissional tem seu papel; o melhor cuidado é integrado</text>
+<rect x="36" y="108" width="208" height="272" rx="16" fill="#ECE9FB"/>
+<rect x="36" y="108" width="208" height="68" rx="16" fill="#6D5BD0"/>
+<rect x="36" y="160" width="208" height="16" fill="#6D5BD0"/>
+<text x="52.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Psicólogo</text>
+<text x="52.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">psicoterapia</text>
+<circle cx="56" cy="201" r="4" fill="#6D5BD0"/>
+<text x="66.0" y="206.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Preparação mental</text>
+<circle cx="56" cy="232" r="4" fill="#6D5BD0"/>
+<text x="66.0" y="237.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Ansiedade competitiva</text>
+<circle cx="56" cy="263" r="4" fill="#6D5BD0"/>
+<text x="66.0" y="268.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Respiração e</text>
+<text x="66.0" y="287.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">visualização</text>
+<circle cx="56" cy="313" r="4" fill="#6D5BD0"/>
+<text x="66.0" y="318.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Volta depois</text>
+<text x="66.0" y="337.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">de lesão</text>
+<rect x="256" y="108" width="208" height="272" rx="16" fill="#FCF1DA"/>
+<rect x="256" y="108" width="208" height="68" rx="16" fill="#B7791F"/>
+<rect x="256" y="160" width="208" height="16" fill="#B7791F"/>
+<text x="272.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Psiquiatra</text>
+<text x="272.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">médico da saúde mental</text>
+<circle cx="276" cy="201" r="4" fill="#B7791F"/>
+<text x="286.0" y="206.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Diagnóstico de</text>
+<text x="286.0" y="225.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">transtornos mentais</text>
+<circle cx="276" cy="251" r="4" fill="#B7791F"/>
+<text x="286.0" y="256.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Avaliação de risco</text>
+<circle cx="276" cy="282" r="4" fill="#B7791F"/>
+<text x="286.0" y="287.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Medicação, quando</text>
+<text x="286.0" y="306.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">indicada, de olho</text>
+<text x="286.0" y="325.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">no antidoping</text>
+<rect x="476" y="108" width="208" height="272" rx="16" fill="#E3F1F0"/>
+<rect x="476" y="108" width="208" height="68" rx="16" fill="#157875"/>
+<rect x="476" y="160" width="208" height="16" fill="#157875"/>
+<text x="492.0" y="140.0" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Médico do treino</text>
+<text x="492.0" y="163.0" font-size="13" font-weight="500" fill="#fff" text-anchor="start">porta de entrada</text>
+<circle cx="496" cy="201" r="4" fill="#157875"/>
+<text x="506.0" y="206.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Rastreia sono,</text>
+<text x="506.0" y="225.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">humor, ansiedade,</text>
+<text x="506.0" y="244.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">alimentação e</text>
+<text x="506.0" y="263.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">substâncias</text>
+<circle cx="496" cy="289" r="4" fill="#157875"/>
+<text x="506.0" y="294.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Investiga causas</text>
+<text x="506.0" y="313.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">físicas</text>
+<circle cx="496" cy="339" r="4" fill="#157875"/>
+<text x="506.0" y="344.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">Encaminha quando</text>
+<text x="506.0" y="363.0" font-size="14" font-weight="600" fill="#0d1a18" text-anchor="start">necessário</text>
+<rect x="36" y="400" width="648" height="96" rx="16" fill="#157875"/>
+<text x="360.0" y="430.0" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">O cuidado mais consistente une três frentes</text>
+<rect x="56" y="446" width="190" height="34" rx="17" fill="#fff"/>
+<text x="151.0" y="468.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Mudança de hábitos</text>
+<rect x="265" y="446" width="190" height="34" rx="17" fill="#fff"/>
+<text x="360.0" y="468.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Psicoterapia</text>
+<rect x="474" y="446" width="190" height="34" rx="17" fill="#fff"/>
+<text x="569.0" y="468.0" font-size="14.5" font-weight="700" fill="#157875" text-anchor="middle">Medicação se indicada</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

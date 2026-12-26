@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação entre calor seco e calor úmido. Calor seco: evaporação do suor boa; o suor some rápido e a pele fica seca; o limite é a capacidade de suar e repor líquidos; o risco é a desidratação passar despercebida. Calor úmido: evaporação prejudicada; o suor pinga e a roupa encharca; o ambiente impede o resfriamento; a temperatura do corpo sobe mais rápido.">
+<rect width="720" height="580" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Calor seco ou calor úmido?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Suor que escorre não resfria. O que resfria é o suor que evapora.</text>
+<rect x="36" y="108" width="312" height="422" rx="18" fill="#FCF1DA"/>
+<rect x="36" y="108" width="312" height="64" rx="18" fill="#B7791F"/>
+<rect x="36" y="154" width="312" height="18" fill="#B7791F"/>
+<text x="60.0" y="148.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Calor seco</text>
+<text x="60.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">EVAPORAÇÃO DO SUOR</text>
+<text x="60.0" y="232.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Boa</text>
+<text x="60.0" y="292.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">SENSAÇÃO</text>
+<text x="60.0" y="318.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Suor some rápido,</text>
+<text x="60.0" y="339.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">pele seca</text>
+<text x="60.0" y="378.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">PRINCIPAL LIMITE</text>
+<text x="60.0" y="404.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Capacidade de suar</text>
+<text x="60.0" y="425.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">e repor líquidos</text>
+<text x="60.0" y="464.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">RISCO</text>
+<text x="60.0" y="490.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Desidratação pode</text>
+<text x="60.0" y="511.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">passar despercebida</text>
+<rect x="372" y="108" width="312" height="422" rx="18" fill="#ECE9FB"/>
+<rect x="372" y="108" width="312" height="64" rx="18" fill="#6D5BD0"/>
+<rect x="372" y="154" width="312" height="18" fill="#6D5BD0"/>
+<text x="396.0" y="148.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Calor úmido</text>
+<text x="396.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">EVAPORAÇÃO DO SUOR</text>
+<text x="396.0" y="232.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Prejudicada</text>
+<text x="396.0" y="292.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">SENSAÇÃO</text>
+<text x="396.0" y="318.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Suor pinga,</text>
+<text x="396.0" y="339.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">roupa encharcada</text>
+<text x="396.0" y="378.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">PRINCIPAL LIMITE</text>
+<text x="396.0" y="404.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">O ambiente impede</text>
+<text x="396.0" y="425.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">o resfriamento</text>
+<text x="396.0" y="464.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1">RISCO</text>
+<text x="396.0" y="490.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">Temperatura do corpo</text>
+<text x="396.0" y="511.0" font-size="16" font-weight="600" fill="#0d1a18" text-anchor="start">sobe mais rápido</text>
+<text x="684.0" y="560.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

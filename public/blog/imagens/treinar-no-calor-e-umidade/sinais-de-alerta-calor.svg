@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Sinais no treino no calor. Atenção: coração alto para o ritmo, cãibras, tontura e mal-estar no estômago; conduta: reduzir o ritmo ou parar, sombra e pele molhada, hidratar-se. Emergência, possível golpe de calor: confusão ou fala arrastada, cambalear ou desmaiar, dor de cabeça forte ou vômitos, pele muito quente; conduta: parar e pedir ajuda, resfriar rápido com imersão em água fria e ligar 192, o SAMU.">
+<rect width="720" height="540" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Passando mal no calor: o que fazer</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Dois níveis de sinal, duas condutas</text>
+<defs><marker id="sa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#B7791F"/></marker><marker id="sr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#C2410C"/></marker></defs>
+<rect x="36" y="108" width="648" height="170" rx="16" fill="#FCF1DA"/>
+<text x="60.0" y="142.0" font-size="13" font-weight="700" fill="#B7791F" text-anchor="start" letter-spacing="1">ATENÇÃO</text>
+<circle cx="66" cy="169" r="4.5" fill="#B7791F"/>
+<text x="80.0" y="174.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Coração alto para o ritmo</text>
+<circle cx="66" cy="195" r="4.5" fill="#B7791F"/>
+<text x="80.0" y="200.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Cãibras</text>
+<circle cx="66" cy="221" r="4.5" fill="#B7791F"/>
+<text x="80.0" y="226.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Tontura</text>
+<circle cx="66" cy="247" r="4.5" fill="#B7791F"/>
+<text x="80.0" y="252.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Mal-estar no estômago</text>
+<line x1="362" y1="193" x2="410" y2="193" stroke="#B7791F" stroke-width="3" marker-end="url(#sa)"/>
+<rect x="420" y="128" width="244" height="130" rx="14" fill="#fff" stroke="#B7791F" stroke-width="2"/>
+<text x="542.0" y="176.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Reduza o ritmo ou pare</text>
+<text x="542.0" y="198.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Sombra e pele molhada</text>
+<text x="542.0" y="220.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="middle">Hidrate-se</text>
+<rect x="36" y="296" width="648" height="170" rx="16" fill="#FBE9E1"/>
+<text x="60.0" y="330.0" font-size="13" font-weight="700" fill="#C2410C" text-anchor="start" letter-spacing="1">EMERGÊNCIA: POSSÍVEL GOLPE DE CALOR</text>
+<circle cx="66" cy="357" r="4.5" fill="#C2410C"/>
+<text x="80.0" y="362.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Confusão ou fala arrastada</text>
+<circle cx="66" cy="383" r="4.5" fill="#C2410C"/>
+<text x="80.0" y="388.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Cambalear ou desmaiar</text>
+<circle cx="66" cy="409" r="4.5" fill="#C2410C"/>
+<text x="80.0" y="414.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Dor de cabeça forte, vômitos</text>
+<circle cx="66" cy="435" r="4.5" fill="#C2410C"/>
+<text x="80.0" y="440.0" font-size="15" font-weight="500" fill="#0d1a18" text-anchor="start">Pele muito quente</text>
+<line x1="362" y1="381" x2="410" y2="381" stroke="#C2410C" stroke-width="3" marker-end="url(#sr)"/>
+<rect x="420" y="316" width="244" height="130" rx="14" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<text x="542.0" y="353.0" font-size="15" font-weight="700" fill="#C2410C" text-anchor="middle">Pare e peça ajuda</text>
+<text x="542.0" y="375.0" font-size="15" font-weight="700" fill="#C2410C" text-anchor="middle">Resfrie rápido:</text>
+<text x="542.0" y="397.0" font-size="15" font-weight="700" fill="#C2410C" text-anchor="middle">imersão em água fria</text>
+<text x="542.0" y="419.0" font-size="15" font-weight="700" fill="#C2410C" text-anchor="middle">Ligue 192 (SAMU)</text>
+<text x="36.0" y="496.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: Casa et al., 2015; Roberts et al., 2021.</text>
+<text x="684.0" y="520.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

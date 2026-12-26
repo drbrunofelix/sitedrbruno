@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" width="720" height="550" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Linha do tempo de um esforço máximo em escala aproximada: o ATP-CP predomina até cerca de 10 segundos; o glicolítico predomina de cerca de 10 segundos a 2 minutos; o aeróbio contribui desde o início e passa a predominar a partir de 1 a 2 minutos. Por volta de 75 segundos, a energia aeróbia e a anaeróbia se igualam.">
+<rect width="720" height="550" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Os três sistemas funcionam juntos</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">O que muda com a duração é quem predomina</text>
+<text x="36.0" y="161.0" font-size="15" font-weight="700" fill="#6D5BD0" text-anchor="start">ATP-CP</text>
+<rect x="170" y="140" width="110" height="30" fill="#6D5BD0" fill-opacity="1"/>
+<rect x="280" y="140" width="80" height="30" fill="#6D5BD0" fill-opacity="0.25"/>
+<text x="36.0" y="217.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="start">Glicolítico</text>
+<rect x="170" y="196" width="110" height="30" fill="#B7791F" fill-opacity="0.25"/>
+<rect x="280" y="196" width="260" height="30" fill="#B7791F" fill-opacity="1"/>
+<rect x="540" y="196" width="80" height="30" fill="#B7791F" fill-opacity="0.25"/>
+<text x="36.0" y="273.0" font-size="15" font-weight="700" fill="#157875" text-anchor="start">Aeróbio</text>
+<rect x="170" y="252" width="290" height="30" fill="#157875" fill-opacity="0.25"/>
+<rect x="460" y="252" width="224" height="30" fill="#157875" fill-opacity="1"/>
+<line x1="460" y1="126" x2="460" y2="310" stroke="#0d1a18" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="170" y1="310" x2="684" y2="310" stroke="#6b7f82" stroke-width="2"/>
+<line x1="170" y1="304" x2="170" y2="316" stroke="#6b7f82" stroke-width="2"/>
+<text x="170.0" y="334.0" font-size="13.5" font-weight="600" fill="#6b7f82" text-anchor="middle">0 s</text>
+<line x1="280" y1="304" x2="280" y2="316" stroke="#6b7f82" stroke-width="2"/>
+<text x="280.0" y="334.0" font-size="13.5" font-weight="600" fill="#6b7f82" text-anchor="middle">10 s</text>
+<line x1="460" y1="304" x2="460" y2="316" stroke="#6b7f82" stroke-width="2"/>
+<text x="460.0" y="334.0" font-size="13.5" font-weight="600" fill="#6b7f82" text-anchor="middle">75 s</text>
+<line x1="540" y1="304" x2="540" y2="316" stroke="#6b7f82" stroke-width="2"/>
+<text x="540.0" y="334.0" font-size="13.5" font-weight="600" fill="#6b7f82" text-anchor="middle">2 min</text>
+<line x1="684" y1="304" x2="684" y2="316" stroke="#6b7f82" stroke-width="2"/>
+<text x="684.0" y="334.0" font-size="13.5" font-weight="600" fill="#6b7f82" text-anchor="end">horas</text>
+<text x="427.0" y="358.0" font-size="13.5" font-weight="500" fill="#6b7f82" text-anchor="middle">Duração do esforço máximo (escala aproximada)</text>
+<rect x="36" y="378" width="648" height="72" rx="14" fill="#E3F1F0"/>
+<text x="56.0" y="408.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">~75 s: num esforço máximo, a energia aeróbia e a anaeróbia se igualam.</text>
+<text x="56.0" y="430.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">O aeróbio entra em cena bem mais cedo do que se imaginava.</text>
+<rect x="36" y="466" width="26" height="14" fill="#157875"/>
+<text x="70.0" y="478.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">predomina</text>
+<rect x="170" y="466" width="26" height="14" fill="#157875" fill-opacity=".25"/>
+<text x="204.0" y="478.0" font-size="13.5" font-weight="500" fill="#4a6267" text-anchor="start">também contribui</text>
+<text x="36.0" y="506.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fonte: Gastin, Sports Med, 2001. Limites aproximados.</text>
+<text x="684.0" y="530.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

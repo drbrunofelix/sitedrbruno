@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Semáforo da ansiedade antes de competir. Verde, esperado antes da prova: frio na barriga, coração acelerado e mente em alerta; em nível moderado, pode até melhorar foco e energia. Amarelo, procure avaliação: ansiedade quase todo dia há semanas, sono prejudicado com frequência, crises de pânico, evitar competições, rendimento que cai sem causa física e uso de álcool ou outras substâncias para relaxar. Vermelho, ajuda imediata: pensamentos de desistir de tudo, de se machucar ou de morrer; CVV, telefone 188, de graça, 24 horas.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Quando a ansiedade pede ajuda</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Um guia simples, do frio na barriga ao sinal de alerta</text>
+<rect x="36" y="110" width="648" height="120" rx="16" fill="#E3F1F0"/>
+<circle cx="74" cy="170.0" r="16" fill="#157875"/>
+<text x="116.0" y="144.0" font-size="18" font-weight="700" fill="#157875" text-anchor="start">Esperado antes da prova</text>
+<text x="116.0" y="170.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Frio na barriga, coração acelerado e mente em alerta.</text>
+<text x="116.0" y="190.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Em nível moderado, pode até melhorar foco e energia.</text>
+<rect x="36" y="246" width="648" height="140" rx="16" fill="#FCF1DA"/>
+<circle cx="74" cy="316.0" r="16" fill="#B7791F"/>
+<text x="116.0" y="280.0" font-size="18" font-weight="700" fill="#B7791F" text-anchor="start">Procure avaliação</text>
+<circle cx="116" cy="303" r="3.5" fill="#B7791F"/>
+<text x="126.0" y="308.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Quase todo dia, há semanas</text>
+<circle cx="116" cy="329" r="3.5" fill="#B7791F"/>
+<text x="126.0" y="334.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Tira o sono com frequência</text>
+<circle cx="116" cy="355" r="3.5" fill="#B7791F"/>
+<text x="126.0" y="360.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Crises de pânico</text>
+<circle cx="386" cy="303" r="3.5" fill="#B7791F"/>
+<text x="396.0" y="308.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Faz evitar competições</text>
+<circle cx="386" cy="329" r="3.5" fill="#B7791F"/>
+<text x="396.0" y="334.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Rendimento cai sem causa física</text>
+<circle cx="386" cy="355" r="3.5" fill="#B7791F"/>
+<text x="396.0" y="360.0" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="start">Álcool ou substâncias para relaxar</text>
+<rect x="36" y="402" width="648" height="100" rx="16" fill="#FBE9E1"/>
+<circle cx="74" cy="452.0" r="16" fill="#C2410C"/>
+<text x="116.0" y="436.0" font-size="18" font-weight="700" fill="#C2410C" text-anchor="start">Ajuda imediata</text>
+<text x="116.0" y="462.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Pensamentos de desistir de tudo, de se machucar ou de morrer.</text>
+<text x="116.0" y="482.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">CVV: ligue 188, de graça, 24 horas.</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

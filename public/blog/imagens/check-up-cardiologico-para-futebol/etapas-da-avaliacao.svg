@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Quadro com as etapas da avaliação do coração antes do futebol: questionário de sintomas e família procura sinais de alerta e doenças hereditárias, para todos; exame físico procura sopros, pulsos, sinais de Marfan e pressão alta, para todos; eletrocardiograma de 12 derivações procura doenças elétricas e sinais de cardiomiopatia, para atletas conforme a diretriz brasileira; ecocardiograma avalia a estrutura do coração e das válvulas, para profissionais no modelo da FIFA ou se houver suspeita; teste ergométrico ou cardiopulmonar procura isquemia e arritmias no esforço, sobretudo acima dos 35 anos com fatores de risco.">
+<rect width="720" height="560" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Cada etapa procura o quê?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Avaliação do coração antes do futebol</text>
+<text x="139.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">ETAPA</text>
+<text x="373.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">O QUE PROCURA</text>
+<text x="594.0" y="124.0" font-size="12.5" font-weight="700" fill="#6b7f82" text-anchor="middle" letter-spacing="1.5">PARA QUEM</text>
+<rect x="36" y="140" width="206" height="64" rx="12" fill="#157875"/>
+<text x="139.0" y="167.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Questionário</text>
+<text x="139.0" y="186.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">(sintomas e família)</text>
+<rect x="254" y="140" width="238" height="64" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="373.0" y="167.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Sinais de alerta e</text>
+<text x="373.0" y="186.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">doenças hereditárias</text>
+<rect x="504" y="140" width="180" height="64" rx="12" fill="#E3F1F0"/>
+<text x="594.0" y="177.0" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Todos</text>
+<rect x="36" y="214" width="206" height="64" rx="12" fill="#157875"/>
+<text x="139.0" y="251.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Exame físico</text>
+<rect x="254" y="214" width="238" height="64" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="373.0" y="241.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Sopros, pulsos, sinais</text>
+<text x="373.0" y="260.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">de Marfan, pressão alta</text>
+<rect x="504" y="214" width="180" height="64" rx="12" fill="#E3F1F0"/>
+<text x="594.0" y="251.0" font-size="14" font-weight="700" fill="#157875" text-anchor="middle">Todos</text>
+<rect x="36" y="288" width="206" height="64" rx="12" fill="#157875"/>
+<text x="139.0" y="315.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Eletrocardiograma</text>
+<text x="139.0" y="334.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">de 12 derivações</text>
+<rect x="254" y="288" width="238" height="64" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="373.0" y="315.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Doenças elétricas e sinais</text>
+<text x="373.0" y="334.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">de cardiomiopatia</text>
+<rect x="504" y="288" width="180" height="64" rx="12" fill="#ECE9FB"/>
+<text x="594.0" y="315.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">Atletas (diretriz</text>
+<text x="594.0" y="334.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">brasileira)</text>
+<rect x="36" y="362" width="206" height="64" rx="12" fill="#157875"/>
+<text x="139.0" y="399.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Ecocardiograma</text>
+<rect x="254" y="362" width="238" height="64" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="373.0" y="389.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Estrutura do coração</text>
+<text x="373.0" y="408.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">e das válvulas</text>
+<rect x="504" y="362" width="180" height="64" rx="12" fill="#ECE9FB"/>
+<text x="594.0" y="389.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">Profissionais (FIFA)</text>
+<text x="594.0" y="408.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">ou se houver suspeita</text>
+<rect x="36" y="436" width="206" height="64" rx="12" fill="#157875"/>
+<text x="139.0" y="463.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Teste ergométrico</text>
+<text x="139.0" y="482.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">ou cardiopulmonar</text>
+<rect x="254" y="436" width="238" height="64" rx="12" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="373.0" y="463.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">Isquemia e arritmias</text>
+<text x="373.0" y="482.5" font-size="14" font-weight="500" fill="#0d1a18" text-anchor="middle">no esforço</text>
+<rect x="504" y="436" width="180" height="64" rx="12" fill="#ECE9FB"/>
+<text x="594.0" y="463.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">Acima de 35 anos com</text>
+<text x="594.0" y="482.5" font-size="14" font-weight="700" fill="#6D5BD0" text-anchor="middle">fatores de risco</text>
+<text x="36.0" y="516.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Baseado na diretriz SBC/SBMEE (2019) e no PCMA da FIFA.</text>
+<text x="684.0" y="540.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

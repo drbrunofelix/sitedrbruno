@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 654" width="720" height="654" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Fluxo do diagnóstico do REDs pela ferramenta do COI: 1, triagem com conversa e questionários; 2, estratificação do risco com indicadores e exames; 3, diagnóstico e plano com a equipe. O resultado é um semáforo de risco: verde, treino liberado; amarelo, monitorar de perto; laranja, intervenção intensiva; vermelho, suporte médico completo, com possível afastamento de treinos e competições.">
+<rect width="720" height="654" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Como é feito o diagnóstico?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Ferramenta clínica do COI, conduzida pelo médico</text>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#157875"/></marker></defs>
+<rect x="36" y="108" width="192" height="64" rx="14" fill="#E3F1F0"/>
+<text x="132.0" y="134.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">1. Triagem</text>
+<text x="132.0" y="156.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">conversa e questionários</text>
+<line x1="232" y1="140" x2="258" y2="140" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="264" y="108" width="192" height="64" rx="14" fill="#E3F1F0"/>
+<text x="360.0" y="134.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">2. Estratificação</text>
+<text x="360.0" y="156.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">indicadores e exames</text>
+<line x1="460" y1="140" x2="486" y2="140" stroke="#157875" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="492" y="108" width="192" height="64" rx="14" fill="#E3F1F0"/>
+<text x="588.0" y="134.0" font-size="15" font-weight="700" fill="#157875" text-anchor="middle">3. Diagnóstico</text>
+<text x="588.0" y="156.0" font-size="13" font-weight="400" fill="#4a6267" text-anchor="middle">e plano com a equipe</text>
+<text x="36.0" y="206.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">RESULTADO: UM SEMÁFORO DE RISCO</text>
+<rect x="36" y="220" width="648" height="80" rx="16" fill="#E3F1F0"/>
+<circle cx="80" cy="260" r="22" fill="#157875"/>
+<text x="124.0" y="252.0" font-size="17" font-weight="700" fill="#157875" text-anchor="start">Verde</text>
+<text x="124.0" y="276.0" font-size="14.5" font-weight="400" fill="#0d1a18" text-anchor="start">Treino liberado.</text>
+<rect x="36" y="312" width="648" height="80" rx="16" fill="#FCF1DA"/>
+<circle cx="80" cy="352" r="22" fill="#B7791F"/>
+<text x="124.0" y="344.0" font-size="17" font-weight="700" fill="#B7791F" text-anchor="start">Amarelo</text>
+<text x="124.0" y="368.0" font-size="14.5" font-weight="400" fill="#0d1a18" text-anchor="start">Monitorar de perto.</text>
+<rect x="36" y="404" width="648" height="80" rx="16" fill="#FBE9E1"/>
+<circle cx="80" cy="444" r="22" fill="#C2410C"/>
+<text x="124.0" y="436.0" font-size="17" font-weight="700" fill="#C2410C" text-anchor="start">Laranja</text>
+<text x="124.0" y="460.0" font-size="14.5" font-weight="400" fill="#0d1a18" text-anchor="start">Intervenção intensiva.</text>
+<rect x="36" y="496" width="648" height="80" rx="16" fill="#F6E0E0"/>
+<circle cx="80" cy="536" r="22" fill="#A61B1B"/>
+<text x="124.0" y="528.0" font-size="17" font-weight="700" fill="#A61B1B" text-anchor="start">Vermelho</text>
+<text x="124.0" y="552.0" font-size="14.5" font-weight="400" fill="#0d1a18" text-anchor="start">Suporte médico completo, com possível</text>
+<text x="124.0" y="571.0" font-size="14.5" font-weight="400" fill="#0d1a18" text-anchor="start">afastamento de treinos e competições.</text>
+<text x="36.0" y="610.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Ferramenta IOC REDs CAT2 (Stellingwerff et al., 2023).</text>
+<text x="684.0" y="634.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

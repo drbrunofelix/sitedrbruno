@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Comparação em duas colunas. Não deve fazer, principais contraindicações: câncer de mama atual ou prévio, outro câncer dependente de hormônio, sangramento vaginal sem causa esclarecida, trombose ou embolia pulmonar prévias, infarto, AVC ou doença coronariana estabelecida e doença do fígado ativa e grave. Pede cautela, com avaliação cuidadosa: tabagismo, pressão alta descontrolada, diabetes descontrolado e obesidade; a forma de usar pesa, e pela pele e com doses mais baixas o risco de trombose e AVC pode ser menor.">
+<rect width="720" height="570" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">Quem não deve fazer?</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Contraindicação é diferente de cautela</text>
+<rect x="36" y="108" width="312" height="400" rx="18" fill="#FBE9E1"/>
+<rect x="36" y="108" width="312" height="74" rx="18" fill="#C2410C"/>
+<rect x="36" y="164" width="312" height="18" fill="#C2410C"/>
+<text x="60.0" y="140.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Não deve fazer</text>
+<text x="60.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">principais contraindicações</text>
+<rect x="372" y="108" width="312" height="400" rx="18" fill="#FCF1DA"/>
+<rect x="372" y="108" width="312" height="74" rx="18" fill="#B7791F"/>
+<rect x="372" y="164" width="312" height="18" fill="#B7791F"/>
+<text x="396.0" y="140.0" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Pede cautela</text>
+<text x="396.0" y="165.0" font-size="13.5" font-weight="500" fill="#fff" text-anchor="start">avaliação cuidadosa</text>
+<circle cx="66" cy="211" r="5" fill="#C2410C"/>
+<text x="82.0" y="216.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Câncer de mama atual ou prévio</text>
+<circle cx="66" cy="245" r="5" fill="#C2410C"/>
+<text x="82.0" y="250.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Outro câncer dependente</text>
+<text x="82.0" y="270.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">de hormônio</text>
+<circle cx="66" cy="299" r="5" fill="#C2410C"/>
+<text x="82.0" y="304.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Sangramento vaginal sem</text>
+<text x="82.0" y="324.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">causa esclarecida</text>
+<circle cx="66" cy="353" r="5" fill="#C2410C"/>
+<text x="82.0" y="358.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Trombose ou embolia</text>
+<text x="82.0" y="378.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">pulmonar prévias</text>
+<circle cx="66" cy="407" r="5" fill="#C2410C"/>
+<text x="82.0" y="412.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Infarto, AVC ou doença</text>
+<text x="82.0" y="432.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">coronariana estabelecida</text>
+<circle cx="66" cy="461" r="5" fill="#C2410C"/>
+<text x="82.0" y="466.0" font-size="14.5" font-weight="600" fill="#0d1a18" text-anchor="start">Doença do fígado ativa e grave</text>
+<circle cx="402" cy="211" r="5" fill="#B7791F"/>
+<text x="418.0" y="216.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Tabagismo</text>
+<circle cx="402" cy="245" r="5" fill="#B7791F"/>
+<text x="418.0" y="250.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Pressão alta descontrolada</text>
+<circle cx="402" cy="279" r="5" fill="#B7791F"/>
+<text x="418.0" y="284.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Diabetes descontrolado</text>
+<circle cx="402" cy="313" r="5" fill="#B7791F"/>
+<text x="418.0" y="318.0" font-size="15" font-weight="600" fill="#0d1a18" text-anchor="start">Obesidade</text>
+<rect x="388" y="354" width="280" height="112" rx="12" fill="#fff"/>
+<text x="406.0" y="382.0" font-size="15" font-weight="700" fill="#B7791F" text-anchor="start">A forma de usar pesa</text>
+<text x="406.0" y="406.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">Pela pele e com doses mais</text>
+<text x="406.0" y="426.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">baixas, o risco de trombose</text>
+<text x="406.0" y="446.0" font-size="14" font-weight="400" fill="#0d1a18" text-anchor="start">e AVC pode ser menor.</text>
+<text x="36.0" y="526.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Fontes: The Menopause Society, 2022; Endocrine Society, 2015.</text>
+<text x="684.0" y="550.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>

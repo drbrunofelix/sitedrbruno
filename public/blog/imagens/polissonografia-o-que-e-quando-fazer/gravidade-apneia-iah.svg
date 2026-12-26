@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" width="720" height="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Escala do índice de apneia-hipopneia em adultos: menos de 5 por hora é normal; de 5 a 14, apneia leve; de 15 a 29, moderada; 30 ou mais, grave. Termos do laudo: apneia é a pausa na respiração; hipopneia, a respiração reduzida; microdespertar, uma interrupção de poucos segundos que a pessoa não lembra.">
+<rect width="720" height="490" fill="#F7FAFA"/>
+<rect x="0" y="0" width="720" height="6" fill="#157875"/>
+<text x="36.0" y="56.0" font-size="26" font-weight="700" fill="#0d1a18" text-anchor="start">IAH: como se mede a apneia</text>
+<text x="36.0" y="84.0" font-size="16" font-weight="400" fill="#4a6267" text-anchor="start">Pausas e reduções da respiração por hora de sono (adultos)</text>
+<text x="36.0" y="128.0" font-size="15" font-weight="700" fill="#0d1a18" text-anchor="start">IAH = (apneias + hipopneias) ÷ horas de sono</text>
+<rect x="36.0" y="146" width="157.5" height="64" rx="10" fill="#157875"/>
+<text x="114.8" y="172.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Normal</text>
+<text x="114.8" y="196.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">menos de 5</text>
+<rect x="199.5" y="146" width="157.5" height="64" rx="10" fill="#FCF1DA" stroke="#B7791F" stroke-width="2"/>
+<text x="278.2" y="172.0" font-size="16" font-weight="700" fill="#B7791F" text-anchor="middle">Leve</text>
+<text x="278.2" y="196.0" font-size="14" font-weight="600" fill="#B7791F" text-anchor="middle">5 a 14</text>
+<rect x="363.0" y="146" width="157.5" height="64" rx="10" fill="#B7791F"/>
+<text x="441.8" y="172.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Moderada</text>
+<text x="441.8" y="196.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">15 a 29</text>
+<rect x="526.5" y="146" width="157.5" height="64" rx="10" fill="#C2410C"/>
+<text x="605.2" y="172.0" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Grave</text>
+<text x="605.2" y="196.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">30 ou mais</text>
+<text x="36.0" y="258.0" font-size="13" font-weight="700" fill="#6b7f82" text-anchor="start" letter-spacing="1.5">NO LAUDO</text>
+<rect x="36.0" y="270" width="205.3" height="140" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="56.0" y="304.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Apneia</text>
+<text x="56.0" y="332.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Pausa na</text>
+<text x="56.0" y="352.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">respiração</text>
+<rect x="257.3" y="270" width="205.3" height="140" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="277.3" y="304.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Hipopneia</text>
+<text x="277.3" y="332.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Respiração</text>
+<text x="277.3" y="352.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">reduzida</text>
+<rect x="478.7" y="270" width="205.3" height="140" rx="14" fill="#fff" stroke="#D5E3E2" stroke-width="1.5"/>
+<text x="498.7" y="304.0" font-size="16" font-weight="700" fill="#157875" text-anchor="start">Microdespertar</text>
+<text x="498.7" y="332.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">Interrupção de</text>
+<text x="498.7" y="352.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">poucos segundos</text>
+<text x="498.7" y="372.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">que a pessoa</text>
+<text x="498.7" y="392.0" font-size="14.5" font-weight="500" fill="#0d1a18" text-anchor="start">não lembra</text>
+<text x="36.0" y="446.0" font-size="12.5" font-weight="400" fill="#6b7f82" text-anchor="start">Critérios da Academia Americana de Medicina do Sono (AASM).</text>
+<text x="684.0" y="470.0" font-size="12.5" font-weight="600" fill="#157875" text-anchor="end">drbrunofelix.com.br</text>
+</svg>
